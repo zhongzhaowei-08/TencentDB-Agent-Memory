@@ -1,0 +1,25 @@
+{
+  "session": "v1-end-test2",
+  "turn1": {
+    "http": 200,
+    "l1_waited_s": 2.6
+  },
+  "atoms_after_turn1": 2,
+  "turn2": {
+    "http": 200
+  },
+  "atoms_before_session_end": 2,
+  "session_end": {
+    "http": 200,
+    "body": {
+      "flushed": true
+    },
+    "l1_run_waited_s": null,
+    "wall_clock_s": 90.3
+  },
+  "atoms_after": 2,
+  "atoms": [
+    "用户每天下午四点会散步半小时。",
+    "用户每天下午四点会散步半小时。"
+  ]
+}

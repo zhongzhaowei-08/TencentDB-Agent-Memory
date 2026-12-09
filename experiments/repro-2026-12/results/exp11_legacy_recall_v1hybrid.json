@@ -1,0 +1,361 @@
+{
+  "tag": "v1hybrid",
+  "base": "http://127.0.0.1:8425",
+  "session": "v1-hybrid-b",
+  "session_id": null,
+  "seeds": [
+    {
+      "session": "v1-hybrid-b-seed-1",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 4.5,
+      "l1_log": "2026-12-09T23:49:27.452+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid-b-seed-1 extracted=1 stored=1 dur_ms=4259"
+    },
+    {
+      "session": "v1-hybrid-b-seed-2",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 5.0,
+      "l1_log": "2026-12-09T23:49:32.332+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid-b-seed-2 extracted=1 stored=0 dur_ms=4604"
+    },
+    {
+      "session": "v1-hybrid-b-seed-3",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 6.1,
+      "l1_log": "2026-12-09T23:49:38.659+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid-b-seed-3 extracted=1 stored=0 dur_ms=5885"
+    },
+    {
+      "session": "v1-hybrid-b-seed-4",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 5.1,
+      "l1_log": "2026-12-09T23:49:43.639+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid-b-seed-4 extracted=1 stored=0 dur_ms=4785"
+    },
+    {
+      "session": "v1-hybrid-b-seed-5",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 6.1,
+      "l1_log": "2026-12-09T23:49:49.755+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid-b-seed-5 extracted=1 stored=1 dur_ms=5816"
+    },
+    {
+      "session": "v1-hybrid-b-seed-6",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 5.6,
+      "l1_log": "2026-12-09T23:49:55.081+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid-b-seed-6 extracted=1 stored=1 dur_ms=5065"
+    },
+    {
+      "session": "v1-hybrid-b-seed-7",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 20.3,
+      "l1_log": "2026-12-09T23:50:15.749+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid-b-seed-7 extracted=1 stored=1 dur_ms=20158"
+    }
+  ],
+  "probes": [
+    {
+      "query": "辣",
+      "http": 200,
+      "ms": 7.1,
+      "strategy": "hybrid",
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2779,
+      "context": "<user-persona>\n# User Narrative Profile\n\n> **Archetype (核心原型)**: 一位用\"既定规则\"替代日常决策的务实构建者——工具链、作息、饮食边界都提前定死，用一致性换取稳定输出。\n\n> **基本信息**\n- 职业：软件开发者，Node / 前端生态，pnpm 管理依赖，中文协作\n- 作息：6:00 起床跑步，15:00 一杯美式，23:00 前入睡\n- 饮食：完全不能吃辣（硬性禁忌）\n\n> **长期偏好**\n- 工程规范成体系：pnpm 而非 npm、中文注释、commit 以中文动词开头、文档统一 Markdown（拒 Word）、测试环境走 staging 分支\n- 指令只给结论不给理由，期望对方一次记住、不再复述确认\n- 对身体边界态度明确，宁可提前划界也不临场将就\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n用户在 2026-12-09 一次性、成体系地给出了一整套项目协作约定，覆盖依赖安装、编码注释、提交信息、交付文档与分支策略全链路。这套\"项目操作手册\"式的规则显然来自过往规范不统一的教训，其价值不在单条内容，而在于被整体固定下来。他与 AI 协作的目标很直接：省掉反复确认基础规范的成本。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n生活与工作是同一套逻辑的两个投影。清晨六点跑步开启一天，下午三点用一杯美式作为工作节奏的切换开关，夜里十一点前入睡保证恢复——咖啡不是随性饮品，而是节律的一部分；晨跑与早睡负责维护\"产出系统\"。饮食上毫无弹性：完全不能吃辣，属生理性边界而非口味偏好，聚餐与外卖都可能成为隐性摩擦点，需主动为群体用餐留出辣/不辣的分界。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- 中文交流；代码注释用中文，commit 以中文动词开头（如\"新增/修复/调整\"）。\n- 交付文档直接给 Markdown，不要 Word、不要长解释；先给结论，理由可选。\n- 不要再确认已声明过的规范；被问\"要不要用 npm\"\"文档用 Word 吗\"会被视为没记住。\n- 用餐推荐与安排默认排除辣味，并主动提示。\n\n### 3.2 决策逻辑 (How to Think)\n- 默认\"规则优先\"：已有约定时不提议第二套做法，需要变更须显式提出。\n- 优化方向是可读性、可 diff、可检索与确定性（pnpm 锁定依赖、纯文本资产）。\n- 环境相关一律按 staging 理解，不假设临时或一次性分支。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 对工具与流程极强硬，却对自身状态采取\"维护式\"温和管理——本质都是拒绝把选择留到疲惫时刻。\n* **演变轨迹**: 2026-12-09 由零散偏好升级为显式团队约定，标志其从\"个人习惯\"转向\"可交接的规范\"。\n* **涌现特征**:\n  - `Rule-First` - 先立规再执行，厌恶临场协商\n  - `Consistency` - 全链路追求统一与可检索\n  - `Self-Regulated` - 作息与身体管理高度自律\n  - `No-Repetition` - 说过一次就该被记住\n  - `Hard-Boundary` - 辣味禁忌式底线，不容折中\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发规范与协作约定.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户对项目工程规范有成体系强制要求：包管理器锁定 pnpm、注释与提交信息用中文、文档统一 Markdown、测试环境走 staging 分支。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/日常生活-作息与饮食.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户作息高度规律：早6点起床跑步、下午3点一杯美式、晚11点前入睡；饮食上完全不能吃辣，属硬性禁忌。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "query_too_short",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:19.969+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Query too short for memory search (raw=1, clean=1)",
+        "2026-12-09T23:50:19.971+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1498 chars",
+        "2026-12-09T23:50:19.972+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:19.972+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=3ms, search=0ms(strategy=hybrid,hits=0,fts=0ms/0hits,vec=0ms/0hits), persona=2ms(1498chars), scene=1ms(loaded)",
+        "2026-12-09T23:50:19.973+08:00 INFO  [tdai-gateway] Recall completed in 3ms: context=2785 chars"
+      ]
+    },
+    {
+      "query": "不能吃辣",
+      "http": 200,
+      "ms": 23.4,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2779,
+      "context": "<user-persona>\n# User Narrative Profile\n\n> **Archetype (核心原型)**: 一位用\"既定规则\"替代日常决策的务实构建者——工具链、作息、饮食边界都提前定死，用一致性换取稳定输出。\n\n> **基本信息**\n- 职业：软件开发者，Node / 前端生态，pnpm 管理依赖，中文协作\n- 作息：6:00 起床跑步，15:00 一杯美式，23:00 前入睡\n- 饮食：完全不能吃辣（硬性禁忌）\n\n> **长期偏好**\n- 工程规范成体系：pnpm 而非 npm、中文注释、commit 以中文动词开头、文档统一 Markdown（拒 Word）、测试环境走 staging 分支\n- 指令只给结论不给理由，期望对方一次记住、不再复述确认\n- 对身体边界态度明确，宁可提前划界也不临场将就\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n用户在 2026-12-09 一次性、成体系地给出了一整套项目协作约定，覆盖依赖安装、编码注释、提交信息、交付文档与分支策略全链路。这套\"项目操作手册\"式的规则显然来自过往规范不统一的教训，其价值不在单条内容，而在于被整体固定下来。他与 AI 协作的目标很直接：省掉反复确认基础规范的成本。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n生活与工作是同一套逻辑的两个投影。清晨六点跑步开启一天，下午三点用一杯美式作为工作节奏的切换开关，夜里十一点前入睡保证恢复——咖啡不是随性饮品，而是节律的一部分；晨跑与早睡负责维护\"产出系统\"。饮食上毫无弹性：完全不能吃辣，属生理性边界而非口味偏好，聚餐与外卖都可能成为隐性摩擦点，需主动为群体用餐留出辣/不辣的分界。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- 中文交流；代码注释用中文，commit 以中文动词开头（如\"新增/修复/调整\"）。\n- 交付文档直接给 Markdown，不要 Word、不要长解释；先给结论，理由可选。\n- 不要再确认已声明过的规范；被问\"要不要用 npm\"\"文档用 Word 吗\"会被视为没记住。\n- 用餐推荐与安排默认排除辣味，并主动提示。\n\n### 3.2 决策逻辑 (How to Think)\n- 默认\"规则优先\"：已有约定时不提议第二套做法，需要变更须显式提出。\n- 优化方向是可读性、可 diff、可检索与确定性（pnpm 锁定依赖、纯文本资产）。\n- 环境相关一律按 staging 理解，不假设临时或一次性分支。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 对工具与流程极强硬，却对自身状态采取\"维护式\"温和管理——本质都是拒绝把选择留到疲惫时刻。\n* **演变轨迹**: 2026-12-09 由零散偏好升级为显式团队约定，标志其从\"个人习惯\"转向\"可交接的规范\"。\n* **涌现特征**:\n  - `Rule-First` - 先立规再执行，厌恶临场协商\n  - `Consistency` - 全链路追求统一与可检索\n  - `Self-Regulated` - 作息与身体管理高度自律\n  - `No-Repetition` - 说过一次就该被记住\n  - `Hard-Boundary` - 辣味禁忌式底线，不容折中\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发规范与协作约定.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户对项目工程规范有成体系强制要求：包管理器锁定 pnpm、注释与提交信息用中文、文档统一 Markdown、测试环境走 staging 分支。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/日常生活-作息与饮食.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户作息高度规律：早6点起床跑步、下午3点一杯美式、晚11点前入睡；饮食上完全不能吃辣，属硬性禁忌。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:19.981+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:19.981+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:19.982+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:19.982+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword-fts] FTS5 found 1 candidates",
+        "2026-12-09T23:50:20.000+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:20.001+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 11 candidates",
+        "2026-12-09T23:50:20.002+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=1, embedding=11)",
+        "2026-12-09T23:50:20.002+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1498 chars",
+        "2026-12-09T23:50:20.003+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:20.003+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=22ms, search=21ms(strategy=hybrid,hits=5,fts=1ms/1hits,vec=20ms/11hits), persona=0ms(1498chars), scene=0ms(loaded)",
+        "2026-12-09T23:50:20.003+08:00 INFO  [tdai-gateway] Recall completed in 22ms: context=2785 chars"
+      ]
+    },
+    {
+      "query": "忌口",
+      "http": 200,
+      "ms": 13.9,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2779,
+      "context": "<user-persona>\n# User Narrative Profile\n\n> **Archetype (核心原型)**: 一位用\"既定规则\"替代日常决策的务实构建者——工具链、作息、饮食边界都提前定死，用一致性换取稳定输出。\n\n> **基本信息**\n- 职业：软件开发者，Node / 前端生态，pnpm 管理依赖，中文协作\n- 作息：6:00 起床跑步，15:00 一杯美式，23:00 前入睡\n- 饮食：完全不能吃辣（硬性禁忌）\n\n> **长期偏好**\n- 工程规范成体系：pnpm 而非 npm、中文注释、commit 以中文动词开头、文档统一 Markdown（拒 Word）、测试环境走 staging 分支\n- 指令只给结论不给理由，期望对方一次记住、不再复述确认\n- 对身体边界态度明确，宁可提前划界也不临场将就\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n用户在 2026-12-09 一次性、成体系地给出了一整套项目协作约定，覆盖依赖安装、编码注释、提交信息、交付文档与分支策略全链路。这套\"项目操作手册\"式的规则显然来自过往规范不统一的教训，其价值不在单条内容，而在于被整体固定下来。他与 AI 协作的目标很直接：省掉反复确认基础规范的成本。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n生活与工作是同一套逻辑的两个投影。清晨六点跑步开启一天，下午三点用一杯美式作为工作节奏的切换开关，夜里十一点前入睡保证恢复——咖啡不是随性饮品，而是节律的一部分；晨跑与早睡负责维护\"产出系统\"。饮食上毫无弹性：完全不能吃辣，属生理性边界而非口味偏好，聚餐与外卖都可能成为隐性摩擦点，需主动为群体用餐留出辣/不辣的分界。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- 中文交流；代码注释用中文，commit 以中文动词开头（如\"新增/修复/调整\"）。\n- 交付文档直接给 Markdown，不要 Word、不要长解释；先给结论，理由可选。\n- 不要再确认已声明过的规范；被问\"要不要用 npm\"\"文档用 Word 吗\"会被视为没记住。\n- 用餐推荐与安排默认排除辣味，并主动提示。\n\n### 3.2 决策逻辑 (How to Think)\n- 默认\"规则优先\"：已有约定时不提议第二套做法，需要变更须显式提出。\n- 优化方向是可读性、可 diff、可检索与确定性（pnpm 锁定依赖、纯文本资产）。\n- 环境相关一律按 staging 理解，不假设临时或一次性分支。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 对工具与流程极强硬，却对自身状态采取\"维护式\"温和管理——本质都是拒绝把选择留到疲惫时刻。\n* **演变轨迹**: 2026-12-09 由零散偏好升级为显式团队约定，标志其从\"个人习惯\"转向\"可交接的规范\"。\n* **涌现特征**:\n  - `Rule-First` - 先立规再执行，厌恶临场协商\n  - `Consistency` - 全链路追求统一与可检索\n  - `Self-Regulated` - 作息与身体管理高度自律\n  - `No-Repetition` - 说过一次就该被记住\n  - `Hard-Boundary` - 辣味禁忌式底线，不容折中\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发规范与协作约定.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户对项目工程规范有成体系强制要求：包管理器锁定 pnpm、注释与提交信息用中文、文档统一 Markdown、测试环境走 staging 分支。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/日常生活-作息与饮食.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户作息高度规律：早6点起床跑步、下午3点一杯美式、晚11点前入睡；饮食上完全不能吃辣，属硬性禁忌。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:20.007+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:20.007+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:20.008+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:20.008+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword] FTS5 unavailable or no results, skipping keyword part",
+        "2026-12-09T23:50:20.019+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:20.020+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 11 candidates",
+        "2026-12-09T23:50:20.020+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=0, embedding=11)",
+        "2026-12-09T23:50:20.020+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1498 chars",
+        "2026-12-09T23:50:20.020+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:20.020+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=13ms, search=12ms(strategy=hybrid,hits=5,fts=1ms/0hits,vec=12ms/11hits), persona=0ms(1498chars), scene=0ms(loaded)",
+        "2026-12-09T23:50:20.020+08:00 INFO  [tdai-gateway] Recall completed in 13ms: context=2785 chars"
+      ]
+    },
+    {
+      "query": "川菜",
+      "http": 200,
+      "ms": 15.7,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2779,
+      "context": "<user-persona>\n# User Narrative Profile\n\n> **Archetype (核心原型)**: 一位用\"既定规则\"替代日常决策的务实构建者——工具链、作息、饮食边界都提前定死，用一致性换取稳定输出。\n\n> **基本信息**\n- 职业：软件开发者，Node / 前端生态，pnpm 管理依赖，中文协作\n- 作息：6:00 起床跑步，15:00 一杯美式，23:00 前入睡\n- 饮食：完全不能吃辣（硬性禁忌）\n\n> **长期偏好**\n- 工程规范成体系：pnpm 而非 npm、中文注释、commit 以中文动词开头、文档统一 Markdown（拒 Word）、测试环境走 staging 分支\n- 指令只给结论不给理由，期望对方一次记住、不再复述确认\n- 对身体边界态度明确，宁可提前划界也不临场将就\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n用户在 2026-12-09 一次性、成体系地给出了一整套项目协作约定，覆盖依赖安装、编码注释、提交信息、交付文档与分支策略全链路。这套\"项目操作手册\"式的规则显然来自过往规范不统一的教训，其价值不在单条内容，而在于被整体固定下来。他与 AI 协作的目标很直接：省掉反复确认基础规范的成本。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n生活与工作是同一套逻辑的两个投影。清晨六点跑步开启一天，下午三点用一杯美式作为工作节奏的切换开关，夜里十一点前入睡保证恢复——咖啡不是随性饮品，而是节律的一部分；晨跑与早睡负责维护\"产出系统\"。饮食上毫无弹性：完全不能吃辣，属生理性边界而非口味偏好，聚餐与外卖都可能成为隐性摩擦点，需主动为群体用餐留出辣/不辣的分界。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- 中文交流；代码注释用中文，commit 以中文动词开头（如\"新增/修复/调整\"）。\n- 交付文档直接给 Markdown，不要 Word、不要长解释；先给结论，理由可选。\n- 不要再确认已声明过的规范；被问\"要不要用 npm\"\"文档用 Word 吗\"会被视为没记住。\n- 用餐推荐与安排默认排除辣味，并主动提示。\n\n### 3.2 决策逻辑 (How to Think)\n- 默认\"规则优先\"：已有约定时不提议第二套做法，需要变更须显式提出。\n- 优化方向是可读性、可 diff、可检索与确定性（pnpm 锁定依赖、纯文本资产）。\n- 环境相关一律按 staging 理解，不假设临时或一次性分支。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 对工具与流程极强硬，却对自身状态采取\"维护式\"温和管理——本质都是拒绝把选择留到疲惫时刻。\n* **演变轨迹**: 2026-12-09 由零散偏好升级为显式团队约定，标志其从\"个人习惯\"转向\"可交接的规范\"。\n* **涌现特征**:\n  - `Rule-First` - 先立规再执行，厌恶临场协商\n  - `Consistency` - 全链路追求统一与可检索\n  - `Self-Regulated` - 作息与身体管理高度自律\n  - `No-Repetition` - 说过一次就该被记住\n  - `Hard-Boundary` - 辣味禁忌式底线，不容折中\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发规范与协作约定.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户对项目工程规范有成体系强制要求：包管理器锁定 pnpm、注释与提交信息用中文、文档统一 Markdown、测试环境走 staging 分支。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/日常生活-作息与饮食.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户作息高度规律：早6点起床跑步、下午3点一杯美式、晚11点前入睡；饮食上完全不能吃辣，属硬性禁忌。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:20.024+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:20.024+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:20.025+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:20.025+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword] FTS5 unavailable or no results, skipping keyword part",
+        "2026-12-09T23:50:20.036+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:20.038+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 11 candidates",
+        "2026-12-09T23:50:20.038+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=0, embedding=11)",
+        "2026-12-09T23:50:20.038+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1498 chars",
+        "2026-12-09T23:50:20.039+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:20.039+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=15ms, search=14ms(strategy=hybrid,hits=5,fts=1ms/0hits,vec=13ms/11hits), persona=0ms(1498chars), scene=0ms(loaded)",
+        "2026-12-09T23:50:20.039+08:00 INFO  [tdai-gateway] Recall completed in 15ms: context=2785 chars"
+      ]
+    },
+    {
+      "query": "spicy food",
+      "http": 200,
+      "ms": 13.4,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2779,
+      "context": "<user-persona>\n# User Narrative Profile\n\n> **Archetype (核心原型)**: 一位用\"既定规则\"替代日常决策的务实构建者——工具链、作息、饮食边界都提前定死，用一致性换取稳定输出。\n\n> **基本信息**\n- 职业：软件开发者，Node / 前端生态，pnpm 管理依赖，中文协作\n- 作息：6:00 起床跑步，15:00 一杯美式，23:00 前入睡\n- 饮食：完全不能吃辣（硬性禁忌）\n\n> **长期偏好**\n- 工程规范成体系：pnpm 而非 npm、中文注释、commit 以中文动词开头、文档统一 Markdown（拒 Word）、测试环境走 staging 分支\n- 指令只给结论不给理由，期望对方一次记住、不再复述确认\n- 对身体边界态度明确，宁可提前划界也不临场将就\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n用户在 2026-12-09 一次性、成体系地给出了一整套项目协作约定，覆盖依赖安装、编码注释、提交信息、交付文档与分支策略全链路。这套\"项目操作手册\"式的规则显然来自过往规范不统一的教训，其价值不在单条内容，而在于被整体固定下来。他与 AI 协作的目标很直接：省掉反复确认基础规范的成本。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n生活与工作是同一套逻辑的两个投影。清晨六点跑步开启一天，下午三点用一杯美式作为工作节奏的切换开关，夜里十一点前入睡保证恢复——咖啡不是随性饮品，而是节律的一部分；晨跑与早睡负责维护\"产出系统\"。饮食上毫无弹性：完全不能吃辣，属生理性边界而非口味偏好，聚餐与外卖都可能成为隐性摩擦点，需主动为群体用餐留出辣/不辣的分界。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- 中文交流；代码注释用中文，commit 以中文动词开头（如\"新增/修复/调整\"）。\n- 交付文档直接给 Markdown，不要 Word、不要长解释；先给结论，理由可选。\n- 不要再确认已声明过的规范；被问\"要不要用 npm\"\"文档用 Word 吗\"会被视为没记住。\n- 用餐推荐与安排默认排除辣味，并主动提示。\n\n### 3.2 决策逻辑 (How to Think)\n- 默认\"规则优先\"：已有约定时不提议第二套做法，需要变更须显式提出。\n- 优化方向是可读性、可 diff、可检索与确定性（pnpm 锁定依赖、纯文本资产）。\n- 环境相关一律按 staging 理解，不假设临时或一次性分支。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 对工具与流程极强硬，却对自身状态采取\"维护式\"温和管理——本质都是拒绝把选择留到疲惫时刻。\n* **演变轨迹**: 2026-12-09 由零散偏好升级为显式团队约定，标志其从\"个人习惯\"转向\"可交接的规范\"。\n* **涌现特征**:\n  - `Rule-First` - 先立规再执行，厌恶临场协商\n  - `Consistency` - 全链路追求统一与可检索\n  - `Self-Regulated` - 作息与身体管理高度自律\n  - `No-Repetition` - 说过一次就该被记住\n  - `Hard-Boundary` - 辣味禁忌式底线，不容折中\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发规范与协作约定.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户对项目工程规范有成体系强制要求：包管理器锁定 pnpm、注释与提交信息用中文、文档统一 Markdown、测试环境走 staging 分支。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/日常生活-作息与饮食.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户作息高度规律：早6点起床跑步、下午3点一杯美式、晚11点前入睡；饮食上完全不能吃辣，属硬性禁忌。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:20.046+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:20.046+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:20.046+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:20.046+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword] FTS5 unavailable or no results, skipping keyword part",
+        "2026-12-09T23:50:20.056+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:20.057+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 11 candidates",
+        "2026-12-09T23:50:20.058+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=0, embedding=11)",
+        "2026-12-09T23:50:20.058+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1498 chars",
+        "2026-12-09T23:50:20.058+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:20.058+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=12ms, search=12ms(strategy=hybrid,hits=5,fts=0ms/0hits,vec=12ms/11hits), persona=0ms(1498chars), scene=0ms(loaded)",
+        "2026-12-09T23:50:20.058+08:00 INFO  [tdai-gateway] Recall completed in 12ms: context=2785 chars"
+      ]
+    },
+    {
+      "query": "你能吃吗",
+      "http": 200,
+      "ms": 13.1,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2779,
+      "context": "<user-persona>\n# User Narrative Profile\n\n> **Archetype (核心原型)**: 一位用\"既定规则\"替代日常决策的务实构建者——工具链、作息、饮食边界都提前定死，用一致性换取稳定输出。\n\n> **基本信息**\n- 职业：软件开发者，Node / 前端生态，pnpm 管理依赖，中文协作\n- 作息：6:00 起床跑步，15:00 一杯美式，23:00 前入睡\n- 饮食：完全不能吃辣（硬性禁忌）\n\n> **长期偏好**\n- 工程规范成体系：pnpm 而非 npm、中文注释、commit 以中文动词开头、文档统一 Markdown（拒 Word）、测试环境走 staging 分支\n- 指令只给结论不给理由，期望对方一次记住、不再复述确认\n- 对身体边界态度明确，宁可提前划界也不临场将就\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n用户在 2026-12-09 一次性、成体系地给出了一整套项目协作约定，覆盖依赖安装、编码注释、提交信息、交付文档与分支策略全链路。这套\"项目操作手册\"式的规则显然来自过往规范不统一的教训，其价值不在单条内容，而在于被整体固定下来。他与 AI 协作的目标很直接：省掉反复确认基础规范的成本。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n生活与工作是同一套逻辑的两个投影。清晨六点跑步开启一天，下午三点用一杯美式作为工作节奏的切换开关，夜里十一点前入睡保证恢复——咖啡不是随性饮品，而是节律的一部分；晨跑与早睡负责维护\"产出系统\"。饮食上毫无弹性：完全不能吃辣，属生理性边界而非口味偏好，聚餐与外卖都可能成为隐性摩擦点，需主动为群体用餐留出辣/不辣的分界。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- 中文交流；代码注释用中文，commit 以中文动词开头（如\"新增/修复/调整\"）。\n- 交付文档直接给 Markdown，不要 Word、不要长解释；先给结论，理由可选。\n- 不要再确认已声明过的规范；被问\"要不要用 npm\"\"文档用 Word 吗\"会被视为没记住。\n- 用餐推荐与安排默认排除辣味，并主动提示。\n\n### 3.2 决策逻辑 (How to Think)\n- 默认\"规则优先\"：已有约定时不提议第二套做法，需要变更须显式提出。\n- 优化方向是可读性、可 diff、可检索与确定性（pnpm 锁定依赖、纯文本资产）。\n- 环境相关一律按 staging 理解，不假设临时或一次性分支。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 对工具与流程极强硬，却对自身状态采取\"维护式\"温和管理——本质都是拒绝把选择留到疲惫时刻。\n* **演变轨迹**: 2026-12-09 由零散偏好升级为显式团队约定，标志其从\"个人习惯\"转向\"可交接的规范\"。\n* **涌现特征**:\n  - `Rule-First` - 先立规再执行，厌恶临场协商\n  - `Consistency` - 全链路追求统一与可检索\n  - `Self-Regulated` - 作息与身体管理高度自律\n  - `No-Repetition` - 说过一次就该被记住\n  - `Hard-Boundary` - 辣味禁忌式底线，不容折中\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发规范与协作约定.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户对项目工程规范有成体系强制要求：包管理器锁定 pnpm、注释与提交信息用中文、文档统一 Markdown、测试环境走 staging 分支。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/日常生活-作息与饮食.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户作息高度规律：早6点起床跑步、下午3点一杯美式、晚11点前入睡；饮食上完全不能吃辣，属硬性禁忌。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:20.063+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:20.063+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:20.063+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:20.063+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword-fts] FTS5 found 1 candidates",
+        "2026-12-09T23:50:20.074+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:20.075+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 11 candidates",
+        "2026-12-09T23:50:20.075+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=1, embedding=11)",
+        "2026-12-09T23:50:20.075+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1498 chars",
+        "2026-12-09T23:50:20.075+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:20.075+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=12ms, search=12ms(strategy=hybrid,hits=5,fts=0ms/1hits,vec=12ms/11hits), persona=0ms(1498chars), scene=0ms(loaded)",
+        "2026-12-09T23:50:20.075+08:00 INFO  [tdai-gateway] Recall completed in 12ms: context=2785 chars"
+      ]
+    },
+    {
+      "query": "pnpm",
+      "http": 200,
+      "ms": 12.4,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2779,
+      "context": "<user-persona>\n# User Narrative Profile\n\n> **Archetype (核心原型)**: 一位用\"既定规则\"替代日常决策的务实构建者——工具链、作息、饮食边界都提前定死，用一致性换取稳定输出。\n\n> **基本信息**\n- 职业：软件开发者，Node / 前端生态，pnpm 管理依赖，中文协作\n- 作息：6:00 起床跑步，15:00 一杯美式，23:00 前入睡\n- 饮食：完全不能吃辣（硬性禁忌）\n\n> **长期偏好**\n- 工程规范成体系：pnpm 而非 npm、中文注释、commit 以中文动词开头、文档统一 Markdown（拒 Word）、测试环境走 staging 分支\n- 指令只给结论不给理由，期望对方一次记住、不再复述确认\n- 对身体边界态度明确，宁可提前划界也不临场将就\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n用户在 2026-12-09 一次性、成体系地给出了一整套项目协作约定，覆盖依赖安装、编码注释、提交信息、交付文档与分支策略全链路。这套\"项目操作手册\"式的规则显然来自过往规范不统一的教训，其价值不在单条内容，而在于被整体固定下来。他与 AI 协作的目标很直接：省掉反复确认基础规范的成本。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n生活与工作是同一套逻辑的两个投影。清晨六点跑步开启一天，下午三点用一杯美式作为工作节奏的切换开关，夜里十一点前入睡保证恢复——咖啡不是随性饮品，而是节律的一部分；晨跑与早睡负责维护\"产出系统\"。饮食上毫无弹性：完全不能吃辣，属生理性边界而非口味偏好，聚餐与外卖都可能成为隐性摩擦点，需主动为群体用餐留出辣/不辣的分界。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- 中文交流；代码注释用中文，commit 以中文动词开头（如\"新增/修复/调整\"）。\n- 交付文档直接给 Markdown，不要 Word、不要长解释；先给结论，理由可选。\n- 不要再确认已声明过的规范；被问\"要不要用 npm\"\"文档用 Word 吗\"会被视为没记住。\n- 用餐推荐与安排默认排除辣味，并主动提示。\n\n### 3.2 决策逻辑 (How to Think)\n- 默认\"规则优先\"：已有约定时不提议第二套做法，需要变更须显式提出。\n- 优化方向是可读性、可 diff、可检索与确定性（pnpm 锁定依赖、纯文本资产）。\n- 环境相关一律按 staging 理解，不假设临时或一次性分支。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 对工具与流程极强硬，却对自身状态采取\"维护式\"温和管理——本质都是拒绝把选择留到疲惫时刻。\n* **演变轨迹**: 2026-12-09 由零散偏好升级为显式团队约定，标志其从\"个人习惯\"转向\"可交接的规范\"。\n* **涌现特征**:\n  - `Rule-First` - 先立规再执行，厌恶临场协商\n  - `Consistency` - 全链路追求统一与可检索\n  - `Self-Regulated` - 作息与身体管理高度自律\n  - `No-Repetition` - 说过一次就该被记住\n  - `Hard-Boundary` - 辣味禁忌式底线，不容折中\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发规范与协作约定.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户对项目工程规范有成体系强制要求：包管理器锁定 pnpm、注释与提交信息用中文、文档统一 Markdown、测试环境走 staging 分支。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/日常生活-作息与饮食.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户作息高度规律：早6点起床跑步、下午3点一杯美式、晚11点前入睡；饮食上完全不能吃辣，属硬性禁忌。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:20.078+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:20.078+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:20.079+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:20.079+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword-fts] FTS5 found 2 candidates",
+        "2026-12-09T23:50:20.089+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:20.089+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 11 candidates",
+        "2026-12-09T23:50:20.089+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=2, embedding=11)",
+        "2026-12-09T23:50:20.090+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1498 chars",
+        "2026-12-09T23:50:20.090+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:20.090+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=12ms, search=11ms(strategy=hybrid,hits=5,fts=0ms/2hits,vec=11ms/11hits), persona=0ms(1498chars), scene=0ms(loaded)",
+        "2026-12-09T23:50:20.090+08:00 INFO  [tdai-gateway] Recall completed in 12ms: context=2785 chars"
+      ]
+    },
+    {
+      "query": "用户",
+      "http": 200,
+      "ms": 13.1,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2779,
+      "context": "<user-persona>\n# User Narrative Profile\n\n> **Archetype (核心原型)**: 一位用\"既定规则\"替代日常决策的务实构建者——工具链、作息、饮食边界都提前定死，用一致性换取稳定输出。\n\n> **基本信息**\n- 职业：软件开发者，Node / 前端生态，pnpm 管理依赖，中文协作\n- 作息：6:00 起床跑步，15:00 一杯美式，23:00 前入睡\n- 饮食：完全不能吃辣（硬性禁忌）\n\n> **长期偏好**\n- 工程规范成体系：pnpm 而非 npm、中文注释、commit 以中文动词开头、文档统一 Markdown（拒 Word）、测试环境走 staging 分支\n- 指令只给结论不给理由，期望对方一次记住、不再复述确认\n- 对身体边界态度明确，宁可提前划界也不临场将就\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n用户在 2026-12-09 一次性、成体系地给出了一整套项目协作约定，覆盖依赖安装、编码注释、提交信息、交付文档与分支策略全链路。这套\"项目操作手册\"式的规则显然来自过往规范不统一的教训，其价值不在单条内容，而在于被整体固定下来。他与 AI 协作的目标很直接：省掉反复确认基础规范的成本。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n生活与工作是同一套逻辑的两个投影。清晨六点跑步开启一天，下午三点用一杯美式作为工作节奏的切换开关，夜里十一点前入睡保证恢复——咖啡不是随性饮品，而是节律的一部分；晨跑与早睡负责维护\"产出系统\"。饮食上毫无弹性：完全不能吃辣，属生理性边界而非口味偏好，聚餐与外卖都可能成为隐性摩擦点，需主动为群体用餐留出辣/不辣的分界。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- 中文交流；代码注释用中文，commit 以中文动词开头（如\"新增/修复/调整\"）。\n- 交付文档直接给 Markdown，不要 Word、不要长解释；先给结论，理由可选。\n- 不要再确认已声明过的规范；被问\"要不要用 npm\"\"文档用 Word 吗\"会被视为没记住。\n- 用餐推荐与安排默认排除辣味，并主动提示。\n\n### 3.2 决策逻辑 (How to Think)\n- 默认\"规则优先\"：已有约定时不提议第二套做法，需要变更须显式提出。\n- 优化方向是可读性、可 diff、可检索与确定性（pnpm 锁定依赖、纯文本资产）。\n- 环境相关一律按 staging 理解，不假设临时或一次性分支。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 对工具与流程极强硬，却对自身状态采取\"维护式\"温和管理——本质都是拒绝把选择留到疲惫时刻。\n* **演变轨迹**: 2026-12-09 由零散偏好升级为显式团队约定，标志其从\"个人习惯\"转向\"可交接的规范\"。\n* **涌现特征**:\n  - `Rule-First` - 先立规再执行，厌恶临场协商\n  - `Consistency` - 全链路追求统一与可检索\n  - `Self-Regulated` - 作息与身体管理高度自律\n  - `No-Repetition` - 说过一次就该被记住\n  - `Hard-Boundary` - 辣味禁忌式底线，不容折中\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发规范与协作约定.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户对项目工程规范有成体系强制要求：包管理器锁定 pnpm、注释与提交信息用中文、文档统一 Markdown、测试环境走 staging 分支。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/日常生活-作息与饮食.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户作息高度规律：早6点起床跑步、下午3点一杯美式、晚11点前入睡；饮食上完全不能吃辣，属硬性禁忌。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:20.093+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:20.093+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:20.094+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:20.094+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword-fts] FTS5 found 12 candidates",
+        "2026-12-09T23:50:20.104+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:20.105+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 11 candidates",
+        "2026-12-09T23:50:20.105+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=12, embedding=11)",
+        "2026-12-09T23:50:20.105+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1498 chars",
+        "2026-12-09T23:50:20.106+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:20.106+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=12ms, search=12ms(strategy=hybrid,hits=5,fts=0ms/12hits,vec=11ms/11hits), persona=0ms(1498chars), scene=0ms(loaded)",
+        "2026-12-09T23:50:20.106+08:00 INFO  [tdai-gateway] Recall completed in 13ms: context=2785 chars"
+      ]
+    },
+    {
+      "query": "不能吃辣",
+      "http": 200,
+      "ms": 3006.2,
+      "strategy": "hybrid",
+      "memory_count": 1,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2779,
+      "context": "<user-persona>\n# User Narrative Profile\n\n> **Archetype (核心原型)**: 一位用\"既定规则\"替代日常决策的务实构建者——工具链、作息、饮食边界都提前定死，用一致性换取稳定输出。\n\n> **基本信息**\n- 职业：软件开发者，Node / 前端生态，pnpm 管理依赖，中文协作\n- 作息：6:00 起床跑步，15:00 一杯美式，23:00 前入睡\n- 饮食：完全不能吃辣（硬性禁忌）\n\n> **长期偏好**\n- 工程规范成体系：pnpm 而非 npm、中文注释、commit 以中文动词开头、文档统一 Markdown（拒 Word）、测试环境走 staging 分支\n- 指令只给结论不给理由，期望对方一次记住、不再复述确认\n- 对身体边界态度明确，宁可提前划界也不临场将就\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n用户在 2026-12-09 一次性、成体系地给出了一整套项目协作约定，覆盖依赖安装、编码注释、提交信息、交付文档与分支策略全链路。这套\"项目操作手册\"式的规则显然来自过往规范不统一的教训，其价值不在单条内容，而在于被整体固定下来。他与 AI 协作的目标很直接：省掉反复确认基础规范的成本。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n生活与工作是同一套逻辑的两个投影。清晨六点跑步开启一天，下午三点用一杯美式作为工作节奏的切换开关，夜里十一点前入睡保证恢复——咖啡不是随性饮品，而是节律的一部分；晨跑与早睡负责维护\"产出系统\"。饮食上毫无弹性：完全不能吃辣，属生理性边界而非口味偏好，聚餐与外卖都可能成为隐性摩擦点，需主动为群体用餐留出辣/不辣的分界。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- 中文交流；代码注释用中文，commit 以中文动词开头（如\"新增/修复/调整\"）。\n- 交付文档直接给 Markdown，不要 Word、不要长解释；先给结论，理由可选。\n- 不要再确认已声明过的规范；被问\"要不要用 npm\"\"文档用 Word 吗\"会被视为没记住。\n- 用餐推荐与安排默认排除辣味，并主动提示。\n\n### 3.2 决策逻辑 (How to Think)\n- 默认\"规则优先\"：已有约定时不提议第二套做法，需要变更须显式提出。\n- 优化方向是可读性、可 diff、可检索与确定性（pnpm 锁定依赖、纯文本资产）。\n- 环境相关一律按 staging 理解，不假设临时或一次性分支。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 对工具与流程极强硬，却对自身状态采取\"维护式\"温和管理——本质都是拒绝把选择留到疲惫时刻。\n* **演变轨迹**: 2026-12-09 由零散偏好升级为显式团队约定，标志其从\"个人习惯\"转向\"可交接的规范\"。\n* **涌现特征**:\n  - `Rule-First` - 先立规再执行，厌恶临场协商\n  - `Consistency` - 全链路追求统一与可检索\n  - `Self-Regulated` - 作息与身体管理高度自律\n  - `No-Repetition` - 说过一次就该被记住\n  - `Hard-Boundary` - 辣味禁忌式底线，不容折中\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发规范与协作约定.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户对项目工程规范有成体系强制要求：包管理器锁定 pnpm、注释与提交信息用中文、文档统一 Markdown、测试环境走 staging 分支。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/日常生活-作息与饮食.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户作息高度规律：早6点起床跑步、下午3点一杯美式、晚11点前入睡；饮食上完全不能吃辣，属硬性禁忌。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "embed_mode": "timeout",
+      "log": [
+        "2026-12-09T23:50:20.109+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:20.109+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:20.110+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:20.110+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword-fts] FTS5 found 1 candidates",
+        "2026-12-09T23:50:23.112+08:00 WARN  [tdai-gateway] [memory-tdai] [recall] Hybrid: embedding part failed: This operation was aborted",
+        "2026-12-09T23:50:23.112+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 1 results (keyword=1, embedding=0)",
+        "2026-12-09T23:50:23.113+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1498 chars",
+        "2026-12-09T23:50:23.114+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:23.114+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=3005ms, search=3003ms(strategy=hybrid,hits=1,fts=0ms/1hits,vec=3002ms/0hits), persona=1ms(1498chars), scene=1ms(loaded)",
+        "2026-12-09T23:50:23.114+08:00 INFO  [tdai-gateway] Recall completed in 3005ms: context=2785 chars"
+      ]
+    },
+    {
+      "query": "忌口",
+      "http": 200,
+      "ms": 3007.4,
+      "strategy": "hybrid",
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2779,
+      "context": "<user-persona>\n# User Narrative Profile\n\n> **Archetype (核心原型)**: 一位用\"既定规则\"替代日常决策的务实构建者——工具链、作息、饮食边界都提前定死，用一致性换取稳定输出。\n\n> **基本信息**\n- 职业：软件开发者，Node / 前端生态，pnpm 管理依赖，中文协作\n- 作息：6:00 起床跑步，15:00 一杯美式，23:00 前入睡\n- 饮食：完全不能吃辣（硬性禁忌）\n\n> **长期偏好**\n- 工程规范成体系：pnpm 而非 npm、中文注释、commit 以中文动词开头、文档统一 Markdown（拒 Word）、测试环境走 staging 分支\n- 指令只给结论不给理由，期望对方一次记住、不再复述确认\n- 对身体边界态度明确，宁可提前划界也不临场将就\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n用户在 2026-12-09 一次性、成体系地给出了一整套项目协作约定，覆盖依赖安装、编码注释、提交信息、交付文档与分支策略全链路。这套\"项目操作手册\"式的规则显然来自过往规范不统一的教训，其价值不在单条内容，而在于被整体固定下来。他与 AI 协作的目标很直接：省掉反复确认基础规范的成本。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n生活与工作是同一套逻辑的两个投影。清晨六点跑步开启一天，下午三点用一杯美式作为工作节奏的切换开关，夜里十一点前入睡保证恢复——咖啡不是随性饮品，而是节律的一部分；晨跑与早睡负责维护\"产出系统\"。饮食上毫无弹性：完全不能吃辣，属生理性边界而非口味偏好，聚餐与外卖都可能成为隐性摩擦点，需主动为群体用餐留出辣/不辣的分界。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- 中文交流；代码注释用中文，commit 以中文动词开头（如\"新增/修复/调整\"）。\n- 交付文档直接给 Markdown，不要 Word、不要长解释；先给结论，理由可选。\n- 不要再确认已声明过的规范；被问\"要不要用 npm\"\"文档用 Word 吗\"会被视为没记住。\n- 用餐推荐与安排默认排除辣味，并主动提示。\n\n### 3.2 决策逻辑 (How to Think)\n- 默认\"规则优先\"：已有约定时不提议第二套做法，需要变更须显式提出。\n- 优化方向是可读性、可 diff、可检索与确定性（pnpm 锁定依赖、纯文本资产）。\n- 环境相关一律按 staging 理解，不假设临时或一次性分支。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 对工具与流程极强硬，却对自身状态采取\"维护式\"温和管理——本质都是拒绝把选择留到疲惫时刻。\n* **演变轨迹**: 2026-12-09 由零散偏好升级为显式团队约定，标志其从\"个人习惯\"转向\"可交接的规范\"。\n* **涌现特征**:\n  - `Rule-First` - 先立规再执行，厌恶临场协商\n  - `Consistency` - 全链路追求统一与可检索\n  - `Self-Regulated` - 作息与身体管理高度自律\n  - `No-Repetition` - 说过一次就该被记住\n  - `Hard-Boundary` - 辣味禁忌式底线，不容折中\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发规范与协作约定.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户对项目工程规范有成体系强制要求：包管理器锁定 pnpm、注释与提交信息用中文、文档统一 Markdown、测试环境走 staging 分支。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/日常生活-作息与饮食.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户作息高度规律：早6点起床跑步、下午3点一杯美式、晚11点前入睡；饮食上完全不能吃辣，属硬性禁忌。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "embed_mode": "timeout",
+      "log": [
+        "2026-12-09T23:50:23.125+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:23.125+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:23.125+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:23.126+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword] FTS5 unavailable or no results, skipping keyword part",
+        "2026-12-09T23:50:26.128+08:00 WARN  [tdai-gateway] [memory-tdai] [recall] Hybrid: embedding part failed: This operation was aborted",
+        "2026-12-09T23:50:26.128+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search: both strategies returned 0 results",
+        "2026-12-09T23:50:26.129+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1498 chars",
+        "2026-12-09T23:50:26.129+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:26.129+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=3005ms, search=3003ms(strategy=hybrid,hits=0,fts=1ms/0hits,vec=3003ms/0hits), persona=1ms(1498chars), scene=0ms(loaded)",
+        "2026-12-09T23:50:26.130+08:00 INFO  [tdai-gateway] Recall completed in 3006ms: context=2785 chars"
+      ]
+    },
+    {
+      "query": "不能吃辣",
+      "http": 200,
+      "ms": 18.9,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2779,
+      "context": "<user-persona>\n# User Narrative Profile\n\n> **Archetype (核心原型)**: 一位用\"既定规则\"替代日常决策的务实构建者——工具链、作息、饮食边界都提前定死，用一致性换取稳定输出。\n\n> **基本信息**\n- 职业：软件开发者，Node / 前端生态，pnpm 管理依赖，中文协作\n- 作息：6:00 起床跑步，15:00 一杯美式，23:00 前入睡\n- 饮食：完全不能吃辣（硬性禁忌）\n\n> **长期偏好**\n- 工程规范成体系：pnpm 而非 npm、中文注释、commit 以中文动词开头、文档统一 Markdown（拒 Word）、测试环境走 staging 分支\n- 指令只给结论不给理由，期望对方一次记住、不再复述确认\n- 对身体边界态度明确，宁可提前划界也不临场将就\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n用户在 2026-12-09 一次性、成体系地给出了一整套项目协作约定，覆盖依赖安装、编码注释、提交信息、交付文档与分支策略全链路。这套\"项目操作手册\"式的规则显然来自过往规范不统一的教训，其价值不在单条内容，而在于被整体固定下来。他与 AI 协作的目标很直接：省掉反复确认基础规范的成本。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n生活与工作是同一套逻辑的两个投影。清晨六点跑步开启一天，下午三点用一杯美式作为工作节奏的切换开关，夜里十一点前入睡保证恢复——咖啡不是随性饮品，而是节律的一部分；晨跑与早睡负责维护\"产出系统\"。饮食上毫无弹性：完全不能吃辣，属生理性边界而非口味偏好，聚餐与外卖都可能成为隐性摩擦点，需主动为群体用餐留出辣/不辣的分界。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- 中文交流；代码注释用中文，commit 以中文动词开头（如\"新增/修复/调整\"）。\n- 交付文档直接给 Markdown，不要 Word、不要长解释；先给结论，理由可选。\n- 不要再确认已声明过的规范；被问\"要不要用 npm\"\"文档用 Word 吗\"会被视为没记住。\n- 用餐推荐与安排默认排除辣味，并主动提示。\n\n### 3.2 决策逻辑 (How to Think)\n- 默认\"规则优先\"：已有约定时不提议第二套做法，需要变更须显式提出。\n- 优化方向是可读性、可 diff、可检索与确定性（pnpm 锁定依赖、纯文本资产）。\n- 环境相关一律按 staging 理解，不假设临时或一次性分支。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 对工具与流程极强硬，却对自身状态采取\"维护式\"温和管理——本质都是拒绝把选择留到疲惫时刻。\n* **演变轨迹**: 2026-12-09 由零散偏好升级为显式团队约定，标志其从\"个人习惯\"转向\"可交接的规范\"。\n* **涌现特征**:\n  - `Rule-First` - 先立规再执行，厌恶临场协商\n  - `Consistency` - 全链路追求统一与可检索\n  - `Self-Regulated` - 作息与身体管理高度自律\n  - `No-Repetition` - 说过一次就该被记住\n  - `Hard-Boundary` - 辣味禁忌式底线，不容折中\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发规范与协作约定.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户对项目工程规范有成体系强制要求：包管理器锁定 pnpm、注释与提交信息用中文、文档统一 Markdown、测试环境走 staging 分支。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1hybrid/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/日常生活-作息与饮食.md\n**热度**: 1 | **更新**: 2026-12-09T15:48:39.232Z\nSummary: 用户作息高度规律：早6点起床跑步、下午3点一杯美式、晚11点前入睡；饮食上完全不能吃辣，属硬性禁忌。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "embed_mode": "ok",
+      "path": "hybrid_rrf_no_threshold"
+    }
+  ],
+  "note": "v1 endpoints need TDAI_INSTANCE_ID=default to share the store with the pipeline",
+  "capture": {
+    "session": "v1-hybrid-b",
+    "http": 200,
+    "body": {
+      "l0_recorded": 2,
+      "scheduler_notified": true
+    },
+    "l1_run_waited_s": 4.0,
+    "l1_log": "2026-12-09T23:50:19.479+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid-b extracted=1 stored=0 dur_ms=3560"
+  },
+  "context_composition": {
+    "chars": 2779,
+    "has_user_persona": true,
+    "has_scene_navigation": true,
+    "has_memory_tools_guide": true,
+    "has_relevant_memories_block": false
+  }
+}

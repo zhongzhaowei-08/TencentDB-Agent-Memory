@@ -1,0 +1,61 @@
+# ============================================================
+# TDAI Gateway — experiment config (standalone, BM25 only)
+# ============================================================
+# Identical to tdai-gateway.hybrid.yaml except memory.embedding.provider = none,
+# i.e. the zero-config default: semantic recall is off and `recall.strategy:
+# hybrid` silently degrades to keyword-only search.
+
+deployMode: standalone
+stateBackend: "local"
+
+server:
+  port: 8420
+  host: "127.0.0.1"
+
+data:
+  baseDir: "~/.memory-tencentdb/memory-tdai"
+
+llm:
+  baseUrl: "https://api.openai.com/v1"
+  apiKey: "${TDAI_LLM_API_KEY}"
+  model: "gpt-4o"
+  maxTokens: 4096
+  timeoutMs: 120000
+
+memory:
+  capture:
+    enabled: true
+
+  extraction:
+    enabled: true
+    enableDedup: true
+    maxMemoriesPerSession: 20
+
+  persona:
+    triggerEveryN: 50
+    maxScenes: 15
+    triggerMode: current
+
+  pipeline:
+    everyNConversations: 5
+    enableWarmup: true
+    l1IdleTimeoutSeconds: 600
+    l2DelayAfterL1Seconds: 90
+    l2MinIntervalSeconds: 900
+    l2MaxIntervalSeconds: 3600
+
+  recall:
+    enabled: true
+    maxResults: 5
+    scoreThreshold: 0.3
+    strategy: "hybrid"
+    timeoutMs: 5000
+
+  storeBackend: "sqlite"
+
+  embedding:
+    provider: "none"
+
+  bm25:
+    enabled: true
+    language: "zh"

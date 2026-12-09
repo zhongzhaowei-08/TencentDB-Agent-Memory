@@ -1,0 +1,52 @@
+{
+  "db": "/var/folders/64/fyn8w5193ls26xszy4kzvb7r0000gn/T/tdb-exp9-Rvrzxp/vectors.db",
+  "inserted": [
+    {
+      "id": "m_target",
+      "team": "teamA",
+      "user": "u1",
+      "version": 0
+    },
+    {
+      "id": "m_other_user",
+      "team": "teamA",
+      "user": "u2",
+      "version": 7
+    },
+    {
+      "id": "m_other_team",
+      "team": "teamB",
+      "user": "u9",
+      "version": 3
+    }
+  ],
+  "query_recordIds_target": [
+    "m_target",
+    "m_other_user",
+    "m_other_team"
+  ],
+  "expected": [
+    "m_target"
+  ],
+  "query_recordIds_missing": [
+    "m_target",
+    "m_other_user",
+    "m_other_team"
+  ],
+  "expected_missing": [],
+  "query_recordIds_target_with_isolation": [
+    "m_target"
+  ],
+  "derived": {
+    "next_version": 8,
+    "expected_next_version": 1,
+    "timestamp_trail": [
+      "2026-01-01T00:00:00.000Z",
+      "2026-02-02T00:00:00.000Z",
+      "2026-03-03T00:00:00.000Z",
+      "2026-12-09T15:19:09.705Z"
+    ],
+    "expected_trail_contains_only_target": true
+  },
+  "pass": false
+}

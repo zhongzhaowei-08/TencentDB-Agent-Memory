@@ -1,0 +1,110 @@
+{
+  "tag": "hybrid",
+  "cards": [
+    {
+      "id": "m_1796828882606_c595997f",
+      "type": "persona",
+      "score": null,
+      "content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "background": "我（AI）在记录用户完全不能吃辣的严格饮食禁忌",
+      "version": 0,
+      "created_at": "2026-12-09T15:08:02.607Z",
+      "updated_at": "2026-12-09T15:08:02.607Z"
+    }
+  ],
+  "queries": [
+    {
+      "query": "辣",
+      "hits": 1,
+      "top_score": 0.03278688524590164,
+      "top_content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "ms": 12.5,
+      "raw_cosine_to_card": 0.3493
+    },
+    {
+      "query": "不能吃辣",
+      "hits": 1,
+      "top_score": 0.03278688524590164,
+      "top_content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "ms": 12.8,
+      "raw_cosine_to_card": 0.6586
+    },
+    {
+      "query": "吃辣",
+      "hits": 1,
+      "top_score": 0.03278688524590164,
+      "top_content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "ms": 11.9,
+      "raw_cosine_to_card": 0.5296
+    },
+    {
+      "query": "辣味食物",
+      "hits": 1,
+      "top_score": 0.03278688524590164,
+      "top_content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "ms": 19.6,
+      "raw_cosine_to_card": 0.5118
+    },
+    {
+      "query": "忌口",
+      "hits": 1,
+      "top_score": 0.4025101065635681,
+      "top_content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "ms": 172.4,
+      "raw_cosine_to_card": 0.4025
+    },
+    {
+      "query": "川菜",
+      "hits": 1,
+      "top_score": 0.16318589448928833,
+      "top_content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "ms": 13.4,
+      "raw_cosine_to_card": 0.1632
+    },
+    {
+      "query": "spicy food",
+      "hits": 1,
+      "top_score": 0.32728302478790283,
+      "top_content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "ms": 11.4,
+      "raw_cosine_to_card": 0.3273
+    },
+    {
+      "query": "你能吃吗",
+      "hits": 1,
+      "top_score": 0.03278688524590164,
+      "top_content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "ms": 13.8,
+      "raw_cosine_to_card": 0.2959
+    },
+    {
+      "query": "火锅",
+      "hits": 1,
+      "top_score": 0.18536901473999023,
+      "top_content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "ms": 12.1,
+      "raw_cosine_to_card": 0.1854
+    },
+    {
+      "query": "跑步",
+      "hits": 1,
+      "top_score": 0.0414503812789917,
+      "top_content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "ms": 11.5,
+      "raw_cosine_to_card": 0.0415
+    }
+  ],
+  "hit_queries": [
+    "辣",
+    "不能吃辣",
+    "吃辣",
+    "辣味食物",
+    "忌口",
+    "川菜",
+    "spicy food",
+    "你能吃吗",
+    "火锅",
+    "跑步"
+  ],
+  "miss_queries": []
+}

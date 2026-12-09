@@ -1,0 +1,221 @@
+{
+  "tag": "nollm",
+  "l0_add": {
+    "http": 200,
+    "ms": 181.6
+  },
+  "l0_messages": 2,
+  "samples": [
+    {
+      "t": 0.0,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 2.7,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 5.0,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 1.8,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 10.0,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 1.6,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 15.1,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 3.8,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 20.1,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 1.7,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 25.1,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 7.7,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 30.1,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 4.6,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 35.2,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 2.4,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 40.2,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 5.3,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 45.2,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 10.1,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 50.2,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 4.6,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 55.3,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 5.1,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 60.3,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 6.4,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 65.3,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 4.5,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 70.3,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 5.7,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 75.3,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 1.8,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 80.4,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 2.6,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 85.4,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 1.1,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 90.4,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 1.6,
+      "l0_search_hits": 1
+    },
+    {
+      "t": 95.4,
+      "l1_total": 0,
+      "l1_search_hits": 0,
+      "l1_search_http": 200,
+      "l1_search_ms": 3.6,
+      "l0_search_hits": 1
+    }
+  ],
+  "health": {
+    "http": 200,
+    "status": "ok"
+  },
+  "log": [
+    "2026-12-09T23:24:03.723+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] FTS5 tables initialized (l1_fts, l0_fts) [schema v2 — jieba segmented]",
+    "2026-12-09T23:24:03.755+08:00 WARN  [tdai-gateway] [tdai-gateway][v2] ensureChatMemoryAsset failed (team=e7b agent=a1): cannot ensure chat_memory asset: agent a1 not found",
+    "2026-12-09T23:24:03.828+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e7b-s1] Threshold reached (1), L1 task enqueued",
+    "[observability][console][middleware] WITH_SPAN name=core.l1.extraction",
+    "2026-12-09T23:24:03.829+08:00 INFO  [tdai-gateway] [memory-tdai] [pipeline-factory] [l1] Session e7b-s1: l1_cursor=(start)",
+    "2026-12-09T23:24:03.829+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-factory] [l1] L0 data source: VectorStore DB, fetched 2 rows (limit=20)",
+    "2026-12-09T23:24:03.829+08:00 INFO  [tdai-gateway] [memory-tdai] [pipeline-factory] [l1] Processing 2 L0 messages across 1 sessionId group(s) for session e7b-s1 (queried=2, sliceEnd=2, hasMore=false, hasFullBacklog=false)",
+    "2026-12-09T23:24:03.830+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-factory] [l1] Group sessionId=e7b-s1: 2 messages",
+    "2026-12-09T23:24:03.830+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract start: sessionKey=e7b-s1 new=2 background=0 qualified=2 input=2",
+    "2026-12-09T23:24:03.831+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-extractor] [l1-debug] ENTRY taskId=l1-extraction, promptMode=chat, newMsgs=2, bgMsgs=0, userPromptLen=395, sysPromptLen=2369, model=(default), previousSceneName=(none), runnerKind=llmRunner",
+    "2026-12-09T23:24:03.831+08:00 DEBUG [tdai-gateway] [memory-tdai] [standalone-runner] [exp] run() start: taskId=l1-extraction, model=dummy-model, tools=false, timeout=180000ms",
+    "2026-12-09T23:24:03.870+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:24:08.885+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:24:09.891+08:00 ERROR [tdai-gateway] [memory-tdai] [standalone-runner] [exp] run() failed after 6060ms: Failed after 3 attempts. Last error: Cannot connect to API: bad port",
+    "2026-12-09T23:24:09.891+08:00 ERROR [tdai-gateway] 【P1】[memory-tdai][l1-extractor] LLM extraction failed: Failed after 3 attempts. Last error: Cannot connect to API: bad port",
+    "2026-12-09T23:24:09.892+08:00 WARN  [tdai-gateway] 【P1】[memory-tdai][l1-extractor] l1-empty reason=llm_error sessionKey=e7b-s1 msg=Failed after 3 attempts. Last error: Cannot connect to API: bad port",
+    "2026-12-09T23:24:09.895+08:00 INFO  [tdai-gateway] [checkpoint] markL1ExtractionComplete session=e7b-s1: extracted=0, cursor=1796829843756, lastScene=\"(unchanged)\"",
+    "2026-12-09T23:24:09.895+08:00 INFO  [tdai-gateway] [memory-tdai] [pipeline-factory] [l1] L1 complete: extracted=0, stored=0 (1 group(s)) dur_ms=6066",
+    "[observability][console][trace] SPAN_END name=core.l1.extraction duration=6067ms attrs={\"instance_id\":\"exp\",\"session_id\":\"e7b-s1\",\"task_type\":\"L1\",\"task_id\":\"L1-e7b-s1-1796829843827\",\"event_name\":\"core.l1.extraction\",\"messaging.system\":\"redis_stream\",\"messaging.operation\":\"process\"}",
+    "2026-12-09T23:24:09.896+08:00 DEBUG [tdai-gateway] [pipeline-worker] [exp/e7b-s1] L1 done → L2 timer advanced (e7b-s1)",
+    "2026-12-09T23:24:09.896+08:00 DEBUG [tdai-gateway] [pipeline-worker] Task completed: L1 [exp/e7b-s1]",
+    "2026-12-09T23:24:13.902+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:24:18.927+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:24:23.950+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:24:28.972+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:24:33.998+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:24:39.022+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:24:44.048+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:24:49.074+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:24:54.100+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:24:59.120+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:25:04.142+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:25:09.164+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:25:14.188+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:25:19.209+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:25:24.225+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:25:29.237+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:25:34.248+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "2026-12-09T23:25:39.256+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-count] total=0",
+    "[observability][console][middleware] WITH_SPAN name=core.l2.extraction",
+    "2026-12-09T23:25:39.949+08:00 INFO  [tdai-gateway] [memory-tdai][sqlite] [L1-query] filter={sessionKey=e7b-s1, sessionId=(all), teamId=(all), userId=(all), agentId=(all), taskId=(all), updatedAfter=(none)}, returned 0 record(s)",
+    "2026-12-09T23:25:39.949+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-factory] [L2] No new L1 records since cursor (session=e7b-s1, updatedAfter=(full)), skipping scene extraction",
+    "[observability][console][trace] SPAN_END name=core.l2.extraction duration=13ms attrs={\"instance_id\":\"exp\",\"session_id\":\"e7b-s1\",\"task_type\":\"L2\",\"task_id\":\"L2-e7b-s1-1796829939934\",\"event_name\":\"core.l2.extraction\",\"messaging.system\":\"redis_stream\",\"messaging.operation\":\"process\"}",
+    "2026-12-09T23:25:39.949+08:00 DEBUG [tdai-gateway] [pipeline-worker] [exp/e7b-s1] L2 skipped (no new data), not arming timer or enqueuing L3",
+    "2026-12-09T23:25:39.950+08:00 DEBUG [tdai-gateway] [pipeline-worker] Task completed: L2 [exp/e7b-s1]"
+  ]
+}

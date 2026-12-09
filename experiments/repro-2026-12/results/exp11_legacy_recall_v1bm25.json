@@ -1,0 +1,299 @@
+{
+  "tag": "v1bm25",
+  "base": "http://127.0.0.1:8424",
+  "session": "v1-bm25-d",
+  "session_id": null,
+  "seeds": [
+    {
+      "session": "v1-bm25-d-seed-1",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 6.1,
+      "l1_log": "2026-12-09T23:49:28.579+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-bm25-d-seed-1 extracted=1 stored=1 dur_ms=5942"
+    },
+    {
+      "session": "v1-bm25-d-seed-2",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 8.6,
+      "l1_log": "2026-12-09T23:49:36.886+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-bm25-d-seed-2 extracted=1 stored=1 dur_ms=8131"
+    },
+    {
+      "session": "v1-bm25-d-seed-3",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 8.6,
+      "l1_log": "2026-12-09T23:49:45.584+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-bm25-d-seed-3 extracted=1 stored=1 dur_ms=8212"
+    },
+    {
+      "session": "v1-bm25-d-seed-4",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 7.6,
+      "l1_log": "2026-12-09T23:49:53.402+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-bm25-d-seed-4 extracted=1 stored=0 dur_ms=7382"
+    },
+    {
+      "session": "v1-bm25-d-seed-5",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 6.1,
+      "l1_log": "2026-12-09T23:49:59.593+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-bm25-d-seed-5 extracted=1 stored=1 dur_ms=5937"
+    },
+    {
+      "session": "v1-bm25-d-seed-6",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 5.6,
+      "l1_log": "2026-12-09T23:50:05.040+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-bm25-d-seed-6 extracted=1 stored=0 dur_ms=5287"
+    },
+    {
+      "session": "v1-bm25-d-seed-7",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 5.6,
+      "l1_log": "2026-12-09T23:50:10.928+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-bm25-d-seed-7 extracted=1 stored=1 dur_ms=5573"
+    }
+  ],
+  "probes": [
+    {
+      "query": "辣",
+      "http": 200,
+      "ms": 3.6,
+      "strategy": "hybrid",
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2572,
+      "context": "<user-persona>\n# 用户叙事画像\n\n> **Archetype (核心原型)**: 一位习惯把自己的边界一次性说明白、用绝对清晰的规则减少反复沟通成本的\"前置声明型\"使用者。\n\n> **基本信息**\n- 饮食禁忌：完全不能吃辣（严格、无例外）\n- 其他人口统计学信息：暂无\n\n> **长期偏好**\n- 一切餐饮选择按\"零辣\"标准筛选：点餐、聚餐、外卖均适用\n- 不接受\"微辣\"\"少辣\"这类模糊折中方案\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n\n目前可确知的核心事实只有一条：用户在饮食上完全不能吃辣，并且是以\"禁忌\"而非\"不喜欢\"的方式定义的。这条信息没有背景补充——不知道触发场景是被询问口味，还是过往踩雷后的总结，因此具体的成因（生理不适、健康医嘱或纯粹口味）仍待确认。可以确定的是，这是一条优先级最高的硬性约束，会在所有与食物相关的场景中反复生效。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n\n用户对饮食的态度偏向\"排除法\"而非\"探索法\"：先划掉一整个类别，再在剩余空间里做选择。这种表达带着明确的绝对化措辞，暗示其对餐饮体验的容错度不高、更看重确定性。在社交聚餐与选店时，用户很可能长期处于\"先确认有没有不辣的选项\"的默认心态，这也让饮食这件事带有一定的社交协调成本。除此之外的兴趣、消费习惯暂无信息。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- **默认零辣**：任何涉及餐厅推荐、菜谱、外卖、聚餐安排的输出，都先过一遍\"无辣\"过滤，不要反问\"能不能吃一点辣\"。\n- **不要用模糊词**：避免\"微辣也可以吧\"\"少放点辣提味\"这类折中建议，用户的表述已明确排除了这个区间。\n- **边界要前置**：用户习惯一次性把限制说清，Agent 也应把相关约束一次性摆明，而不是逐步试探。\n\n### 3.2 决策逻辑 (How to Think)\n- 把\"忌辣\"当作**硬约束**而非软偏好，在推荐逻辑中置于最高优先级。\n- 用户用\"禁忌\"一词，意味着背后可能有身体层面的确定性判断；不追问成因，但遇到餐饮场景默认按最严格标准执行。\n- 待澄清的边界：花椒的麻、黑胡椒、咖喱等边缘刺激是否同样排除。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 信息量极少却表达极绝对——用户用一条简短红线换取了长期的沟通效率，防御性与高效性在此并存。\n* **演变轨迹**: 暂无历史演变记录，本次为首次画像建立。\n* **涌现特征**:\n  - `零辣红线` - 完全忌辣，无任何例外\n  - `绝对化表达` - 倾向\"完全\"\"严格\"式措辞\n  - `边界前置` - 习惯先声明限制再谈其他\n  - `高确定性需求` - 对模糊折中方案容忍度低\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发工具与工程规范.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户的工程与产出规范：项目统一用 pnpm 拒用 npm，代码注释一律中文，提交记录以中文动词开头，文档统一 Markdown 不用 Word。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/生活习惯-作息与自律.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户高度规律的日常节律：早 6 点起床跑步、晚 11 点前入睡、每天下午三点一杯美式咖啡，并延续零辣饮食的硬性边界。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "query_too_short",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:15.050+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Query too short for memory search (raw=1, clean=1)",
+        "2026-12-09T23:50:15.051+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1277 chars",
+        "2026-12-09T23:50:15.051+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:15.051+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=1ms, search=0ms(strategy=hybrid,hits=0,fts=0ms/0hits,vec=0ms/0hits), persona=1ms(1277chars), scene=1ms(loaded)",
+        "2026-12-09T23:50:15.051+08:00 INFO  [tdai-gateway] Recall completed in 1ms: context=2578 chars"
+      ]
+    },
+    {
+      "query": "不能吃辣",
+      "http": 200,
+      "ms": 3.0,
+      "strategy": "hybrid",
+      "memory_count": 1,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2572,
+      "context": "<user-persona>\n# 用户叙事画像\n\n> **Archetype (核心原型)**: 一位习惯把自己的边界一次性说明白、用绝对清晰的规则减少反复沟通成本的\"前置声明型\"使用者。\n\n> **基本信息**\n- 饮食禁忌：完全不能吃辣（严格、无例外）\n- 其他人口统计学信息：暂无\n\n> **长期偏好**\n- 一切餐饮选择按\"零辣\"标准筛选：点餐、聚餐、外卖均适用\n- 不接受\"微辣\"\"少辣\"这类模糊折中方案\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n\n目前可确知的核心事实只有一条：用户在饮食上完全不能吃辣，并且是以\"禁忌\"而非\"不喜欢\"的方式定义的。这条信息没有背景补充——不知道触发场景是被询问口味，还是过往踩雷后的总结，因此具体的成因（生理不适、健康医嘱或纯粹口味）仍待确认。可以确定的是，这是一条优先级最高的硬性约束，会在所有与食物相关的场景中反复生效。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n\n用户对饮食的态度偏向\"排除法\"而非\"探索法\"：先划掉一整个类别，再在剩余空间里做选择。这种表达带着明确的绝对化措辞，暗示其对餐饮体验的容错度不高、更看重确定性。在社交聚餐与选店时，用户很可能长期处于\"先确认有没有不辣的选项\"的默认心态，这也让饮食这件事带有一定的社交协调成本。除此之外的兴趣、消费习惯暂无信息。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- **默认零辣**：任何涉及餐厅推荐、菜谱、外卖、聚餐安排的输出，都先过一遍\"无辣\"过滤，不要反问\"能不能吃一点辣\"。\n- **不要用模糊词**：避免\"微辣也可以吧\"\"少放点辣提味\"这类折中建议，用户的表述已明确排除了这个区间。\n- **边界要前置**：用户习惯一次性把限制说清，Agent 也应把相关约束一次性摆明，而不是逐步试探。\n\n### 3.2 决策逻辑 (How to Think)\n- 把\"忌辣\"当作**硬约束**而非软偏好，在推荐逻辑中置于最高优先级。\n- 用户用\"禁忌\"一词，意味着背后可能有身体层面的确定性判断；不追问成因，但遇到餐饮场景默认按最严格标准执行。\n- 待澄清的边界：花椒的麻、黑胡椒、咖喱等边缘刺激是否同样排除。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 信息量极少却表达极绝对——用户用一条简短红线换取了长期的沟通效率，防御性与高效性在此并存。\n* **演变轨迹**: 暂无历史演变记录，本次为首次画像建立。\n* **涌现特征**:\n  - `零辣红线` - 完全忌辣，无任何例外\n  - `绝对化表达` - 倾向\"完全\"\"严格\"式措辞\n  - `边界前置` - 习惯先声明限制再谈其他\n  - `高确定性需求` - 对模糊折中方案容忍度低\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发工具与工程规范.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户的工程与产出规范：项目统一用 pnpm 拒用 npm，代码注释一律中文，提交记录以中文动词开头，文档统一 Markdown 不用 Word。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/生活习惯-作息与自律.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户高度规律的日常节律：早 6 点起床跑步、晚 11 点前入睡、每天下午三点一杯美式咖啡，并延续零辣饮食的硬性边界。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "above_threshold",
+      "fts_raw": [
+        "(1): id=m_1796830683048_ea81210b score=0.881725"
+      ],
+      "log": [
+        "2026-12-09T23:50:15.060+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=false, vectorStore=available, embeddingService=UNAVAILABLE, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:15.060+08:00 WARN  [tdai-gateway] [memory-tdai] [recall] Strategy \"hybrid\" requested but EmbeddingService not available, falling back to keyword",
+        "2026-12-09T23:50:15.060+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: keyword (configured: hybrid)",
+        "2026-12-09T23:50:15.060+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] Using FTS5 BM25 search: query=\"\"不能\" OR \"吃\" OR \"辣\"\"",
+        "2026-12-09T23:50:15.060+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] FTS5 raw results (1): id=m_1796830683048_ea81210b score=0.881725",
+        "2026-12-09T23:50:15.060+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] FTS5 found 1 results (from 1 raw, threshold=0.3)",
+        "2026-12-09T23:50:15.061+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1277 chars",
+        "2026-12-09T23:50:15.061+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:15.062+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=2ms, search=1ms(strategy=hybrid,hits=1,fts=0ms/1hits,vec=0ms/0hits), persona=1ms(1277chars), scene=0ms(loaded)",
+        "2026-12-09T23:50:15.062+08:00 INFO  [tdai-gateway] Recall completed in 2ms: context=2578 chars"
+      ]
+    },
+    {
+      "query": "忌口",
+      "http": 200,
+      "ms": 4.3,
+      "strategy": "hybrid",
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2572,
+      "context": "<user-persona>\n# 用户叙事画像\n\n> **Archetype (核心原型)**: 一位习惯把自己的边界一次性说明白、用绝对清晰的规则减少反复沟通成本的\"前置声明型\"使用者。\n\n> **基本信息**\n- 饮食禁忌：完全不能吃辣（严格、无例外）\n- 其他人口统计学信息：暂无\n\n> **长期偏好**\n- 一切餐饮选择按\"零辣\"标准筛选：点餐、聚餐、外卖均适用\n- 不接受\"微辣\"\"少辣\"这类模糊折中方案\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n\n目前可确知的核心事实只有一条：用户在饮食上完全不能吃辣，并且是以\"禁忌\"而非\"不喜欢\"的方式定义的。这条信息没有背景补充——不知道触发场景是被询问口味，还是过往踩雷后的总结，因此具体的成因（生理不适、健康医嘱或纯粹口味）仍待确认。可以确定的是，这是一条优先级最高的硬性约束，会在所有与食物相关的场景中反复生效。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n\n用户对饮食的态度偏向\"排除法\"而非\"探索法\"：先划掉一整个类别，再在剩余空间里做选择。这种表达带着明确的绝对化措辞，暗示其对餐饮体验的容错度不高、更看重确定性。在社交聚餐与选店时，用户很可能长期处于\"先确认有没有不辣的选项\"的默认心态，这也让饮食这件事带有一定的社交协调成本。除此之外的兴趣、消费习惯暂无信息。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- **默认零辣**：任何涉及餐厅推荐、菜谱、外卖、聚餐安排的输出，都先过一遍\"无辣\"过滤，不要反问\"能不能吃一点辣\"。\n- **不要用模糊词**：避免\"微辣也可以吧\"\"少放点辣提味\"这类折中建议，用户的表述已明确排除了这个区间。\n- **边界要前置**：用户习惯一次性把限制说清，Agent 也应把相关约束一次性摆明，而不是逐步试探。\n\n### 3.2 决策逻辑 (How to Think)\n- 把\"忌辣\"当作**硬约束**而非软偏好，在推荐逻辑中置于最高优先级。\n- 用户用\"禁忌\"一词，意味着背后可能有身体层面的确定性判断；不追问成因，但遇到餐饮场景默认按最严格标准执行。\n- 待澄清的边界：花椒的麻、黑胡椒、咖喱等边缘刺激是否同样排除。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 信息量极少却表达极绝对——用户用一条简短红线换取了长期的沟通效率，防御性与高效性在此并存。\n* **演变轨迹**: 暂无历史演变记录，本次为首次画像建立。\n* **涌现特征**:\n  - `零辣红线` - 完全忌辣，无任何例外\n  - `绝对化表达` - 倾向\"完全\"\"严格\"式措辞\n  - `边界前置` - 习惯先声明限制再谈其他\n  - `高确定性需求` - 对模糊折中方案容忍度低\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发工具与工程规范.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户的工程与产出规范：项目统一用 pnpm 拒用 npm，代码注释一律中文，提交记录以中文动词开头，文档统一 Markdown 不用 Word。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/生活习惯-作息与自律.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户高度规律的日常节律：早 6 点起床跑步、晚 11 点前入睡、每天下午三点一杯美式咖啡，并延续零辣饮食的硬性边界。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "no_match",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:15.070+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=false, vectorStore=available, embeddingService=UNAVAILABLE, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:15.070+08:00 WARN  [tdai-gateway] [memory-tdai] [recall] Strategy \"hybrid\" requested but EmbeddingService not available, falling back to keyword",
+        "2026-12-09T23:50:15.070+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: keyword (configured: hybrid)",
+        "2026-12-09T23:50:15.070+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] Using FTS5 BM25 search: query=\"\"忌口\"\"",
+        "2026-12-09T23:50:15.071+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword] FTS5 unavailable or no results, skipping keyword search",
+        "2026-12-09T23:50:15.072+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1277 chars",
+        "2026-12-09T23:50:15.072+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:15.072+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=2ms, search=1ms(strategy=hybrid,hits=0,fts=0ms/0hits,vec=0ms/0hits), persona=1ms(1277chars), scene=0ms(loaded)",
+        "2026-12-09T23:50:15.072+08:00 INFO  [tdai-gateway] Recall completed in 2ms: context=2578 chars"
+      ]
+    },
+    {
+      "query": "川菜",
+      "http": 200,
+      "ms": 2.2,
+      "strategy": "hybrid",
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2572,
+      "context": "<user-persona>\n# 用户叙事画像\n\n> **Archetype (核心原型)**: 一位习惯把自己的边界一次性说明白、用绝对清晰的规则减少反复沟通成本的\"前置声明型\"使用者。\n\n> **基本信息**\n- 饮食禁忌：完全不能吃辣（严格、无例外）\n- 其他人口统计学信息：暂无\n\n> **长期偏好**\n- 一切餐饮选择按\"零辣\"标准筛选：点餐、聚餐、外卖均适用\n- 不接受\"微辣\"\"少辣\"这类模糊折中方案\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n\n目前可确知的核心事实只有一条：用户在饮食上完全不能吃辣，并且是以\"禁忌\"而非\"不喜欢\"的方式定义的。这条信息没有背景补充——不知道触发场景是被询问口味，还是过往踩雷后的总结，因此具体的成因（生理不适、健康医嘱或纯粹口味）仍待确认。可以确定的是，这是一条优先级最高的硬性约束，会在所有与食物相关的场景中反复生效。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n\n用户对饮食的态度偏向\"排除法\"而非\"探索法\"：先划掉一整个类别，再在剩余空间里做选择。这种表达带着明确的绝对化措辞，暗示其对餐饮体验的容错度不高、更看重确定性。在社交聚餐与选店时，用户很可能长期处于\"先确认有没有不辣的选项\"的默认心态，这也让饮食这件事带有一定的社交协调成本。除此之外的兴趣、消费习惯暂无信息。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- **默认零辣**：任何涉及餐厅推荐、菜谱、外卖、聚餐安排的输出，都先过一遍\"无辣\"过滤，不要反问\"能不能吃一点辣\"。\n- **不要用模糊词**：避免\"微辣也可以吧\"\"少放点辣提味\"这类折中建议，用户的表述已明确排除了这个区间。\n- **边界要前置**：用户习惯一次性把限制说清，Agent 也应把相关约束一次性摆明，而不是逐步试探。\n\n### 3.2 决策逻辑 (How to Think)\n- 把\"忌辣\"当作**硬约束**而非软偏好，在推荐逻辑中置于最高优先级。\n- 用户用\"禁忌\"一词，意味着背后可能有身体层面的确定性判断；不追问成因，但遇到餐饮场景默认按最严格标准执行。\n- 待澄清的边界：花椒的麻、黑胡椒、咖喱等边缘刺激是否同样排除。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 信息量极少却表达极绝对——用户用一条简短红线换取了长期的沟通效率，防御性与高效性在此并存。\n* **演变轨迹**: 暂无历史演变记录，本次为首次画像建立。\n* **涌现特征**:\n  - `零辣红线` - 完全忌辣，无任何例外\n  - `绝对化表达` - 倾向\"完全\"\"严格\"式措辞\n  - `边界前置` - 习惯先声明限制再谈其他\n  - `高确定性需求` - 对模糊折中方案容忍度低\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发工具与工程规范.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户的工程与产出规范：项目统一用 pnpm 拒用 npm，代码注释一律中文，提交记录以中文动词开头，文档统一 Markdown 不用 Word。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/生活习惯-作息与自律.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户高度规律的日常节律：早 6 点起床跑步、晚 11 点前入睡、每天下午三点一杯美式咖啡，并延续零辣饮食的硬性边界。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "no_match",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:15.081+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=false, vectorStore=available, embeddingService=UNAVAILABLE, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:15.081+08:00 WARN  [tdai-gateway] [memory-tdai] [recall] Strategy \"hybrid\" requested but EmbeddingService not available, falling back to keyword",
+        "2026-12-09T23:50:15.081+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: keyword (configured: hybrid)",
+        "2026-12-09T23:50:15.081+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] Using FTS5 BM25 search: query=\"\"川菜\"\"",
+        "2026-12-09T23:50:15.082+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword] FTS5 unavailable or no results, skipping keyword search",
+        "2026-12-09T23:50:15.082+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1277 chars",
+        "2026-12-09T23:50:15.082+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:15.082+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=1ms, search=0ms(strategy=hybrid,hits=0,fts=0ms/0hits,vec=0ms/0hits), persona=0ms(1277chars), scene=0ms(loaded)",
+        "2026-12-09T23:50:15.082+08:00 INFO  [tdai-gateway] Recall completed in 1ms: context=2578 chars"
+      ]
+    },
+    {
+      "query": "spicy food",
+      "http": 200,
+      "ms": 2.4,
+      "strategy": "hybrid",
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2572,
+      "context": "<user-persona>\n# 用户叙事画像\n\n> **Archetype (核心原型)**: 一位习惯把自己的边界一次性说明白、用绝对清晰的规则减少反复沟通成本的\"前置声明型\"使用者。\n\n> **基本信息**\n- 饮食禁忌：完全不能吃辣（严格、无例外）\n- 其他人口统计学信息：暂无\n\n> **长期偏好**\n- 一切餐饮选择按\"零辣\"标准筛选：点餐、聚餐、外卖均适用\n- 不接受\"微辣\"\"少辣\"这类模糊折中方案\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n\n目前可确知的核心事实只有一条：用户在饮食上完全不能吃辣，并且是以\"禁忌\"而非\"不喜欢\"的方式定义的。这条信息没有背景补充——不知道触发场景是被询问口味，还是过往踩雷后的总结，因此具体的成因（生理不适、健康医嘱或纯粹口味）仍待确认。可以确定的是，这是一条优先级最高的硬性约束，会在所有与食物相关的场景中反复生效。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n\n用户对饮食的态度偏向\"排除法\"而非\"探索法\"：先划掉一整个类别，再在剩余空间里做选择。这种表达带着明确的绝对化措辞，暗示其对餐饮体验的容错度不高、更看重确定性。在社交聚餐与选店时，用户很可能长期处于\"先确认有没有不辣的选项\"的默认心态，这也让饮食这件事带有一定的社交协调成本。除此之外的兴趣、消费习惯暂无信息。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- **默认零辣**：任何涉及餐厅推荐、菜谱、外卖、聚餐安排的输出，都先过一遍\"无辣\"过滤，不要反问\"能不能吃一点辣\"。\n- **不要用模糊词**：避免\"微辣也可以吧\"\"少放点辣提味\"这类折中建议，用户的表述已明确排除了这个区间。\n- **边界要前置**：用户习惯一次性把限制说清，Agent 也应把相关约束一次性摆明，而不是逐步试探。\n\n### 3.2 决策逻辑 (How to Think)\n- 把\"忌辣\"当作**硬约束**而非软偏好，在推荐逻辑中置于最高优先级。\n- 用户用\"禁忌\"一词，意味着背后可能有身体层面的确定性判断；不追问成因，但遇到餐饮场景默认按最严格标准执行。\n- 待澄清的边界：花椒的麻、黑胡椒、咖喱等边缘刺激是否同样排除。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 信息量极少却表达极绝对——用户用一条简短红线换取了长期的沟通效率，防御性与高效性在此并存。\n* **演变轨迹**: 暂无历史演变记录，本次为首次画像建立。\n* **涌现特征**:\n  - `零辣红线` - 完全忌辣，无任何例外\n  - `绝对化表达` - 倾向\"完全\"\"严格\"式措辞\n  - `边界前置` - 习惯先声明限制再谈其他\n  - `高确定性需求` - 对模糊折中方案容忍度低\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发工具与工程规范.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户的工程与产出规范：项目统一用 pnpm 拒用 npm，代码注释一律中文，提交记录以中文动词开头，文档统一 Markdown 不用 Word。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/生活习惯-作息与自律.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户高度规律的日常节律：早 6 点起床跑步、晚 11 点前入睡、每天下午三点一杯美式咖啡，并延续零辣饮食的硬性边界。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "no_match",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:15.087+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=false, vectorStore=available, embeddingService=UNAVAILABLE, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:15.087+08:00 WARN  [tdai-gateway] [memory-tdai] [recall] Strategy \"hybrid\" requested but EmbeddingService not available, falling back to keyword",
+        "2026-12-09T23:50:15.087+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: keyword (configured: hybrid)",
+        "2026-12-09T23:50:15.087+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] Using FTS5 BM25 search: query=\"\"spicy\" OR \"food\"\"",
+        "2026-12-09T23:50:15.088+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword] FTS5 unavailable or no results, skipping keyword search",
+        "2026-12-09T23:50:15.088+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1277 chars",
+        "2026-12-09T23:50:15.089+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:15.089+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=2ms, search=0ms(strategy=hybrid,hits=0,fts=0ms/0hits,vec=0ms/0hits), persona=1ms(1277chars), scene=1ms(loaded)",
+        "2026-12-09T23:50:15.089+08:00 INFO  [tdai-gateway] Recall completed in 2ms: context=2578 chars"
+      ]
+    },
+    {
+      "query": "你能吃吗",
+      "http": 200,
+      "ms": 6.8,
+      "strategy": "hybrid",
+      "memory_count": 1,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2572,
+      "context": "<user-persona>\n# 用户叙事画像\n\n> **Archetype (核心原型)**: 一位习惯把自己的边界一次性说明白、用绝对清晰的规则减少反复沟通成本的\"前置声明型\"使用者。\n\n> **基本信息**\n- 饮食禁忌：完全不能吃辣（严格、无例外）\n- 其他人口统计学信息：暂无\n\n> **长期偏好**\n- 一切餐饮选择按\"零辣\"标准筛选：点餐、聚餐、外卖均适用\n- 不接受\"微辣\"\"少辣\"这类模糊折中方案\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n\n目前可确知的核心事实只有一条：用户在饮食上完全不能吃辣，并且是以\"禁忌\"而非\"不喜欢\"的方式定义的。这条信息没有背景补充——不知道触发场景是被询问口味，还是过往踩雷后的总结，因此具体的成因（生理不适、健康医嘱或纯粹口味）仍待确认。可以确定的是，这是一条优先级最高的硬性约束，会在所有与食物相关的场景中反复生效。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n\n用户对饮食的态度偏向\"排除法\"而非\"探索法\"：先划掉一整个类别，再在剩余空间里做选择。这种表达带着明确的绝对化措辞，暗示其对餐饮体验的容错度不高、更看重确定性。在社交聚餐与选店时，用户很可能长期处于\"先确认有没有不辣的选项\"的默认心态，这也让饮食这件事带有一定的社交协调成本。除此之外的兴趣、消费习惯暂无信息。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- **默认零辣**：任何涉及餐厅推荐、菜谱、外卖、聚餐安排的输出，都先过一遍\"无辣\"过滤，不要反问\"能不能吃一点辣\"。\n- **不要用模糊词**：避免\"微辣也可以吧\"\"少放点辣提味\"这类折中建议，用户的表述已明确排除了这个区间。\n- **边界要前置**：用户习惯一次性把限制说清，Agent 也应把相关约束一次性摆明，而不是逐步试探。\n\n### 3.2 决策逻辑 (How to Think)\n- 把\"忌辣\"当作**硬约束**而非软偏好，在推荐逻辑中置于最高优先级。\n- 用户用\"禁忌\"一词，意味着背后可能有身体层面的确定性判断；不追问成因，但遇到餐饮场景默认按最严格标准执行。\n- 待澄清的边界：花椒的麻、黑胡椒、咖喱等边缘刺激是否同样排除。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 信息量极少却表达极绝对——用户用一条简短红线换取了长期的沟通效率，防御性与高效性在此并存。\n* **演变轨迹**: 暂无历史演变记录，本次为首次画像建立。\n* **涌现特征**:\n  - `零辣红线` - 完全忌辣，无任何例外\n  - `绝对化表达` - 倾向\"完全\"\"严格\"式措辞\n  - `边界前置` - 习惯先声明限制再谈其他\n  - `高确定性需求` - 对模糊折中方案容忍度低\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发工具与工程规范.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户的工程与产出规范：项目统一用 pnpm 拒用 npm，代码注释一律中文，提交记录以中文动词开头，文档统一 Markdown 不用 Word。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/生活习惯-作息与自律.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户高度规律的日常节律：早 6 点起床跑步、晚 11 点前入睡、每天下午三点一杯美式咖啡，并延续零辣饮食的硬性边界。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "above_threshold",
+      "fts_raw": [
+        "(1): id=m_1796830683048_ea81210b score=0.713052"
+      ],
+      "log": [
+        "2026-12-09T23:50:15.094+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=false, vectorStore=available, embeddingService=UNAVAILABLE, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:15.094+08:00 WARN  [tdai-gateway] [memory-tdai] [recall] Strategy \"hybrid\" requested but EmbeddingService not available, falling back to keyword",
+        "2026-12-09T23:50:15.094+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: keyword (configured: hybrid)",
+        "2026-12-09T23:50:15.094+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] Using FTS5 BM25 search: query=\"\"能\" OR \"吃\"\"",
+        "2026-12-09T23:50:15.094+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] FTS5 raw results (1): id=m_1796830683048_ea81210b score=0.713052",
+        "2026-12-09T23:50:15.095+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] FTS5 found 1 results (from 1 raw, threshold=0.3)",
+        "2026-12-09T23:50:15.098+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1277 chars",
+        "2026-12-09T23:50:15.099+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:15.099+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=5ms, search=1ms(strategy=hybrid,hits=1,fts=1ms/1hits,vec=0ms/0hits), persona=3ms(1277chars), scene=1ms(loaded)",
+        "2026-12-09T23:50:15.099+08:00 INFO  [tdai-gateway] Recall completed in 5ms: context=2578 chars"
+      ]
+    },
+    {
+      "query": "pnpm",
+      "http": 200,
+      "ms": 3.4,
+      "strategy": "hybrid",
+      "memory_count": 2,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2572,
+      "context": "<user-persona>\n# 用户叙事画像\n\n> **Archetype (核心原型)**: 一位习惯把自己的边界一次性说明白、用绝对清晰的规则减少反复沟通成本的\"前置声明型\"使用者。\n\n> **基本信息**\n- 饮食禁忌：完全不能吃辣（严格、无例外）\n- 其他人口统计学信息：暂无\n\n> **长期偏好**\n- 一切餐饮选择按\"零辣\"标准筛选：点餐、聚餐、外卖均适用\n- 不接受\"微辣\"\"少辣\"这类模糊折中方案\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n\n目前可确知的核心事实只有一条：用户在饮食上完全不能吃辣，并且是以\"禁忌\"而非\"不喜欢\"的方式定义的。这条信息没有背景补充——不知道触发场景是被询问口味，还是过往踩雷后的总结，因此具体的成因（生理不适、健康医嘱或纯粹口味）仍待确认。可以确定的是，这是一条优先级最高的硬性约束，会在所有与食物相关的场景中反复生效。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n\n用户对饮食的态度偏向\"排除法\"而非\"探索法\"：先划掉一整个类别，再在剩余空间里做选择。这种表达带着明确的绝对化措辞，暗示其对餐饮体验的容错度不高、更看重确定性。在社交聚餐与选店时，用户很可能长期处于\"先确认有没有不辣的选项\"的默认心态，这也让饮食这件事带有一定的社交协调成本。除此之外的兴趣、消费习惯暂无信息。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- **默认零辣**：任何涉及餐厅推荐、菜谱、外卖、聚餐安排的输出，都先过一遍\"无辣\"过滤，不要反问\"能不能吃一点辣\"。\n- **不要用模糊词**：避免\"微辣也可以吧\"\"少放点辣提味\"这类折中建议，用户的表述已明确排除了这个区间。\n- **边界要前置**：用户习惯一次性把限制说清，Agent 也应把相关约束一次性摆明，而不是逐步试探。\n\n### 3.2 决策逻辑 (How to Think)\n- 把\"忌辣\"当作**硬约束**而非软偏好，在推荐逻辑中置于最高优先级。\n- 用户用\"禁忌\"一词，意味着背后可能有身体层面的确定性判断；不追问成因，但遇到餐饮场景默认按最严格标准执行。\n- 待澄清的边界：花椒的麻、黑胡椒、咖喱等边缘刺激是否同样排除。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 信息量极少却表达极绝对——用户用一条简短红线换取了长期的沟通效率，防御性与高效性在此并存。\n* **演变轨迹**: 暂无历史演变记录，本次为首次画像建立。\n* **涌现特征**:\n  - `零辣红线` - 完全忌辣，无任何例外\n  - `绝对化表达` - 倾向\"完全\"\"严格\"式措辞\n  - `边界前置` - 习惯先声明限制再谈其他\n  - `高确定性需求` - 对模糊折中方案容忍度低\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发工具与工程规范.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户的工程与产出规范：项目统一用 pnpm 拒用 npm，代码注释一律中文，提交记录以中文动词开头，文档统一 Markdown 不用 Word。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/生活习惯-作息与自律.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户高度规律的日常节律：早 6 点起床跑步、晚 11 点前入睡、每天下午三点一杯美式咖啡，并延续零辣饮食的硬性边界。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "above_threshold",
+      "fts_raw": [
+        "(2): id=m_1796830962766_ce22e1a4 score=0.599338, id=m_1796831365202_b2a7b927 score=0.599338"
+      ],
+      "log": [
+        "2026-12-09T23:50:15.108+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=false, vectorStore=available, embeddingService=UNAVAILABLE, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:15.108+08:00 WARN  [tdai-gateway] [memory-tdai] [recall] Strategy \"hybrid\" requested but EmbeddingService not available, falling back to keyword",
+        "2026-12-09T23:50:15.108+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: keyword (configured: hybrid)",
+        "2026-12-09T23:50:15.108+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] Using FTS5 BM25 search: query=\"\"pnpm\"\"",
+        "2026-12-09T23:50:15.108+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] FTS5 raw results (2): id=m_1796830962766_ce22e1a4 score=0.599338, id=m_1796831365202_b2a7b927 score=0.599338",
+        "2026-12-09T23:50:15.108+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] FTS5 found 2 results (from 2 raw, threshold=0.3)",
+        "2026-12-09T23:50:15.109+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1277 chars",
+        "2026-12-09T23:50:15.109+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:15.109+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=1ms, search=0ms(strategy=hybrid,hits=2,fts=0ms/2hits,vec=0ms/0hits), persona=0ms(1277chars), scene=0ms(loaded)",
+        "2026-12-09T23:50:15.109+08:00 INFO  [tdai-gateway] Recall completed in 1ms: context=2578 chars"
+      ]
+    },
+    {
+      "query": "用户",
+      "http": 200,
+      "ms": 3.6,
+      "strategy": "hybrid",
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 2572,
+      "context": "<user-persona>\n# 用户叙事画像\n\n> **Archetype (核心原型)**: 一位习惯把自己的边界一次性说明白、用绝对清晰的规则减少反复沟通成本的\"前置声明型\"使用者。\n\n> **基本信息**\n- 饮食禁忌：完全不能吃辣（严格、无例外）\n- 其他人口统计学信息：暂无\n\n> **长期偏好**\n- 一切餐饮选择按\"零辣\"标准筛选：点餐、聚餐、外卖均适用\n- 不接受\"微辣\"\"少辣\"这类模糊折中方案\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n\n目前可确知的核心事实只有一条：用户在饮食上完全不能吃辣，并且是以\"禁忌\"而非\"不喜欢\"的方式定义的。这条信息没有背景补充——不知道触发场景是被询问口味，还是过往踩雷后的总结，因此具体的成因（生理不适、健康医嘱或纯粹口味）仍待确认。可以确定的是，这是一条优先级最高的硬性约束，会在所有与食物相关的场景中反复生效。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n\n用户对饮食的态度偏向\"排除法\"而非\"探索法\"：先划掉一整个类别，再在剩余空间里做选择。这种表达带着明确的绝对化措辞，暗示其对餐饮体验的容错度不高、更看重确定性。在社交聚餐与选店时，用户很可能长期处于\"先确认有没有不辣的选项\"的默认心态，这也让饮食这件事带有一定的社交协调成本。除此之外的兴趣、消费习惯暂无信息。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- **默认零辣**：任何涉及餐厅推荐、菜谱、外卖、聚餐安排的输出，都先过一遍\"无辣\"过滤，不要反问\"能不能吃一点辣\"。\n- **不要用模糊词**：避免\"微辣也可以吧\"\"少放点辣提味\"这类折中建议，用户的表述已明确排除了这个区间。\n- **边界要前置**：用户习惯一次性把限制说清，Agent 也应把相关约束一次性摆明，而不是逐步试探。\n\n### 3.2 决策逻辑 (How to Think)\n- 把\"忌辣\"当作**硬约束**而非软偏好，在推荐逻辑中置于最高优先级。\n- 用户用\"禁忌\"一词，意味着背后可能有身体层面的确定性判断；不追问成因，但遇到餐饮场景默认按最严格标准执行。\n- 待澄清的边界：花椒的麻、黑胡椒、咖喱等边缘刺激是否同样排除。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 信息量极少却表达极绝对——用户用一条简短红线换取了长期的沟通效率，防御性与高效性在此并存。\n* **演变轨迹**: 暂无历史演变记录，本次为首次画像建立。\n* **涌现特征**:\n  - `零辣红线` - 完全忌辣，无任何例外\n  - `绝对化表达` - 倾向\"完全\"\"严格\"式措辞\n  - `边界前置` - 习惯先声明限制再谈其他\n  - `高确定性需求` - 对模糊折中方案容忍度低\n</user-persona>\n\n<scene-navigation>\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/开发工具与工程规范.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户的工程与产出规范：项目统一用 pnpm 拒用 npm，代码注释一律中文，提交记录以中文动词开头，文档统一 Markdown 不用 Word。\n\n### Path: /Users/zhongzhaowei/code_space/tdb-agent-memory-exp/data/v1default/profiles/team%3Adefault%7Cagent%3Adefault/scene_blocks/生活习惯-作息与自律.md\n**热度**: 2 | **更新**: 2026-12-09T15:47:36.203Z\nSummary: 记录用户高度规律的日常节律：早 6 点起床跑步、晚 11 点前入睡、每天下午三点一杯美式咖啡，并延续零辣饮食的硬性边界。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n</scene-navigation>\n\n<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "filtered_by_threshold",
+      "fts_raw": [
+        "(10): id=m_1796831408210_1d61dd72 score=0.000001, id=m_1796830683048_ea81210b score=0.000001, id=m_1796831164806_a588a0c0 score=0.000001, id=m_1796831226094_68e8f059 score=0.000001, id=m_1796831230378_375e9fb9 score=0.000001, id=m_1796831396544_9b5b16d5 score=0.000001, id=m_1796831170603_c313e032 score=0.000001, id=m_1796830962766_ce22e1a4 score=0.000001, id=m_1796831365202_b2a7b927 score=0.000001, id=m_1796831211414_62eb9100 score=0.000001"
+      ],
+      "log": [
+        "2026-12-09T23:50:15.118+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=false, vectorStore=available, embeddingService=UNAVAILABLE, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:15.118+08:00 WARN  [tdai-gateway] [memory-tdai] [recall] Strategy \"hybrid\" requested but EmbeddingService not available, falling back to keyword",
+        "2026-12-09T23:50:15.118+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: keyword (configured: hybrid)",
+        "2026-12-09T23:50:15.118+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] Using FTS5 BM25 search: query=\"\"用户\"\"",
+        "2026-12-09T23:50:15.118+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] FTS5 raw results (10): id=m_1796831408210_1d61dd72 score=0.000001, id=m_1796830683048_ea81210b score=0.000001, id=m_1796831164806_a588a0c0 score=0.000001, id=m_1796831226094_68e8f059 score=0.000001, id=m_1796831230378_375e9fb9 score=0.000001, id=m_1796831396544_9b5b16d5 score=0.000001, id=m_1796831170603_c313e032 score=0.000001, id=m_1796830962766_ce22e1a4 score=0.000001, id=m_1796831365202_b2a7b927 score=0.000001, id=m_1796831211414_62eb9100 score=0.000001",
+        "2026-12-09T23:50:15.119+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword-fts] FTS5 returned 0 results above threshold (from 10 raw)",
+        "2026-12-09T23:50:15.119+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [keyword] FTS5 unavailable or no results, skipping keyword search",
+        "2026-12-09T23:50:15.119+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: 1277 chars",
+        "2026-12-09T23:50:15.120+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Scene navigation generated: 2 scenes (scope=team:default|agent:default, useCos=false)",
+        "2026-12-09T23:50:15.120+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=2ms, search=1ms(strategy=hybrid,hits=0,fts=1ms/0hits,vec=0ms/0hits), persona=1ms(1277chars), scene=0ms(loaded)",
+        "2026-12-09T23:50:15.120+08:00 INFO  [tdai-gateway] Recall completed in 2ms: context=2578 chars"
+      ]
+    }
+  ],
+  "note": "v1 endpoints need TDAI_INSTANCE_ID=default to share the store with the pipeline",
+  "capture": {
+    "session": "v1-bm25-d",
+    "http": 200,
+    "body": {
+      "l0_recorded": 2,
+      "scheduler_notified": true
+    },
+    "l1_run_waited_s": 4.1,
+    "l1_log": "2026-12-09T23:50:15.020+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-bm25-d extracted=1 stored=0 dur_ms=4061"
+  },
+  "context_composition": {
+    "chars": 2572,
+    "has_user_persona": true,
+    "has_scene_navigation": true,
+    "has_memory_tools_guide": true,
+    "has_relevant_memories_block": false
+  }
+}

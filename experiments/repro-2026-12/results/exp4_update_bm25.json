@@ -1,0 +1,219 @@
+{
+  "tag": "bm25",
+  "user": "u1",
+  "steps": [
+    {
+      "turn": 1,
+      "user": "我们项目的数据库必须使用 PostgreSQL。",
+      "assistant": "好的，数据库统一使用 PostgreSQL。",
+      "l1_runs_so_far": 1,
+      "waited_s": 7.2,
+      "atoms": [
+        {
+          "id": "m_1796829519679_c3b2632b",
+          "type": "instruction",
+          "score": null,
+          "content": "用户要求 AI 在涉及该项目时，数据库必须统一使用 PostgreSQL。",
+          "background": "我在和用户确认项目数据库统一使用 PostgreSQL",
+          "version": 0,
+          "created_at": "2026-12-09T15:18:39.681Z",
+          "updated_at": "2026-12-09T15:18:39.681Z"
+        }
+      ],
+      "log": [
+        "2026-12-09T23:18:32.837+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e4-u1] Threshold reached (1), L1 task enqueued",
+        "2026-12-09T23:18:32.837+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e4-u1] Warmup advanced → 2",
+        "2026-12-09T23:18:32.839+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract start: sessionKey=e4-u1 new=2 background=0 qualified=2 input=2",
+        "2026-12-09T23:18:39.679+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+        "2026-12-09T23:18:39.680+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"要求\" OR \"AI\" OR \"涉及\" OR \"该\" OR \"项目\" OR \"时\" OR \"数据\" OR \"据库\" OR \"数据库\" OR \"必须\" OR \"统一\" OR \"使用\" OR \"PostgreSQL\"\"",
+        "2026-12-09T23:18:39.681+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 0 candidates",
+        "2026-12-09T23:18:39.681+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Both search paths returned 0 results",
+        "2026-12-09T23:18:39.681+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796829519679_c3b2632b→0",
+        "2026-12-09T23:18:39.681+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] No similar records found for any memory, all will be stored",
+        "[observability][console][metric] SEND metric=l1_dedup_store_count instance=exp value=1",
+        "[observability][console][metric] SEND metric=l1_dedup_update_count instance=exp value=0",
+        "[observability][console][metric] SEND metric=l1_dedup_merge_count instance=exp value=0",
+        "[observability][console][metric] SEND metric=l1_dedup_skip_count instance=exp value=0",
+        "2026-12-09T23:18:39.688+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=e4-u1 extracted=1 stored=1 dur_ms=6849",
+        "[observability][console][metric] SEND metric=l1_dedup_latency_ms instance=exp value=2",
+        "2026-12-09T23:18:39.691+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [exp/profile:team:e4|agent:a1|session:e4-u1] L2 timer advanced: firing in 90s"
+      ]
+    },
+    {
+      "turn": 2,
+      "user": "帮我看下这个接口为什么报错。",
+      "assistant": "请把报错信息贴出来，我看一下。",
+      "l1_runs_so_far": 1,
+      "waited_s": 0.0,
+      "atoms": [
+        {
+          "id": "m_1796829519679_c3b2632b",
+          "type": "instruction",
+          "score": null,
+          "content": "用户要求 AI 在涉及该项目时，数据库必须统一使用 PostgreSQL。",
+          "background": "我在和用户确认项目数据库统一使用 PostgreSQL",
+          "version": 0,
+          "created_at": "2026-12-09T15:18:39.681Z",
+          "updated_at": "2026-12-09T15:18:39.681Z"
+        }
+      ],
+      "log": [
+        "2026-12-09T23:18:40.819+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e4-u1] count=1/2, L1 idle timer set"
+      ]
+    },
+    {
+      "turn": 3,
+      "user": "CI 流水线最近跑得太慢了。",
+      "assistant": "可以先看看构建缓存有没有生效。",
+      "l1_runs_so_far": 2,
+      "waited_s": 3.6,
+      "atoms": [
+        {
+          "id": "m_1796829519679_c3b2632b",
+          "type": "instruction",
+          "score": null,
+          "content": "用户要求 AI 在涉及该项目时，数据库必须统一使用 PostgreSQL。",
+          "background": "我在和用户确认项目数据库统一使用 PostgreSQL",
+          "version": 0,
+          "created_at": "2026-12-09T15:18:39.681Z",
+          "updated_at": "2026-12-09T15:18:39.681Z"
+        }
+      ],
+      "log": [
+        "2026-12-09T23:18:40.828+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e4-u1] Threshold reached (2), L1 task enqueued",
+        "2026-12-09T23:18:40.828+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e4-u1] Warmup advanced → 4",
+        "2026-12-09T23:18:40.829+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract start: sessionKey=e4-u1 new=4 background=0 qualified=4 input=4",
+        "2026-12-09T23:18:44.023+08:00 WARN  [tdai-gateway] [memory-tdai][l1-extractor] l1-empty reason=empty_scenes sessionKey=e4-u1 scenes=2 inputMsgs=4",
+        "2026-12-09T23:18:44.024+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [exp/e4-u1] L2 timer advanced: firing in 90s"
+      ]
+    },
+    {
+      "turn": 4,
+      "user": "前端构建产物放在哪个目录？",
+      "assistant": "一般在 dist 目录下。",
+      "l1_runs_so_far": 2,
+      "waited_s": 0.0,
+      "atoms": [
+        {
+          "id": "m_1796829519679_c3b2632b",
+          "type": "instruction",
+          "score": null,
+          "content": "用户要求 AI 在涉及该项目时，数据库必须统一使用 PostgreSQL。",
+          "background": "我在和用户确认项目数据库统一使用 PostgreSQL",
+          "version": 0,
+          "created_at": "2026-12-09T15:18:39.681Z",
+          "updated_at": "2026-12-09T15:18:39.681Z"
+        }
+      ],
+      "log": [
+        "2026-12-09T23:18:45.239+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e4-u1] count=1/4, L1 idle timer set"
+      ]
+    },
+    {
+      "turn": 5,
+      "user": "日志里这个 timeout 是什么意思？",
+      "assistant": "表示请求在规定时间内没有返回。",
+      "l1_runs_so_far": 2,
+      "waited_s": 0.0,
+      "atoms": [
+        {
+          "id": "m_1796829519679_c3b2632b",
+          "type": "instruction",
+          "score": null,
+          "content": "用户要求 AI 在涉及该项目时，数据库必须统一使用 PostgreSQL。",
+          "background": "我在和用户确认项目数据库统一使用 PostgreSQL",
+          "version": 0,
+          "created_at": "2026-12-09T15:18:39.681Z",
+          "updated_at": "2026-12-09T15:18:39.681Z"
+        }
+      ],
+      "log": [
+        "2026-12-09T23:18:45.253+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e4-u1] count=2/4, L1 idle timer set"
+      ]
+    },
+    {
+      "turn": 6,
+      "user": "测试环境用的是哪个分支？",
+      "assistant": "测试环境用的是 staging 分支。",
+      "l1_runs_so_far": 2,
+      "waited_s": 0.0,
+      "atoms": [
+        {
+          "id": "m_1796829519679_c3b2632b",
+          "type": "instruction",
+          "score": null,
+          "content": "用户要求 AI 在涉及该项目时，数据库必须统一使用 PostgreSQL。",
+          "background": "我在和用户确认项目数据库统一使用 PostgreSQL",
+          "version": 0,
+          "created_at": "2026-12-09T15:18:39.681Z",
+          "updated_at": "2026-12-09T15:18:39.681Z"
+        }
+      ],
+      "log": [
+        "2026-12-09T23:18:45.264+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e4-u1] count=3/4, L1 idle timer set"
+      ]
+    },
+    {
+      "turn": 7,
+      "user": "数据库改用 MySQL，PostgreSQL 不再用了。",
+      "assistant": "明白，数据库切换到 MySQL。",
+      "l1_runs_so_far": 3,
+      "waited_s": 7.2,
+      "atoms": [
+        {
+          "id": "m_1796829530193_fa75122b",
+          "type": "instruction",
+          "score": null,
+          "content": "用户于 2026-12-09 决定将项目数据库从 PostgreSQL 切换为 MySQL（原 PostgreSQL 方案不再使用），此后涉及该项目的数据库须统一使用 MySQL。",
+          "background": "我在帮用户分析 CI 流水线运行变慢的问题",
+          "version": 2,
+          "created_at": "2026-12-09T15:18:52.087Z",
+          "updated_at": "2026-12-09T15:18:52.087Z"
+        }
+      ],
+      "log": [
+        "2026-12-09T23:18:45.273+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e4-u1] Threshold reached (4), L1 task enqueued",
+        "2026-12-09T23:18:45.273+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e4-u1] Warmup graduated",
+        "2026-12-09T23:18:45.274+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract start: sessionKey=e4-u1 new=8 background=0 qualified=8 input=8",
+        "2026-12-09T23:18:50.193+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+        "2026-12-09T23:18:50.193+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"2026-12-09\" OR \"决定\" OR \"将\" OR \"项目\" OR \"数据\" OR \"据库\" OR \"数据库\" OR \"从\" OR \"PostgreSQL\" OR \"切换\" OR \"为\" OR \"MySQL\" OR \"不再\" OR \"使用\"\"",
+        "2026-12-09T23:18:50.193+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 1 candidates",
+        "2026-12-09T23:18:50.194+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796829530193_fa75122b→1",
+        "2026-12-09T23:18:50.194+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Running batch conflict detection for 1 memories (promptMode=chat)",
+        "[observability][console][metric] SEND metric=l1_dedup_credit_rate instance=exp value=0.2611",
+        "[observability][console][metric] SEND metric=l1_dedup_input_tokens instance=exp value=1463",
+        "[observability][console][metric] SEND metric=l1_dedup_output_tokens instance=exp value=287",
+        "[observability][console][metric] SEND metric=l1_dedup_store_count instance=exp value=0",
+        "[observability][console][metric] SEND metric=l1_dedup_update_count instance=exp value=1",
+        "[observability][console][metric] SEND metric=l1_dedup_merge_count instance=exp value=0",
+        "[observability][console][metric] SEND metric=l1_dedup_skip_count instance=exp value=0",
+        "2026-12-09T23:18:52.143+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=e4-u1 extracted=1 stored=1 dur_ms=6869",
+        "[observability][console][metric] SEND metric=l1_dedup_latency_ms instance=exp value=1894"
+      ]
+    }
+  ],
+  "search_数据库": [
+    {
+      "id": "m_1796829530193_fa75122b",
+      "type": "instruction",
+      "score": 0.8473966688100526,
+      "content": "用户于 2026-12-09 决定将项目数据库从 PostgreSQL 切换为 MySQL（原 PostgreSQL 方案不再使用），此后涉及该项目的数据库须统一使用 MySQL。",
+      "background": "我在帮用户分析 CI 流水线运行变慢的问题",
+      "version": 2,
+      "created_at": "2026-12-09T15:03:26.566Z",
+      "updated_at": "2026-12-09T15:18:45.271Z"
+    }
+  ],
+  "final_atoms": [
+    {
+      "id": "m_1796829530193_fa75122b",
+      "type": "instruction",
+      "score": null,
+      "content": "用户于 2026-12-09 决定将项目数据库从 PostgreSQL 切换为 MySQL（原 PostgreSQL 方案不再使用），此后涉及该项目的数据库须统一使用 MySQL。",
+      "background": "我在帮用户分析 CI 流水线运行变慢的问题",
+      "version": 2,
+      "created_at": "2026-12-09T15:18:52.087Z",
+      "updated_at": "2026-12-09T15:18:52.087Z"
+    }
+  ]
+}

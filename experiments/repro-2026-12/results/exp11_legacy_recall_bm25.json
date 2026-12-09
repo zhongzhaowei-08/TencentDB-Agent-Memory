@@ -1,0 +1,81 @@
+{
+  "tag": "bm25",
+  "session": "v1-exp",
+  "probes": [
+    {
+      "query": "辣",
+      "http": 200,
+      "ms": 4.5,
+      "strategy": null,
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 0,
+      "context_head": ""
+    },
+    {
+      "query": "不能吃辣",
+      "http": 200,
+      "ms": 1.5,
+      "strategy": null,
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 0,
+      "context_head": ""
+    },
+    {
+      "query": "忌口",
+      "http": 200,
+      "ms": 0.9,
+      "strategy": null,
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 0,
+      "context_head": ""
+    },
+    {
+      "query": "川菜",
+      "http": 200,
+      "ms": 0.9,
+      "strategy": null,
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 0,
+      "context_head": ""
+    },
+    {
+      "query": "spicy food",
+      "http": 200,
+      "ms": 1.4,
+      "strategy": null,
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 0,
+      "context_head": ""
+    },
+    {
+      "query": "你能吃吗",
+      "http": 200,
+      "ms": 1.1,
+      "strategy": null,
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 0,
+      "context_head": ""
+    }
+  ],
+  "capture": {
+    "http": 200,
+    "ms": 25.3,
+    "body": {
+      "l0_recorded": 2,
+      "scheduler_notified": true
+    }
+  },
+  "l1_waited_s": 120.1
+}

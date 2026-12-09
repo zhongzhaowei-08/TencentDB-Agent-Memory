@@ -1,0 +1,78 @@
+# ============================================================
+# TDAI Gateway — experiment config (standalone, semantic recall ON,
+# embedding recall timeout left at the 10 s default)
+# ============================================================
+# Same as tdai-gateway.hybrid.yaml except that memory.embedding.recallTimeoutMs
+# is NOT shortened to 3000. Only exp11 (legacy /recall) uses this file: with the
+# 3 s override the embedding call aborts before the 5 s recall guard
+# (memory.recall.timeoutMs) can fire, so the guard is never exercised.
+# Derived from MemoryCore/tdai-gateway.standalone.yaml. Two things differ:
+#   1. memory.embedding points at the local OpenAI-compatible server started by
+#      embedding_server.py (default http://127.0.0.1:18080/v1).
+#   2. Everything under memory.pipeline / memory.recall / memory.extraction is
+#      left at the upstream defaults on purpose — the experiments measure the
+#      out-of-the-box behaviour.
+# LLM credentials come from TDAI_LLM_* env vars (see start_gateway.sh).
+# The data directory comes from TDAI_DATA_DIR (env overrides data.baseDir).
+
+deployMode: standalone
+stateBackend: "local"
+
+server:
+  port: 8420
+  host: "127.0.0.1"
+
+data:
+  baseDir: "~/.memory-tencentdb/memory-tdai"
+
+llm:
+  baseUrl: "https://api.openai.com/v1"
+  apiKey: "${TDAI_LLM_API_KEY}"
+  model: "gpt-4o"
+  maxTokens: 4096
+  timeoutMs: 120000
+
+memory:
+  capture:
+    enabled: true
+
+  extraction:
+    enabled: true
+    enableDedup: true
+    maxMemoriesPerSession: 20
+
+  persona:
+    triggerEveryN: 50
+    maxScenes: 15
+    triggerMode: current
+
+  pipeline:
+    everyNConversations: 5
+    enableWarmup: true
+    l1IdleTimeoutSeconds: 600
+    l2DelayAfterL1Seconds: 90
+    l2MinIntervalSeconds: 900
+    l2MaxIntervalSeconds: 3600
+
+  recall:
+    enabled: true
+    maxResults: 5
+    scoreThreshold: 0.3
+    strategy: "hybrid"
+    timeoutMs: 5000
+
+  storeBackend: "sqlite"
+
+  embedding:
+    provider: "openai"                                   # any value except none/local is treated as OpenAI-compatible
+    baseUrl: "http://127.0.0.1:18080/v1"                 # embedding_server.py
+    apiKey: "local-no-auth"
+    model: "jinaai/jina-embeddings-v2-base-zh"
+    dimensions: 768
+    sendDimensions: false                                # OSS models usually reject an unknown `dimensions` field
+    timeoutMs: 10000
+    captureTimeoutMs: 10000
+
+  bm25:
+    enabled: true
+    language: "zh"

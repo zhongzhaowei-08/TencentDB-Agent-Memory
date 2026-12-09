@@ -1,0 +1,304 @@
+{
+  "tag": "hybrid",
+  "embed_health_before": {
+    "status": "ok",
+    "model": "jinaai/jina-embeddings-v2-base-zh",
+    "dim": 768,
+    "mode": "ok",
+    "calls": 109
+  },
+  "recall": [
+    {
+      "mode": "ok",
+      "probes": [
+        {
+          "query": "辣",
+          "hits": 1,
+          "top_score": 0.03278688524590164,
+          "ms": 15.0
+        },
+        {
+          "query": "忌口",
+          "hits": 1,
+          "top_score": 0.4025101065635681,
+          "ms": 11.9
+        },
+        {
+          "query": "spicy food",
+          "hits": 1,
+          "top_score": 0.32728302478790283,
+          "ms": 11.6
+        }
+      ],
+      "log": [
+        "2026-12-09T23:24:56.846+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 query: \"\"辣\"\"",
+        "2026-12-09T23:24:56.846+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Generating query embedding...",
+        "2026-12-09T23:24:56.846+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 returned 1 candidates",
+        "2026-12-09T23:24:56.858+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:24:56.859+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Vector search returned 1 candidates",
+        "2026-12-09T23:24:56.860+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 query: \"\"忌口\"\"",
+        "2026-12-09T23:24:56.861+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Generating query embedding...",
+        "2026-12-09T23:24:56.861+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 returned 0 candidates",
+        "2026-12-09T23:24:56.870+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:24:56.871+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Vector search returned 1 candidates",
+        "2026-12-09T23:24:56.872+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 query: \"\"spicy\" OR \"food\"\"",
+        "2026-12-09T23:24:56.872+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Generating query embedding...",
+        "2026-12-09T23:24:56.872+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 returned 0 candidates",
+        "2026-12-09T23:24:56.882+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:24:56.882+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Vector search returned 1 candidates"
+      ]
+    },
+    {
+      "mode": "error",
+      "probes": [
+        {
+          "query": "辣",
+          "hits": 1,
+          "top_score": 0.537653019912778,
+          "ms": 5.0
+        },
+        {
+          "query": "忌口",
+          "hits": 0,
+          "top_score": null,
+          "ms": 3.1
+        },
+        {
+          "query": "spicy food",
+          "hits": 0,
+          "top_score": null,
+          "ms": 2.3
+        }
+      ],
+      "log": [
+        "2026-12-09T23:24:57.201+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 query: \"\"辣\"\"",
+        "2026-12-09T23:24:57.202+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Generating query embedding...",
+        "2026-12-09T23:24:57.202+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 returned 1 candidates",
+        "2026-12-09T23:24:57.204+08:00 WARN  [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Embedding search failed (non-fatal): Embedding API error: HTTP 500 Internal Server Error — {\"error\": {\"message\": \"injected embedding failure\", \"type\": \"server_error\"}}",
+        "2026-12-09T23:24:57.206+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 query: \"\"忌口\"\"",
+        "2026-12-09T23:24:57.206+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Generating query embedding...",
+        "2026-12-09T23:24:57.206+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 returned 0 candidates",
+        "2026-12-09T23:24:57.207+08:00 WARN  [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Embedding search failed (non-fatal): Embedding API error: HTTP 500 Internal Server Error — {\"error\": {\"message\": \"injected embedding failure\", \"type\": \"server_error\"}}",
+        "2026-12-09T23:24:57.209+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 query: \"\"spicy\" OR \"food\"\"",
+        "2026-12-09T23:24:57.209+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Generating query embedding...",
+        "2026-12-09T23:24:57.209+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 returned 0 candidates",
+        "2026-12-09T23:24:57.210+08:00 WARN  [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Embedding search failed (non-fatal): Embedding API error: HTTP 500 Internal Server Error — {\"error\": {\"message\": \"injected embedding failure\", \"type\": \"server_error\"}}"
+      ]
+    },
+    {
+      "mode": "timeout",
+      "probes": [
+        {
+          "query": "辣",
+          "hits": 1,
+          "top_score": 0.537653019912778,
+          "ms": 10012.0
+        },
+        {
+          "query": "忌口",
+          "hits": 0,
+          "top_score": null,
+          "ms": 10013.3
+        },
+        {
+          "query": "spicy food",
+          "hits": 0,
+          "top_score": null,
+          "ms": 10011.6
+        }
+      ],
+      "log": [
+        "2026-12-09T23:24:57.537+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 query: \"\"辣\"\"",
+        "2026-12-09T23:24:57.538+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Generating query embedding...",
+        "2026-12-09T23:24:57.539+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 returned 1 candidates",
+        "2026-12-09T23:25:07.542+08:00 WARN  [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Embedding search failed (non-fatal): This operation was aborted",
+        "2026-12-09T23:25:07.547+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 query: \"\"忌口\"\"",
+        "2026-12-09T23:25:07.548+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Generating query embedding...",
+        "2026-12-09T23:25:07.548+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 returned 0 candidates",
+        "2026-12-09T23:25:17.554+08:00 WARN  [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Embedding search failed (non-fatal): This operation was aborted",
+        "2026-12-09T23:25:17.562+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 query: \"\"spicy\" OR \"food\"\"",
+        "2026-12-09T23:25:17.563+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Generating query embedding...",
+        "2026-12-09T23:25:17.565+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 returned 0 candidates",
+        "2026-12-09T23:25:27.566+08:00 WARN  [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Embedding search failed (non-fatal): This operation was aborted"
+      ]
+    },
+    {
+      "mode": "ok",
+      "probes": [
+        {
+          "query": "辣",
+          "hits": 1,
+          "top_score": 0.03278688524590164,
+          "ms": 147.0
+        },
+        {
+          "query": "忌口",
+          "hits": 1,
+          "top_score": 0.4025101065635681,
+          "ms": 15.5
+        },
+        {
+          "query": "spicy food",
+          "hits": 1,
+          "top_score": 0.32728302478790283,
+          "ms": 11.8
+        }
+      ],
+      "log": [
+        "2026-12-09T23:25:27.898+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 query: \"\"辣\"\"",
+        "2026-12-09T23:25:27.900+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Generating query embedding...",
+        "2026-12-09T23:25:27.902+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 returned 1 candidates",
+        "2026-12-09T23:25:28.040+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:25:28.041+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Vector search returned 1 candidates",
+        "2026-12-09T23:25:28.043+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 query: \"\"忌口\"\"",
+        "2026-12-09T23:25:28.044+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Generating query embedding...",
+        "2026-12-09T23:25:28.044+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 returned 0 candidates",
+        "2026-12-09T23:25:28.056+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:25:28.057+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Vector search returned 1 candidates",
+        "2026-12-09T23:25:28.058+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 query: \"\"spicy\" OR \"food\"\"",
+        "2026-12-09T23:25:28.058+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Generating query embedding...",
+        "2026-12-09T23:25:28.058+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-fts] FTS5 returned 0 candidates",
+        "2026-12-09T23:25:28.068+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:25:28.069+08:00 DEBUG [tdai-gateway] [memory-tdai][tdai_memory_search] [hybrid-vec] Vector search returned 1 candidates"
+      ]
+    }
+  ],
+  "write": [
+    {
+      "mode": "error",
+      "session": "e7-s1",
+      "user": "我每天下午三点喝一杯美式咖啡。",
+      "add_http": 200,
+      "waited_s": 0.0,
+      "keyword_probe": {
+        "query": "咖啡",
+        "hits": 1,
+        "top_score": 0.6736422551337293,
+        "ms": 7.8
+      },
+      "semantic_probe": {
+        "query": "提神",
+        "hits": 0,
+        "top_score": null,
+        "ms": 7.0
+      },
+      "atoms": [
+        {
+          "id": "m_1796829703013_d1af0c51",
+          "type": "persona",
+          "score": null,
+          "content": "用户每天下午三点会喝一杯美式咖啡。",
+          "background": "我在听用户讲述每天下午三点喝美式咖啡的习惯",
+          "version": 0,
+          "created_at": "2026-12-09T15:21:43.022Z",
+          "updated_at": "2026-12-09T15:21:43.022Z"
+        }
+      ],
+      "log": [
+        "[v2-router] L0 embedding failed: EmbeddingApiError: Embedding API error: HTTP 500 Internal Server Error — {\"error\": {\"message\": \"injected embedding failure\", \"type\": \"server_error\"}}",
+        "at OpenAIEmbeddingService._callApi (/Users/zhongzhaowei/code_space/tdb-agent-memory-exp/repo/MemoryCore/src/core/store/embedding.ts:560:25)",
+        "at async OpenAIEmbeddingService.embed (/Users/zhongzhaowei/code_space/tdb-agent-memory-exp/repo/MemoryCore/src/core/store/embedding.ts:482:22)",
+        "2026-12-09T23:25:28.077+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] START id=msg-be4d676ec18d487e8ec5d20a89f4dc3d, session=e7-s1, role=user, text=\"我每天下午三点喝一杯美式咖啡。...\" (no embedding — metadata-only write)",
+        "2026-12-09T23:25:28.077+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] Skipping vec write (no embedding) id=msg-be4d676ec18d487e8ec5d20a89f4dc3d",
+        "[v2-router] L0 embedding failed: EmbeddingApiError: Embedding API error: HTTP 500 Internal Server Error — {\"error\": {\"message\": \"injected embedding failure\", \"type\": \"server_error\"}}",
+        "at OpenAIEmbeddingService._callApi (/Users/zhongzhaowei/code_space/tdb-agent-memory-exp/repo/MemoryCore/src/core/store/embedding.ts:560:25)",
+        "at async OpenAIEmbeddingService.embed (/Users/zhongzhaowei/code_space/tdb-agent-memory-exp/repo/MemoryCore/src/core/store/embedding.ts:482:22)",
+        "2026-12-09T23:25:28.080+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] START id=msg-c1f2d1dc71074e46b21e3e614dfbe091, session=e7-s1, role=assistant, text=\"好的，每天下午三点一杯美式咖啡。...\" (no embedding — metadata-only write)",
+        "2026-12-09T23:25:28.080+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] Skipping vec write (no embedding) id=msg-c1f2d1dc71074e46b21e3e614dfbe091"
+      ]
+    },
+    {
+      "mode": "ok",
+      "session": "e7-s2",
+      "user": "我周末喜欢去爬山。",
+      "add_http": 200,
+      "waited_s": 2.6,
+      "keyword_probe": {
+        "query": "爬山",
+        "hits": 1,
+        "top_score": 0.03278688524590164,
+        "ms": 20.4
+      },
+      "semantic_probe": {
+        "query": "户外运动",
+        "hits": 1,
+        "top_score": 0.17811238765716553,
+        "ms": 14.1
+      },
+      "atoms": [
+        {
+          "id": "m_1796829931177_d34f84b2",
+          "type": "persona",
+          "score": null,
+          "content": "用户喜欢在周末去爬山。",
+          "background": "我在和用户聊其周末爬山的爱好",
+          "version": 0,
+          "created_at": "2026-12-09T15:25:31.216Z",
+          "updated_at": "2026-12-09T15:25:31.216Z"
+        },
+        {
+          "id": "m_1796829703013_d1af0c51",
+          "type": "persona",
+          "score": null,
+          "content": "用户每天下午三点会喝一杯美式咖啡。",
+          "background": "我在听用户讲述每天下午三点喝美式咖啡的习惯",
+          "version": 0,
+          "created_at": "2026-12-09T15:21:43.022Z",
+          "updated_at": "2026-12-09T15:21:43.022Z"
+        }
+      ],
+      "log": [
+        "2026-12-09T23:25:29.141+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] START id=msg-111a06657e6a41f0ac9b7ff42dccf51b, session=e7-s2, role=user, text=\"我周末喜欢去爬山。...\", embeddingDims=768, embeddingNorm=1.0000",
+        "2026-12-09T23:25:29.157+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] START id=msg-8f96be2101e14943af73a4579a57522a, session=e7-s2, role=assistant, text=\"好的，周末爬山。...\", embeddingDims=768, embeddingNorm=1.0000",
+        "2026-12-09T23:25:31.178+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+        "2026-12-09T23:25:31.214+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"喜欢\" OR \"周末\" OR \"爬山\"\"",
+        "2026-12-09T23:25:31.215+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-vec] Embedding OK, dims=768, searching top-6...",
+        "2026-12-09T23:25:31.215+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-search] START topK=6, retrieveCount=30, queryEmbeddingDims=768, queryNorm=1.0000",
+        "2026-12-09T23:25:31.216+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 0 candidates",
+        "2026-12-09T23:25:31.216+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-vec] Vector search returned 0 candidates",
+        "2026-12-09T23:25:31.216+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Both search paths returned 0 results",
+        "2026-12-09T23:25:31.216+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796829931177_d34f84b2→0",
+        "2026-12-09T23:25:31.216+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] No similar records found for any memory, all will be stored",
+        "2026-12-09T23:25:31.217+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-writer] Stored memory m_1796829931177_d34f84b2: 用户喜欢在周末去爬山。...",
+        "2026-12-09T23:25:31.217+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-writer] [vec-dual-write] START id=m_1796829931177_d34f84b2, contentLen=11, content=\"用户喜欢在周末去爬山。...\"",
+        "2026-12-09T23:25:31.235+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-writer] [vec-dual-write] Embedding OK: dims=768, norm=1.0000",
+        "2026-12-09T23:25:31.235+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-upsert] START id=m_1796829931177_d34f84b2, type=persona, content=\"用户喜欢在周末去爬山。...\", embeddingDims=768, embeddingNorm=1.0000",
+        "2026-12-09T23:25:31.237+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L1-upsert] OK id=m_1796829931177_d34f84b2",
+        "2026-12-09T23:25:31.237+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-writer] [vec-dual-write] upsert result=true id=m_1796829931177_d34f84b2"
+      ]
+    }
+  ],
+  "after_recovery": {
+    "outage_card_semantic_提神": {
+      "query": "提神",
+      "hits": 1,
+      "top_score": 0.10619556903839111,
+      "ms": 35.3
+    },
+    "outage_card_keyword_咖啡": {
+      "query": "咖啡",
+      "hits": 2,
+      "top_score": 0.01639344262295082,
+      "ms": 18.0
+    },
+    "healthy_card_semantic_户外运动": {
+      "query": "户外运动",
+      "hits": 1,
+      "top_score": 0.17811238765716553,
+      "ms": 14.5
+    },
+    "healthy_card_keyword_爬山": {
+      "query": "爬山",
+      "hits": 1,
+      "top_score": 0.03278688524590164,
+      "ms": 12.4
+    }
+  },
+  "embed_health_after": {
+    "status": "ok",
+    "model": "jinaai/jina-embeddings-v2-base-zh",
+    "dim": 768,
+    "mode": "ok",
+    "calls": 125
+  }
+}

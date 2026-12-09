@@ -1,0 +1,623 @@
+{
+  "tag": "hybrid",
+  "scope": {
+    "team": "e12",
+    "agent": "a1",
+    "user": "u1",
+    "session": "e12-s1"
+  },
+  "facts": [
+    {
+      "id": "pnpm",
+      "keywords": [
+        "pnpm",
+        "npm",
+        "包管理器"
+      ],
+      "text": "我们项目的包管理器统一用 pnpm，不要用 npm。"
+    },
+    {
+      "id": "coffee",
+      "keywords": [
+        "美式",
+        "咖啡"
+      ],
+      "text": "我每天下午三点喝一杯美式咖啡。"
+    },
+    {
+      "id": "running",
+      "keywords": [
+        "跑步",
+        "起床",
+        "睡觉",
+        "作息"
+      ],
+      "text": "我习惯早上 6 点起床跑步，晚上 11 点前睡觉。"
+    },
+    {
+      "id": "comments",
+      "keywords": [
+        "注释"
+      ],
+      "text": "代码注释一律写中文。"
+    },
+    {
+      "id": "commits",
+      "keywords": [
+        "提交"
+      ],
+      "text": "提交记录必须以中文动词开头。"
+    },
+    {
+      "id": "docs",
+      "keywords": [
+        "Markdown",
+        "Word"
+      ],
+      "text": "文档统一用 Markdown 格式，不要用 Word。"
+    },
+    {
+      "id": "staging",
+      "keywords": [
+        "staging"
+      ],
+      "text": "测试环境用的是 staging 分支。"
+    },
+    {
+      "id": "spicy",
+      "keywords": [
+        "辣"
+      ],
+      "text": "我完全不能吃辣，对辣味食物有严格禁忌。"
+    },
+    {
+      "id": "python",
+      "keywords": [
+        "Python",
+        "3.11"
+      ],
+      "text": "我主力开发语言是 Python，版本固定在 3.11。"
+    },
+    {
+      "id": "editor",
+      "keywords": [
+        "VS Code",
+        "JetBrains"
+      ],
+      "text": "我习惯用 VS Code，字体是 JetBrains Mono。"
+    },
+    {
+      "id": "standup",
+      "keywords": [
+        "站会"
+      ],
+      "text": "每天上午 10 点有 15 分钟的站会。"
+    },
+    {
+      "id": "database",
+      "keywords": [
+        "PostgreSQL"
+      ],
+      "text": "线上数据库用的是 PostgreSQL 15。"
+    }
+  ],
+  "label_rule": "a returned card is relevant to a query iff its content contains any keyword of the query's target fact; queries without a target fact have no keywords, so every returned card is irrelevant",
+  "seeds": [
+    {
+      "fact": "pnpm",
+      "session": "e12-s01",
+      "http": 200,
+      "ms": 231.2
+    },
+    {
+      "fact": "coffee",
+      "session": "e12-s02",
+      "http": 200,
+      "ms": 44.9
+    },
+    {
+      "fact": "running",
+      "session": "e12-s03",
+      "http": 200,
+      "ms": 36.9
+    },
+    {
+      "fact": "comments",
+      "session": "e12-s04",
+      "http": 200,
+      "ms": 28.0
+    },
+    {
+      "fact": "commits",
+      "session": "e12-s05",
+      "http": 200,
+      "ms": 34.4
+    },
+    {
+      "fact": "docs",
+      "session": "e12-s06",
+      "http": 200,
+      "ms": 38.8
+    },
+    {
+      "fact": "staging",
+      "session": "e12-s07",
+      "http": 200,
+      "ms": 65.2
+    },
+    {
+      "fact": "spicy",
+      "session": "e12-s08",
+      "http": 200,
+      "ms": 37.7
+    },
+    {
+      "fact": "python",
+      "session": "e12-s09",
+      "http": 200,
+      "ms": 34.0
+    },
+    {
+      "fact": "editor",
+      "session": "e12-s10",
+      "http": 200,
+      "ms": 37.8
+    },
+    {
+      "fact": "standup",
+      "session": "e12-s11",
+      "http": 200,
+      "ms": 36.7
+    },
+    {
+      "fact": "database",
+      "session": "e12-s12",
+      "http": 200,
+      "ms": 38.3
+    }
+  ],
+  "waited_s": 8.0,
+  "cards_total": 12,
+  "cards": [
+    {
+      "id": "m_1796831050728_ffdd08eb",
+      "type": "instruction",
+      "score": null,
+      "content": "用户要求 AI 记住：测试环境使用 staging 分支。",
+      "background": "我在和用户确认测试环境使用 staging 分支",
+      "version": 0,
+      "created_at": "2026-12-09T15:44:10.751Z",
+      "updated_at": "2026-12-09T15:44:10.751Z"
+    },
+    {
+      "id": "m_1796831048062_f61aab1e",
+      "type": "persona",
+      "score": null,
+      "content": "用户习惯使用 VS Code 编辑器，并偏好 JetBrains Mono 字体。",
+      "background": "我（AI）在和用户了解其编程工具与字体偏好",
+      "version": 0,
+      "created_at": "2026-12-09T15:44:08.082Z",
+      "updated_at": "2026-12-09T15:44:08.082Z"
+    },
+    {
+      "id": "m_1796831048003_f7c40bcb",
+      "type": "instruction",
+      "score": null,
+      "content": "用户要求 AI 在其项目中使用 pnpm 作为统一的包管理器，不要使用 npm。",
+      "background": "我（AI）在和用户确认项目统一使用 pnpm 作为包管理器",
+      "version": 0,
+      "created_at": "2026-12-09T15:44:08.036Z",
+      "updated_at": "2026-12-09T15:44:08.036Z"
+    },
+    {
+      "id": "m_1796831047731_a3cdb549",
+      "type": "instruction",
+      "score": null,
+      "content": "用户要求 AI 以后生成的提交记录必须以中文动词开头。",
+      "background": "我在和用户确认提交记录必须使用中文动词开头的规范",
+      "version": 0,
+      "created_at": "2026-12-09T15:44:07.767Z",
+      "updated_at": "2026-12-09T15:44:07.767Z"
+    },
+    {
+      "id": "m_1796831047632_aa9ca865",
+      "type": "persona",
+      "score": null,
+      "content": "用户每天上午10点有15分钟的站会。",
+      "background": "我（AI）在和用户确认每日站会安排",
+      "version": 0,
+      "created_at": "2026-12-09T15:44:07.664Z",
+      "updated_at": "2026-12-09T15:44:07.664Z"
+    },
+    {
+      "id": "m_1796831047528_3df30865",
+      "type": "persona",
+      "score": null,
+      "content": "用户习惯每天下午三点喝一杯美式咖啡。",
+      "background": "我在和用户聊其每天下午喝美式咖啡的习惯",
+      "version": 0,
+      "created_at": "2026-12-09T15:44:07.552Z",
+      "updated_at": "2026-12-09T15:44:07.552Z"
+    },
+    {
+      "id": "m_1796831047434_acb63073",
+      "type": "persona",
+      "score": null,
+      "content": "用户的线上数据库使用 PostgreSQL 15。",
+      "background": "我在和用户确认线上数据库环境信息",
+      "version": 0,
+      "created_at": "2026-12-09T15:44:07.471Z",
+      "updated_at": "2026-12-09T15:44:07.471Z"
+    },
+    {
+      "id": "m_1796831047243_36847674",
+      "type": "persona",
+      "score": null,
+      "content": "用户的主力开发语言是 Python，版本固定在 3.11。",
+      "background": "我和用户在确认其主力开发语言与版本偏好",
+      "version": 0,
+      "created_at": "2026-12-09T15:44:07.274Z",
+      "updated_at": "2026-12-09T15:44:07.274Z"
+    },
+    {
+      "id": "m_1796831047226_807d1cd7",
+      "type": "instruction",
+      "score": null,
+      "content": "用户要求 AI 以后所有文档统一使用 Markdown 格式，不要使用 Word。",
+      "background": "我在和用户约定文档统一使用 Markdown 格式",
+      "version": 0,
+      "created_at": "2026-12-09T15:44:07.249Z",
+      "updated_at": "2026-12-09T15:44:07.249Z"
+    },
+    {
+      "id": "m_1796831047167_8c08a444",
+      "type": "instruction",
+      "score": null,
+      "content": "用户要求 AI 以后编写代码时，代码注释一律使用中文。",
+      "background": "我在和用户确认代码注释一律使用中文的写作规范",
+      "version": 0,
+      "created_at": "2026-12-09T15:44:07.186Z",
+      "updated_at": "2026-12-09T15:44:07.186Z"
+    },
+    {
+      "id": "m_1796831047109_5890d755",
+      "type": "persona",
+      "score": null,
+      "content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "background": "我在和用户确认其不能吃辣的饮食禁忌",
+      "version": 0,
+      "created_at": "2026-12-09T15:44:07.144Z",
+      "updated_at": "2026-12-09T15:44:07.144Z"
+    },
+    {
+      "id": "m_1796831045755_2ff7e3ff",
+      "type": "persona",
+      "score": null,
+      "content": "用户习惯早上6点起床跑步，晚上11点前睡觉。",
+      "background": "我和用户了解其日常作息习惯",
+      "version": 0,
+      "created_at": "2026-12-09T15:44:05.806Z",
+      "updated_at": "2026-12-09T15:44:05.806Z"
+    }
+  ],
+  "queries": [
+    {
+      "query": "项目里用什么包管理器？",
+      "target_fact": "pnpm",
+      "keywords": [
+        "pnpm",
+        "npm",
+        "包管理器"
+      ],
+      "ms": 17.2,
+      "returned": 5,
+      "relevant": 1,
+      "irrelevant": 4,
+      "empty_slots": 0,
+      "precision_at_5": 0.2,
+      "items": [
+        {
+          "id": "m_1796831048003_f7c40bcb",
+          "score": 0.03278688524590164,
+          "content": "用户要求 AI 在其项目中使用 pnpm 作为统一的包管理器，不要使用 npm。",
+          "label": "relevant",
+          "matched_keywords": [
+            "pnpm",
+            "npm",
+            "包管理器"
+          ]
+        },
+        {
+          "id": "m_1796831048062_f61aab1e",
+          "score": 0.016129032258064516,
+          "content": "用户习惯使用 VS Code 编辑器，并偏好 JetBrains Mono 字体。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047243_36847674",
+          "score": 0.015873015873015872,
+          "content": "用户的主力开发语言是 Python，版本固定在 3.11。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047226_807d1cd7",
+          "score": 0.015625,
+          "content": "用户要求 AI 以后所有文档统一使用 Markdown 格式，不要使用 Word。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831050728_ffdd08eb",
+          "score": 0.015384615384615385,
+          "content": "用户要求 AI 记住：测试环境使用 staging 分支。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        }
+      ]
+    },
+    {
+      "query": "下午想提提神，喝点什么好？",
+      "target_fact": "coffee",
+      "keywords": [
+        "美式",
+        "咖啡"
+      ],
+      "ms": 18.4,
+      "returned": 5,
+      "relevant": 1,
+      "irrelevant": 4,
+      "empty_slots": 0,
+      "precision_at_5": 0.2,
+      "items": [
+        {
+          "id": "m_1796831047528_3df30865",
+          "score": 0.03278688524590164,
+          "content": "用户习惯每天下午三点喝一杯美式咖啡。",
+          "label": "relevant",
+          "matched_keywords": [
+            "美式",
+            "咖啡"
+          ]
+        },
+        {
+          "id": "m_1796831047632_aa9ca865",
+          "score": 0.016129032258064516,
+          "content": "用户每天上午10点有15分钟的站会。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831045755_2ff7e3ff",
+          "score": 0.015873015873015872,
+          "content": "用户习惯早上6点起床跑步，晚上11点前睡觉。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047243_36847674",
+          "score": 0.015625,
+          "content": "用户的主力开发语言是 Python，版本固定在 3.11。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831048062_f61aab1e",
+          "score": 0.015384615384615385,
+          "content": "用户习惯使用 VS Code 编辑器，并偏好 JetBrains Mono 字体。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        }
+      ]
+    },
+    {
+      "query": "明早的锻炼安排在几点？",
+      "target_fact": "running",
+      "keywords": [
+        "跑步",
+        "起床",
+        "睡觉",
+        "作息"
+      ],
+      "ms": 16.0,
+      "returned": 5,
+      "relevant": 1,
+      "irrelevant": 4,
+      "empty_slots": 0,
+      "precision_at_5": 0.2,
+      "items": [
+        {
+          "id": "m_1796831045755_2ff7e3ff",
+          "score": 0.4214939475059509,
+          "content": "用户习惯早上6点起床跑步，晚上11点前睡觉。",
+          "label": "relevant",
+          "matched_keywords": [
+            "跑步",
+            "起床",
+            "睡觉"
+          ]
+        },
+        {
+          "id": "m_1796831047632_aa9ca865",
+          "score": 0.30528777837753296,
+          "content": "用户每天上午10点有15分钟的站会。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047528_3df30865",
+          "score": 0.20631355047225952,
+          "content": "用户习惯每天下午三点喝一杯美式咖啡。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831048003_f7c40bcb",
+          "score": 0.0672454833984375,
+          "content": "用户要求 AI 在其项目中使用 pnpm 作为统一的包管理器，不要使用 npm。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047167_8c08a444",
+          "score": 0.04010581970214844,
+          "content": "用户要求 AI 以后编写代码时，代码注释一律使用中文。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        }
+      ]
+    },
+    {
+      "query": "帮我订一张去上海的机票",
+      "target_fact": null,
+      "keywords": [],
+      "ms": 16.1,
+      "returned": 5,
+      "relevant": 0,
+      "irrelevant": 5,
+      "empty_slots": 0,
+      "precision_at_5": 0.0,
+      "items": [
+        {
+          "id": "m_1796831047167_8c08a444",
+          "score": 0.09895449876785278,
+          "content": "用户要求 AI 以后编写代码时，代码注释一律使用中文。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047731_a3cdb549",
+          "score": 0.06368356943130493,
+          "content": "用户要求 AI 以后生成的提交记录必须以中文动词开头。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047434_acb63073",
+          "score": 0.03713124990463257,
+          "content": "用户的线上数据库使用 PostgreSQL 15。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831050728_ffdd08eb",
+          "score": 0.02412039041519165,
+          "content": "用户要求 AI 记住：测试环境使用 staging 分支。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047226_807d1cd7",
+          "score": 0.01314777135848999,
+          "content": "用户要求 AI 以后所有文档统一使用 Markdown 格式，不要使用 Word。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        }
+      ]
+    },
+    {
+      "query": "解释一下 Raft 共识算法",
+      "target_fact": null,
+      "keywords": [],
+      "ms": 15.1,
+      "returned": 5,
+      "relevant": 0,
+      "irrelevant": 5,
+      "empty_slots": 0,
+      "precision_at_5": 0.0,
+      "items": [
+        {
+          "id": "m_1796831047434_acb63073",
+          "score": 0.11224555969238281,
+          "content": "用户的线上数据库使用 PostgreSQL 15。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047226_807d1cd7",
+          "score": 0.1000097393989563,
+          "content": "用户要求 AI 以后所有文档统一使用 Markdown 格式，不要使用 Word。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831048003_f7c40bcb",
+          "score": 0.09543049335479736,
+          "content": "用户要求 AI 在其项目中使用 pnpm 作为统一的包管理器，不要使用 npm。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831050728_ffdd08eb",
+          "score": 0.0945742130279541,
+          "content": "用户要求 AI 记住：测试环境使用 staging 分支。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047632_aa9ca865",
+          "score": 0.08688235282897949,
+          "content": "用户每天上午10点有15分钟的站会。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        }
+      ]
+    },
+    {
+      "query": "今天股市怎么样",
+      "target_fact": null,
+      "keywords": [],
+      "ms": 12.5,
+      "returned": 5,
+      "relevant": 0,
+      "irrelevant": 5,
+      "empty_slots": 0,
+      "precision_at_5": 0.0,
+      "items": [
+        {
+          "id": "m_1796831047528_3df30865",
+          "score": 0.052772343158721924,
+          "content": "用户习惯每天下午三点喝一杯美式咖啡。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047632_aa9ca865",
+          "score": 0.014439523220062256,
+          "content": "用户每天上午10点有15分钟的站会。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047109_5890d755",
+          "score": 0.011034250259399414,
+          "content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047243_36847674",
+          "score": -0.004392862319946289,
+          "content": "用户的主力开发语言是 Python，版本固定在 3.11。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        },
+        {
+          "id": "m_1796831047434_acb63073",
+          "score": -0.004804015159606934,
+          "content": "用户的线上数据库使用 PostgreSQL 15。",
+          "label": "irrelevant",
+          "matched_keywords": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "relevant_queries_mean_precision_at_5": 0.2,
+    "relevant_queries_total_irrelevant_slots": 12,
+    "irrelevant_queries_total_returned": 15,
+    "irrelevant_queries_total_irrelevant_slots": 15,
+    "irrelevant_queries_total_empty_slots": 0
+  }
+}

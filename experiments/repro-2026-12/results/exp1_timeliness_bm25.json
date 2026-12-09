@@ -1,0 +1,365 @@
+[
+  {
+    "run": 1,
+    "scope": {
+      "team": "e1",
+      "agent": "a1",
+      "user": "u1",
+      "session": "e1-s1"
+    },
+    "l0_write_ms": 23.3,
+    "l0_write_total_s": 0.023,
+    "l0_readable_immediately": 2,
+    "l1_first_searchable_s": 2.57,
+    "poll_interval_s": 0.5,
+    "polls": 6,
+    "timeline_first_10": [
+      [
+        0.0,
+        0,
+        0
+      ],
+      [
+        0.51,
+        0,
+        0
+      ],
+      [
+        1.02,
+        0,
+        0
+      ],
+      [
+        1.54,
+        0,
+        0
+      ],
+      [
+        2.06,
+        0,
+        0
+      ],
+      [
+        2.57,
+        1,
+        1
+      ]
+    ],
+    "card": [
+      {
+        "id": "m_1796828768902_d96ae50a",
+        "type": "persona",
+        "score": 9.99999000001e-07,
+        "content": "用户习惯早上6点起床跑步，晚上11点前睡觉。",
+        "background": "我在和用户记录其日常作息习惯",
+        "version": 0,
+        "created_at": "2026-12-09T15:06:06.422Z",
+        "updated_at": "2026-12-09T15:06:06.422Z"
+      }
+    ],
+    "gateway_metrics": {
+      "l1_latency": 2489.0,
+      "dedup_latency": 2.0,
+      "in_tokens": 1385.0,
+      "out_tokens": 309.0
+    },
+    "log_excerpt": {
+      "l0_upsert": [
+        "2026-12-09T23:03:26.630+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-7791bbcc0d054e6bb0fbc01a0506f36b (meta-only)",
+        "2026-12-09T23:03:26.631+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-9240b10063654f2f967c18875139f569 (meta-only)",
+        "2026-12-09T23:06:06.423+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-dc969106e1764866b9d5119bfa08be42 (meta-only)",
+        "2026-12-09T23:06:06.423+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-fbb3d9d81c664383aeda49f1b94d3d49 (meta-only)"
+      ],
+      "threshold": [
+        "2026-12-09T23:06:06.424+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e1-s1] Threshold reached (1), L1 task enqueued"
+      ],
+      "warmup": [
+        "2026-12-09T23:06:06.424+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e1-s1] Warmup advanced → 2"
+      ],
+      "extract_start": [
+        "2026-12-09T23:06:06.426+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract start: sessionKey=e1-s1 new=2 background=0 qualified=2 input=2"
+      ],
+      "llm_done": [
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-extractor] Total extracted memories: 1 across 1 scene(s)",
+        "2026-12-09T23:06:08.902+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-extractor] Total extracted memories: 1 across 1 scene(s)"
+      ],
+      "dedup": [
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"习惯\" OR \"早上\" OR \"6\" OR \"点\" OR \"起床\" OR \"跑步\" OR \"晚上\" OR \"11\" OR \"点前\" OR \"睡觉\"\"",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 0 candidates",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Both search paths returned 0 results",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796828610312_1db402eb→0",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] No similar records found for any memory, all will be stored"
+      ],
+      "extract_complete": [
+        "2026-12-09T23:06:08.915+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=e1-s1 extracted=1 stored=1 dur_ms=2489"
+      ],
+      "l1_latency": [
+        "[observability][console][metric] SEND metric=l1_extraction_latency_ms instance=exp value=3681",
+        "[observability][console][metric] SEND metric=l1_extraction_latency_ms instance=exp value=2489"
+      ],
+      "dedup_latency": [
+        "[observability][console][metric] SEND metric=l1_dedup_latency_ms instance=exp value=0",
+        "[observability][console][metric] SEND metric=l1_dedup_latency_ms instance=exp value=2"
+      ],
+      "in_tokens": [
+        "[observability][console][metric] SEND metric=l1_extraction_input_tokens instance=exp value=1385",
+        "[observability][console][metric] SEND metric=l1_extraction_input_tokens instance=exp value=1385"
+      ],
+      "out_tokens": [
+        "[observability][console][metric] SEND metric=l1_extraction_output_tokens instance=exp value=524",
+        "[observability][console][metric] SEND metric=l1_extraction_output_tokens instance=exp value=309"
+      ]
+    }
+  },
+  {
+    "run": 2,
+    "scope": {
+      "team": "e1",
+      "agent": "a1",
+      "user": "u2",
+      "session": "e1-s2"
+    },
+    "l0_write_ms": 11.6,
+    "l0_write_total_s": 0.012,
+    "l0_readable_immediately": 2,
+    "l1_first_searchable_s": 3.1,
+    "poll_interval_s": 0.5,
+    "polls": 7,
+    "timeline_first_10": [
+      [
+        0.0,
+        0,
+        0
+      ],
+      [
+        0.51,
+        0,
+        0
+      ],
+      [
+        1.02,
+        0,
+        0
+      ],
+      [
+        1.54,
+        0,
+        0
+      ],
+      [
+        2.06,
+        0,
+        0
+      ],
+      [
+        2.58,
+        0,
+        0
+      ],
+      [
+        3.1,
+        1,
+        1
+      ]
+    ],
+    "card": [
+      {
+        "id": "m_1796828771645_22d30296",
+        "type": "persona",
+        "score": 9.99999000001e-07,
+        "content": "用户习惯早上6点起床跑步，晚上11点前睡觉。",
+        "background": "我（AI）在和用户了解其日常作息习惯",
+        "version": 0,
+        "created_at": "2026-12-09T15:06:09.020Z",
+        "updated_at": "2026-12-09T15:06:09.020Z"
+      }
+    ],
+    "gateway_metrics": {
+      "l1_latency": 2635.0,
+      "dedup_latency": 2.0,
+      "in_tokens": 1380.0,
+      "out_tokens": 300.0
+    },
+    "log_excerpt": {
+      "l0_upsert": [
+        "2026-12-09T23:03:26.630+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-7791bbcc0d054e6bb0fbc01a0506f36b (meta-only)",
+        "2026-12-09T23:03:26.631+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-9240b10063654f2f967c18875139f569 (meta-only)",
+        "2026-12-09T23:06:06.423+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-dc969106e1764866b9d5119bfa08be42 (meta-only)",
+        "2026-12-09T23:06:06.423+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-fbb3d9d81c664383aeda49f1b94d3d49 (meta-only)",
+        "2026-12-09T23:06:09.021+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-ca0dbb79cdbe47459787a513661d9442 (meta-only)",
+        "2026-12-09T23:06:09.023+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-da5281338a7441b793848521338bd6e2 (meta-only)"
+      ],
+      "threshold": [
+        "2026-12-09T23:06:09.023+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e1-s2] Threshold reached (1), L1 task enqueued"
+      ],
+      "warmup": [
+        "2026-12-09T23:06:09.023+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e1-s2] Warmup advanced → 2"
+      ],
+      "extract_start": [
+        "2026-12-09T23:06:09.025+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract start: sessionKey=e1-s2 new=2 background=0 qualified=2 input=2"
+      ],
+      "llm_done": [
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-extractor] Total extracted memories: 1 across 1 scene(s)",
+        "2026-12-09T23:06:08.902+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-extractor] Total extracted memories: 1 across 1 scene(s)",
+        "2026-12-09T23:06:11.644+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-extractor] Total extracted memories: 1 across 1 scene(s)"
+      ],
+      "dedup": [
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"习惯\" OR \"早上\" OR \"6\" OR \"点\" OR \"起床\" OR \"跑步\" OR \"晚上\" OR \"11\" OR \"点前\" OR \"睡觉\"\"",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 0 candidates",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Both search paths returned 0 results",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796828610312_1db402eb→0",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] No similar records found for any memory, all will be stored"
+      ],
+      "extract_complete": [
+        "2026-12-09T23:06:11.660+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=e1-s2 extracted=1 stored=1 dur_ms=2635"
+      ],
+      "l1_latency": [
+        "[observability][console][metric] SEND metric=l1_extraction_latency_ms instance=exp value=3681",
+        "[observability][console][metric] SEND metric=l1_extraction_latency_ms instance=exp value=2489",
+        "[observability][console][metric] SEND metric=l1_extraction_latency_ms instance=exp value=2635"
+      ],
+      "dedup_latency": [
+        "[observability][console][metric] SEND metric=l1_dedup_latency_ms instance=exp value=0",
+        "[observability][console][metric] SEND metric=l1_dedup_latency_ms instance=exp value=2",
+        "[observability][console][metric] SEND metric=l1_dedup_latency_ms instance=exp value=2"
+      ],
+      "in_tokens": [
+        "[observability][console][metric] SEND metric=l1_extraction_input_tokens instance=exp value=1385",
+        "[observability][console][metric] SEND metric=l1_extraction_input_tokens instance=exp value=1385",
+        "[observability][console][metric] SEND metric=l1_extraction_input_tokens instance=exp value=1380"
+      ],
+      "out_tokens": [
+        "[observability][console][metric] SEND metric=l1_extraction_output_tokens instance=exp value=524",
+        "[observability][console][metric] SEND metric=l1_extraction_output_tokens instance=exp value=309",
+        "[observability][console][metric] SEND metric=l1_extraction_output_tokens instance=exp value=300"
+      ]
+    }
+  },
+  {
+    "run": 3,
+    "scope": {
+      "team": "e1",
+      "agent": "a1",
+      "user": "u3",
+      "session": "e1-s3"
+    },
+    "l0_write_ms": 10.6,
+    "l0_write_total_s": 0.011,
+    "l0_readable_immediately": 2,
+    "l1_first_searchable_s": 2.57,
+    "poll_interval_s": 0.5,
+    "polls": 6,
+    "timeline_first_10": [
+      [
+        0.0,
+        0,
+        0
+      ],
+      [
+        0.51,
+        0,
+        0
+      ],
+      [
+        1.02,
+        0,
+        0
+      ],
+      [
+        1.53,
+        0,
+        0
+      ],
+      [
+        2.05,
+        0,
+        0
+      ],
+      [
+        2.57,
+        1,
+        1
+      ]
+    ],
+    "card": [
+      {
+        "id": "m_1796828774560_7c48c625",
+        "type": "persona",
+        "score": 9.99999000001e-07,
+        "content": "用户习惯早上6点起床跑步，晚上11点前睡觉。",
+        "background": "我在和用户了解并记录其作息习惯",
+        "version": 0,
+        "created_at": "2026-12-09T15:06:12.145Z",
+        "updated_at": "2026-12-09T15:06:12.145Z"
+      }
+    ],
+    "gateway_metrics": {
+      "l1_latency": 2421.0,
+      "dedup_latency": 3.0,
+      "in_tokens": 1388.0,
+      "out_tokens": 281.0
+    },
+    "log_excerpt": {
+      "l0_upsert": [
+        "2026-12-09T23:03:26.630+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-7791bbcc0d054e6bb0fbc01a0506f36b (meta-only)",
+        "2026-12-09T23:03:26.631+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-9240b10063654f2f967c18875139f569 (meta-only)",
+        "2026-12-09T23:06:06.423+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-dc969106e1764866b9d5119bfa08be42 (meta-only)",
+        "2026-12-09T23:06:06.423+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-fbb3d9d81c664383aeda49f1b94d3d49 (meta-only)",
+        "2026-12-09T23:06:09.021+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-ca0dbb79cdbe47459787a513661d9442 (meta-only)",
+        "2026-12-09T23:06:09.023+08:00 DEBUG [tdai-gateway] [memory-tdai][sqlite] [L0-upsert] OK id=msg-da5281338a7441b793848521338bd6e2 (meta-only)"
+      ],
+      "threshold": [
+        "2026-12-09T23:06:12.148+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e1-s3] Threshold reached (1), L1 task enqueued"
+      ],
+      "warmup": [
+        "2026-12-09T23:06:12.148+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e1-s3] Warmup advanced → 2"
+      ],
+      "extract_start": [
+        "2026-12-09T23:06:12.151+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract start: sessionKey=e1-s3 new=2 background=0 qualified=2 input=2"
+      ],
+      "llm_done": [
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-extractor] Total extracted memories: 1 across 1 scene(s)",
+        "2026-12-09T23:06:08.902+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-extractor] Total extracted memories: 1 across 1 scene(s)",
+        "2026-12-09T23:06:11.644+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-extractor] Total extracted memories: 1 across 1 scene(s)",
+        "2026-12-09T23:06:14.560+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-extractor] Total extracted memories: 1 across 1 scene(s)"
+      ],
+      "dedup": [
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"习惯\" OR \"早上\" OR \"6\" OR \"点\" OR \"起床\" OR \"跑步\" OR \"晚上\" OR \"11\" OR \"点前\" OR \"睡觉\"\"",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 0 candidates",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Both search paths returned 0 results",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796828610312_1db402eb→0",
+        "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] No similar records found for any memory, all will be stored"
+      ],
+      "extract_complete": [
+        "2026-12-09T23:06:14.572+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=e1-s3 extracted=1 stored=1 dur_ms=2421"
+      ],
+      "l1_latency": [
+        "[observability][console][metric] SEND metric=l1_extraction_latency_ms instance=exp value=3681",
+        "[observability][console][metric] SEND metric=l1_extraction_latency_ms instance=exp value=2489",
+        "[observability][console][metric] SEND metric=l1_extraction_latency_ms instance=exp value=2635",
+        "[observability][console][metric] SEND metric=l1_extraction_latency_ms instance=exp value=2421"
+      ],
+      "dedup_latency": [
+        "[observability][console][metric] SEND metric=l1_dedup_latency_ms instance=exp value=0",
+        "[observability][console][metric] SEND metric=l1_dedup_latency_ms instance=exp value=2",
+        "[observability][console][metric] SEND metric=l1_dedup_latency_ms instance=exp value=2",
+        "[observability][console][metric] SEND metric=l1_dedup_latency_ms instance=exp value=3"
+      ],
+      "in_tokens": [
+        "[observability][console][metric] SEND metric=l1_extraction_input_tokens instance=exp value=1385",
+        "[observability][console][metric] SEND metric=l1_extraction_input_tokens instance=exp value=1385",
+        "[observability][console][metric] SEND metric=l1_extraction_input_tokens instance=exp value=1380",
+        "[observability][console][metric] SEND metric=l1_extraction_input_tokens instance=exp value=1388"
+      ],
+      "out_tokens": [
+        "[observability][console][metric] SEND metric=l1_extraction_output_tokens instance=exp value=524",
+        "[observability][console][metric] SEND metric=l1_extraction_output_tokens instance=exp value=309",
+        "[observability][console][metric] SEND metric=l1_extraction_output_tokens instance=exp value=300",
+        "[observability][console][metric] SEND metric=l1_extraction_output_tokens instance=exp value=281"
+      ]
+    }
+  }
+]

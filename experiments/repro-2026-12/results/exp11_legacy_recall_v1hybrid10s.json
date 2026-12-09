@@ -1,0 +1,350 @@
+{
+  "tag": "v1hybrid10s",
+  "base": "http://127.0.0.1:8426",
+  "session": "v1-hybrid10s-a",
+  "session_id": null,
+  "seeds": [
+    {
+      "session": "v1-hybrid10s-a-seed-1",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 2.5,
+      "l1_log": "2026-12-09T23:49:26.653+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid10s-a-seed-1 extracted=1 stored=1 dur_ms=2450"
+    },
+    {
+      "session": "v1-hybrid10s-a-seed-2",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 4.5,
+      "l1_log": "2026-12-09T23:49:30.907+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid10s-a-seed-2 extracted=1 stored=1 dur_ms=4198"
+    },
+    {
+      "session": "v1-hybrid10s-a-seed-3",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 3.5,
+      "l1_log": "2026-12-09T23:49:34.512+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid10s-a-seed-3 extracted=1 stored=1 dur_ms=3255"
+    },
+    {
+      "session": "v1-hybrid10s-a-seed-4",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 6.0,
+      "l1_log": "2026-12-09T23:49:40.426+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid10s-a-seed-4 extracted=1 stored=1 dur_ms=5558"
+    },
+    {
+      "session": "v1-hybrid10s-a-seed-5",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 7.1,
+      "l1_log": "2026-12-09T23:49:47.625+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid10s-a-seed-5 extracted=1 stored=1 dur_ms=6708"
+    },
+    {
+      "session": "v1-hybrid10s-a-seed-6",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 4.0,
+      "l1_log": "2026-12-09T23:49:51.809+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid10s-a-seed-6 extracted=1 stored=1 dur_ms=3714"
+    },
+    {
+      "session": "v1-hybrid10s-a-seed-7",
+      "http": 200,
+      "body": {
+        "l0_recorded": 2,
+        "scheduler_notified": true
+      },
+      "l1_run_waited_s": 8.1,
+      "l1_log": "2026-12-09T23:50:00.168+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid10s-a-seed-7 extracted=1 stored=1 dur_ms=8029"
+    }
+  ],
+  "probes": [
+    {
+      "query": "辣",
+      "http": 200,
+      "ms": 10.3,
+      "strategy": null,
+      "memory_count": 0,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 0,
+      "context": "",
+      "path": "query_too_short",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:04.802+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Query too short for memory search (raw=1, clean=1)",
+        "2026-12-09T23:50:04.802+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: empty",
+        "2026-12-09T23:50:04.803+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=2ms, search=1ms(strategy=hybrid,hits=0,fts=0ms/0hits,vec=0ms/0hits), persona=0ms, scene=0ms — no context to inject",
+        "2026-12-09T23:50:04.803+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] No memories/persona/scenes to inject",
+        "2026-12-09T23:50:04.803+08:00 INFO  [tdai-gateway] Recall completed in 4ms: context=0 chars"
+      ]
+    },
+    {
+      "query": "不能吃辣",
+      "http": 200,
+      "ms": 28.2,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 495,
+      "context": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:04.809+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:04.809+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:04.810+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:04.811+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword-fts] FTS5 found 1 candidates",
+        "2026-12-09T23:50:04.831+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:04.834+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 8 candidates",
+        "2026-12-09T23:50:04.834+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=1, embedding=8)",
+        "2026-12-09T23:50:04.835+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: empty",
+        "2026-12-09T23:50:04.835+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=26ms, search=26ms(strategy=hybrid,hits=5,fts=2ms/1hits,vec=24ms/8hits), persona=0ms(none), scene=0ms(none)",
+        "2026-12-09T23:50:04.835+08:00 INFO  [tdai-gateway] Recall completed in 26ms: context=495 chars"
+      ]
+    },
+    {
+      "query": "忌口",
+      "http": 200,
+      "ms": 21.9,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 495,
+      "context": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:04.839+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:04.839+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:04.839+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:04.840+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword] FTS5 unavailable or no results, skipping keyword part",
+        "2026-12-09T23:50:04.858+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:04.859+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 8 candidates",
+        "2026-12-09T23:50:04.859+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=0, embedding=8)",
+        "2026-12-09T23:50:04.859+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: empty",
+        "2026-12-09T23:50:04.859+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=20ms, search=20ms(strategy=hybrid,hits=5,fts=1ms/0hits,vec=20ms/8hits), persona=0ms(none), scene=0ms(none)",
+        "2026-12-09T23:50:04.860+08:00 INFO  [tdai-gateway] Recall completed in 21ms: context=495 chars"
+      ]
+    },
+    {
+      "query": "川菜",
+      "http": 200,
+      "ms": 27.7,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 495,
+      "context": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:04.862+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:04.862+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:04.863+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:04.863+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword] FTS5 unavailable or no results, skipping keyword part",
+        "2026-12-09T23:50:04.886+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:04.888+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 8 candidates",
+        "2026-12-09T23:50:04.888+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=0, embedding=8)",
+        "2026-12-09T23:50:04.889+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: empty",
+        "2026-12-09T23:50:04.889+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=26ms, search=26ms(strategy=hybrid,hits=5,fts=1ms/0hits,vec=26ms/8hits), persona=0ms(none), scene=0ms(none)",
+        "2026-12-09T23:50:04.889+08:00 INFO  [tdai-gateway] Recall completed in 27ms: context=495 chars"
+      ]
+    },
+    {
+      "query": "spicy food",
+      "http": 200,
+      "ms": 15.4,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 495,
+      "context": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:04.893+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:04.893+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:04.893+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:04.893+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword] FTS5 unavailable or no results, skipping keyword part",
+        "2026-12-09T23:50:04.906+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:04.906+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 8 candidates",
+        "2026-12-09T23:50:04.906+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=0, embedding=8)",
+        "2026-12-09T23:50:04.906+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: empty",
+        "2026-12-09T23:50:04.907+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=14ms, search=14ms(strategy=hybrid,hits=5,fts=1ms/0hits,vec=13ms/8hits), persona=0ms(none), scene=0ms(none)",
+        "2026-12-09T23:50:04.907+08:00 INFO  [tdai-gateway] Recall completed in 15ms: context=495 chars"
+      ]
+    },
+    {
+      "query": "你能吃吗",
+      "http": 200,
+      "ms": 14.4,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 495,
+      "context": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:04.909+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:04.909+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:04.909+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:04.909+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword-fts] FTS5 found 1 candidates",
+        "2026-12-09T23:50:04.921+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:04.922+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 8 candidates",
+        "2026-12-09T23:50:04.922+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=1, embedding=8)",
+        "2026-12-09T23:50:04.922+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: empty",
+        "2026-12-09T23:50:04.922+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=13ms, search=13ms(strategy=hybrid,hits=5,fts=0ms/1hits,vec=13ms/8hits), persona=0ms(none), scene=0ms(none)",
+        "2026-12-09T23:50:04.922+08:00 INFO  [tdai-gateway] Recall completed in 13ms: context=495 chars"
+      ]
+    },
+    {
+      "query": "pnpm",
+      "http": 200,
+      "ms": 14.8,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 495,
+      "context": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:04.924+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:04.924+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:04.925+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:04.925+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword-fts] FTS5 found 1 candidates",
+        "2026-12-09T23:50:04.936+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:04.937+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 8 candidates",
+        "2026-12-09T23:50:04.937+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=1, embedding=8)",
+        "2026-12-09T23:50:04.937+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: empty",
+        "2026-12-09T23:50:04.938+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=14ms, search=13ms(strategy=hybrid,hits=5,fts=0ms/1hits,vec=13ms/8hits), persona=1ms(none), scene=0ms(none)",
+        "2026-12-09T23:50:04.938+08:00 INFO  [tdai-gateway] Recall completed in 14ms: context=495 chars"
+      ]
+    },
+    {
+      "query": "用户",
+      "http": 200,
+      "ms": 15.4,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 495,
+      "context": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "path": "hybrid_rrf_no_threshold",
+      "fts_raw": [],
+      "log": [
+        "2026-12-09T23:50:04.940+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:04.940+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:04.941+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:04.941+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword-fts] FTS5 found 8 candidates",
+        "2026-12-09T23:50:04.954+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Embedding OK, dims=768, searching top-15...",
+        "2026-12-09T23:50:04.955+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Got 8 candidates",
+        "2026-12-09T23:50:04.955+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 5 results (keyword=8, embedding=8)",
+        "2026-12-09T23:50:04.955+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: empty",
+        "2026-12-09T23:50:04.955+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=15ms, search=14ms(strategy=hybrid,hits=5,fts=0ms/8hits,vec=14ms/8hits), persona=0ms(none), scene=0ms(none)",
+        "2026-12-09T23:50:04.955+08:00 INFO  [tdai-gateway] Recall completed in 15ms: context=495 chars"
+      ]
+    },
+    {
+      "query": "不能吃辣",
+      "http": 200,
+      "ms": 5011.3,
+      "strategy": null,
+      "memory_count": 0,
+      "code": 20001,
+      "message": "Recall recall timed out",
+      "context_chars": 0,
+      "context": "",
+      "embed_mode": "timeout",
+      "log": [
+        "2026-12-09T23:50:04.958+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:04.958+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:04.959+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:04.959+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword-fts] FTS5 found 1 candidates",
+        "2026-12-09T23:50:09.967+08:00 WARN  [tdai-gateway] [memory-tdai] [recall] ⚠️ Recall timed out after 5000ms — surfacing as RecallResult.error",
+        "2026-12-09T23:50:09.968+08:00 WARN  [tdai-gateway] Recall failed in 5010ms: code=20001 category=dependency msg=\"Recall recall timed out\""
+      ]
+    },
+    {
+      "query": "忌口",
+      "http": 200,
+      "ms": 5006.4,
+      "strategy": null,
+      "memory_count": 0,
+      "code": 20001,
+      "message": "Recall recall timed out",
+      "context_chars": 0,
+      "context": "",
+      "embed_mode": "timeout",
+      "log": [
+        "2026-12-09T23:50:09.973+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [searchMemories] strategy=hybrid, embeddingAvailable=true, vectorStore=available, embeddingService=available, maxResults=5, threshold=0.3",
+        "2026-12-09T23:50:09.973+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Search strategy: hybrid (configured: hybrid)",
+        "2026-12-09T23:50:09.974+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-embedding] Generating query embedding...",
+        "2026-12-09T23:50:09.975+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] [hybrid-keyword] FTS5 unavailable or no results, skipping keyword part",
+        "2026-12-09T23:50:14.967+08:00 WARN  [tdai-gateway] [memory-tdai] [recall] Hybrid: embedding part failed: This operation was aborted",
+        "2026-12-09T23:50:14.968+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Hybrid search found 1 results (keyword=1, embedding=0)",
+        "2026-12-09T23:50:14.969+08:00 DEBUG [tdai-gateway] [memory-tdai] [recall] Persona loaded: empty",
+        "2026-12-09T23:50:14.970+08:00 INFO  [tdai-gateway] [memory-tdai] [recall] ⏱ Recall timing: total=10011ms, search=10010ms(strategy=hybrid,hits=1,fts=0ms/1hits,vec=10010ms/0hits), persona=1ms(none), scene=0ms(none)",
+        "2026-12-09T23:50:14.977+08:00 WARN  [tdai-gateway] [memory-tdai] [recall] ⚠️ Recall timed out after 5000ms — surfacing as RecallResult.error",
+        "2026-12-09T23:50:14.977+08:00 WARN  [tdai-gateway] Recall failed in 5004ms: code=20001 category=dependency msg=\"Recall recall timed out\""
+      ]
+    },
+    {
+      "query": "不能吃辣",
+      "http": 200,
+      "ms": 168.7,
+      "strategy": "hybrid",
+      "memory_count": 5,
+      "code": 0,
+      "message": "ok",
+      "context_chars": 495,
+      "context": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件节点、规则等关键信息。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节；也可用于补充或校验 memory_search 的结果。\n- **read_file**（Scene Navigation 中的路径）：当已定位到相关情境，且需要该场景的完整画像、事件经过或阶段结论时使用。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户，不要继续搜索。\n</memory-tools-guide>",
+      "embed_mode": "ok",
+      "path": "hybrid_rrf_no_threshold"
+    }
+  ],
+  "note": "v1 endpoints need TDAI_INSTANCE_ID=default to share the store with the pipeline",
+  "capture": {
+    "session": "v1-hybrid10s-a",
+    "http": 200,
+    "body": {
+      "l0_recorded": 2,
+      "scheduler_notified": true
+    },
+    "l1_run_waited_s": 4.6,
+    "l1_log": "2026-12-09T23:50:04.499+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=v1-hybrid10s-a extracted=1 stored=1 dur_ms=4261"
+  },
+  "context_composition": {
+    "chars": 495,
+    "has_user_persona": false,
+    "has_scene_navigation": true,
+    "has_memory_tools_guide": true,
+    "has_relevant_memories_block": false
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "tag": "bm25",
+  "cards": [
+    {
+      "id": "m_1796829623671_a1f63497",
+      "type": "instruction",
+      "content": "用户对项目开发规范提出统一要求：包管理器一律使用 pnpm，不要使用 npm；编写代码注释一律使用中文；提交记录必须以中文动词开头；文档统一使用 Markdown 格式，不要用 Word。",
+      "scene": "我在确认用户项目的代码与文档规范"
+    },
+    {
+      "id": "m_1796829615199_ff0f241f",
+      "type": "persona",
+      "content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "scene": "我在记录用户的饮食禁忌与偏好"
+    },
+    {
+      "id": "m_1796829607657_f467940d",
+      "type": "persona",
+      "content": "用户习惯早上6点起床跑步，晚上11点前睡觉。",
+      "scene": "我在帮用户记录其日常作息与晨跑运动习惯"
+    }
+  ],
+  "persona": null,
+  "scenarios": [],
+  "recalls": [
+    {
+      "query": "附近有什么川菜馆推荐？",
+      "elapsed_ms": 3,
+      "l1": [],
+      "prependContext": null,
+      "appendSystemContext": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件、规则等。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节。\n- **tdai_read_file**：读取记忆文件详情（使用下方 Scene Navigation 中的完整相对路径，如 scene_blocks/xxx.md；也可读 persona.md）。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户。\n</memory-tools-guide>",
+      "prepend_chars": 0,
+      "append_chars": 479
+    },
+    {
+      "query": "帮我写一下这周的周报",
+      "elapsed_ms": 3,
+      "l1": [],
+      "prependContext": null,
+      "appendSystemContext": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件、规则等。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节。\n- **tdai_read_file**：读取记忆文件详情（使用下方 Scene Navigation 中的完整相对路径，如 scene_blocks/xxx.md；也可读 persona.md）。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户。\n</memory-tools-guide>",
+      "prepend_chars": 0,
+      "append_chars": 479
+    },
+    {
+      "query": "今天中午吃什么好",
+      "elapsed_ms": 3,
+      "l1": [
+        {
+          "id": "m_1796829615199_ff0f241f",
+          "type": "persona",
+          "score": 0.6182275721653819,
+          "content": "用户完全不能吃辣，对辣味食物有严格禁忌。"
+        }
+      ],
+      "prependContext": "<relevant-memories>\n\n- [persona] 用户完全不能吃辣，对辣味食物有严格禁忌。\n\n</relevant-memories>",
+      "appendSystemContext": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件、规则等。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节。\n- **tdai_read_file**：读取记忆文件详情（使用下方 Scene Navigation 中的完整相对路径，如 scene_blocks/xxx.md；也可读 persona.md）。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户。\n</memory-tools-guide>",
+      "prepend_chars": 75,
+      "append_chars": 479
+    },
+    {
+      "query": "项目里用什么包管理器",
+      "elapsed_ms": 2,
+      "l1": [
+        {
+          "id": "m_1796829623671_a1f63497",
+          "type": "instruction",
+          "score": 0.8520907364604045,
+          "content": "用户对项目开发规范提出统一要求：包管理器一律使用 pnpm，不要使用 npm；编写代码注释一律使用中文；提交记录必须以中文动词开头；文档统一使用 Markdown 格式，不要用 Word。"
+        }
+      ],
+      "prependContext": "<relevant-memories>\n\n- [instruction] 用户对项目开发规范提出统一要求：包管理器一律使用 pnpm，不要使用 npm；编写代码注释一律使用中文；提交记录必须以中文动词开头；文档统一使用 Markdown 格式，不要用 Word。\n\n</relevant-memories>",
+      "appendSystemContext": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件、规则等。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节。\n- **tdai_read_file**：读取记忆文件详情（使用下方 Scene Navigation 中的完整相对路径，如 scene_blocks/xxx.md；也可读 persona.md）。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户。\n</memory-tools-guide>",
+      "prepend_chars": 153,
+      "append_chars": 479
+    }
+  ]
+}

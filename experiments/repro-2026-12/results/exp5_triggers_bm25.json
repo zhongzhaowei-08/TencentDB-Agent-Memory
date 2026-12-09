@@ -1,0 +1,216 @@
+{
+  "tag": "bm25",
+  "turns": [
+    {
+      "turn": 1,
+      "http": 200,
+      "log": [
+        {
+          "msg": "Threshold reached (1), L1 task enqueued",
+          "t": "2026-12-09T23:20:34.331"
+        },
+        {
+          "msg": "Warmup advanced → 2",
+          "t": "2026-12-09T23:20:34.331"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "http": 200,
+      "log": [
+        {
+          "msg": "count=1/2, L1 idle timer set",
+          "t": "2026-12-09T23:20:38.749"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "http": 200,
+      "log": [
+        {
+          "msg": "Threshold reached (2), L1 task enqueued",
+          "t": "2026-12-09T23:20:39.183"
+        },
+        {
+          "msg": "Warmup advanced → 4",
+          "t": "2026-12-09T23:20:39.183"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "http": 200,
+      "log": [
+        {
+          "msg": "count=1/4, L1 idle timer set",
+          "t": "2026-12-09T23:20:43.625"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "http": 200,
+      "log": [
+        {
+          "msg": "count=2/4, L1 idle timer set",
+          "t": "2026-12-09T23:20:44.070"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "http": 200,
+      "log": [
+        {
+          "msg": "count=3/4, L1 idle timer set",
+          "t": "2026-12-09T23:20:44.508"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "http": 200,
+      "log": [
+        {
+          "msg": "Threshold reached (4), L1 task enqueued",
+          "t": "2026-12-09T23:20:44.931"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "http": 200,
+      "log": [
+        {
+          "msg": "count=1/5, L1 idle timer set",
+          "t": "2026-12-09T23:20:49.373"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "http": 200,
+      "log": [
+        {
+          "msg": "count=2/5, L1 idle timer set",
+          "t": "2026-12-09T23:20:49.797"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "http": 200,
+      "log": [
+        {
+          "msg": "count=3/5, L1 idle timer set",
+          "t": "2026-12-09T23:20:50.229"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "http": 200,
+      "log": [
+        {
+          "msg": "count=4/5, L1 idle timer set",
+          "t": "2026-12-09T23:20:50.651"
+        }
+      ]
+    },
+    {
+      "turn": 12,
+      "http": 200,
+      "log": [
+        {
+          "msg": "Threshold reached (5), L1 task enqueued",
+          "t": "2026-12-09T23:20:51.084"
+        }
+      ]
+    },
+    {
+      "turn": 13,
+      "http": 200,
+      "log": [
+        {
+          "msg": "count=1/5, L1 idle timer set",
+          "t": "2026-12-09T23:20:55.530"
+        }
+      ]
+    },
+    {
+      "turn": 14,
+      "http": 200,
+      "log": [
+        {
+          "msg": "count=2/5, L1 idle timer set",
+          "t": "2026-12-09T23:20:55.962"
+        }
+      ]
+    },
+    {
+      "turn": 15,
+      "http": 200,
+      "log": [
+        {
+          "msg": "count=3/5, L1 idle timer set",
+          "t": "2026-12-09T23:20:56.390"
+        }
+      ]
+    },
+    {
+      "turn": 16,
+      "http": 200,
+      "log": [
+        {
+          "msg": "count=4/5, L1 idle timer set",
+          "t": "2026-12-09T23:20:56.821"
+        }
+      ]
+    },
+    {
+      "turn": 17,
+      "http": 200,
+      "log": [
+        {
+          "msg": "Threshold reached (5), L1 task enqueued",
+          "t": "2026-12-09T23:20:57.254"
+        }
+      ]
+    },
+    {
+      "turn": 18,
+      "http": 200,
+      "log": [
+        {
+          "msg": "count=1/5, L1 idle timer set",
+          "t": "2026-12-09T23:21:01.689"
+        }
+      ]
+    }
+  ],
+  "threshold_sequence": [
+    {
+      "turn": 1,
+      "threshold": 1
+    },
+    {
+      "turn": 3,
+      "threshold": 2
+    },
+    {
+      "turn": 7,
+      "threshold": 4
+    },
+    {
+      "turn": 12,
+      "threshold": 5
+    },
+    {
+      "turn": 17,
+      "threshold": 5
+    }
+  ],
+  "atoms_total": 0
+}

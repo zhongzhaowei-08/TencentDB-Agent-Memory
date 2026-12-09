@@ -1,0 +1,67 @@
+{
+  "tag": "fast",
+  "scope": {
+    "team": "e8",
+    "agent": "a1",
+    "user": "u1",
+    "session": "e8-s1"
+  },
+  "turn1": {
+    "add_http": 200,
+    "l1_run_waited_s": 3.0,
+    "log": [
+      "2026-12-09T23:23:43.530+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e8-s1] Threshold reached (1), L1 task enqueued",
+      "2026-12-09T23:23:43.530+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e8-s1] Warmup advanced → 2",
+      "2026-12-09T23:23:46.172+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=e8-s1 extracted=1 stored=1 dur_ms=2639"
+    ]
+  },
+  "turn2": {
+    "add_http": 200,
+    "atoms_right_after_add": 1,
+    "idle_l1_run_waited_s": 25.4,
+    "wall_clock_since_add_s": 25.4,
+    "log": [
+      "2026-12-09T23:23:46.590+08:00 DEBUG [tdai-gateway] [memory-tdai] [pipeline-v2] [e8-s1] count=1/2, L1 idle timer set",
+      "2026-12-09T23:23:51.177+08:00 INFO  [tdai-gateway] [local-timer] Timer fired: scope:team:e8|agent:a1|session:profile%3Ateam%3Ae8%7Cagent%3Aa1%7Csession%3Ae8-s1:L2_schedule → enqueued L2 task",
+      "2026-12-09T23:24:06.591+08:00 INFO  [tdai-gateway] [local-timer] Timer fired: scope:team:e8|agent:a1|session:e8-s1:L1_idle → enqueued L1 task",
+      "2026-12-09T23:24:11.625+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract complete: sessionKey=e8-s1 extracted=1 stored=1 dur_ms=5031"
+    ]
+  },
+  "atoms_after_idle_run": [
+    {
+      "id": "m_1796829848602_3ebbbc28",
+      "type": "persona",
+      "score": null,
+      "content": "用户的日常作息：早上 6 点起床跑步，晚上 11 点前睡觉，每天下午三点会喝一杯美式咖啡。",
+      "background": "我在和用户交流其日常作息与生活习惯",
+      "version": 1,
+      "created_at": "2026-12-09T15:24:11.621Z",
+      "updated_at": "2026-12-09T15:24:11.621Z"
+    }
+  ],
+  "l2": {
+    "waited_s": 0.0,
+    "entries": [
+      {
+        "path": "日常生活-作息与运动习惯.md",
+        "summary": "用户保持高度自律的作息：早6点起床跑步、晚11点前入睡，体现以运动与规律睡眠为核心的健康管理方式。",
+        "version": 0,
+        "team_id": "e8",
+        "agent_id": "a1",
+        "created_at": "2026-12-09T15:23:51.186Z",
+        "updated_at": "2026-12-09T15:23:51.186Z"
+      }
+    ],
+    "files": {
+      "日常生活-作息与运动习惯.md": "-----META-START-----\ncreated: 2026-12-09T15:23:51.186Z\nupdated: 2026-12-09T15:23:51.186Z\nsummary: 用户保持高度自律的作息：早6点起床跑步、晚11点前入睡，体现以运动与规律睡眠为核心的健康管理方式。\nheat: 1\nlast_event_time: 2026-12-09T15:23:43.462Z\n-----META-END-----\n\n## 用户基础信息\n- 作息：早 6:00 起床，晚 23:00 前入睡\n- 运动习惯：晨跑\n\n## 用户核心特征\n用户生活节奏高度规律且自律，把晨间跑步固定为一天的开端，并以早睡作为闭环。作息由运动驱动而非被动遵循，显示出对自我管理的稳定掌控力。\n\n## 用户偏好\n- 偏好清晨时段（6:00）进行户外/晨跑运动\n- 偏好早睡（23:00 前），不接受熬夜式安排\n\n## 隐性信号\n- 晨跑需要早睡支撑，晚间社交或工作安排大概率会让位于睡眠节律，暗示其优先级排序中\"身体状态\"高于\"临时事务\"。\n- 6 点起床跑步是一种需要长期坚持的习惯，而非一时兴起，说明用户对\"可执行的规则\"本身有信任感。\n- 未提及具体跑步里程、配速或天气应对，说明当前关注点是\"保持节奏\"而非\"追求成绩\"。\n\n## 核心叙事\n用户以固定的时间锚点组织日常生活：清晨 6 点起床即出门跑步，让身体先于事务启动，把一天中最清醒的时段留给自己；夜晚则反向收束，11 点前入睡为次日的晨跑预留体力。这套\"早起跑步—早睡\"的双向约束构成一个自我强化的循环：运动带来的疲惫感自然推动早睡，早睡又保证了清晨起床的可行性，节律因此得以长期维持而非靠意志硬撑。从这条记忆本身只涉及时间与行为的对应关系可以看出，用户描述生活的方式是\"以规则定义自己\"，而非按情绪临时决定安排，这为其在需要长期投入的事情上提供了可迁移的行为基础。\n\n## 演变轨迹\n（暂无）\n\n## 待确认/矛盾点\n- 晨跑为每日固定还是仅工作日，尚未明确。\n- 是否因季节（冬季）或天气调整起床时间，待后续记忆澄清。"
+    }
+  },
+  "l3": {
+    "waited_s": 0.0,
+    "persona": "# User Narrative Profile\n\n> **Archetype (核心原型)**: 一位用固定节律为生活立规的\"自律型践行者\"——以晨跑开篇、以早睡收束，靠可执行的规则而非临时的意志维持秩序。\n\n> **基本信息**\n- 作息：早 6:00 起床，23:00 前入睡\n- 运动：晨间跑步\n\n> **长期偏好**\n- 清晨时段（6:00）进行晨跑，作为一天的启动仪式\n- 早睡（23:00 前），不接受熬夜式安排\n\n## 📖 Chapter 1: Context & Current State (全景语境)\n\n用户以两个固定的时间锚点组织日常：清晨 6 点起床即出门跑步，让身体先于事务启动；夜晚 23 点前入睡，为次日晨跑预留体力。这套\"早起跑步—早睡\"构成相互支撑的闭环：运动带来的疲惫推动早睡，早睡保证清晨可行，节律因此能长期维持，而非靠意志硬撑。\n\n## 🎨 Chapter 2: The Texture of Life (生活的肌理)\n\n生活重心不在成绩与数据，而在\"节奏本身\"。未提及配速、里程或天气应对，说明当前关注的是保持节奏的连续性。行事风格偏稳、偏内敛，把一天中最清醒的时段留给自己，而非投向社交或外部事务。\n\n## 🤖 Chapter 3: Interaction & Cognitive Protocol (交互与认知协议)\n\n### 3.1 沟通策略 (How to Speak)\n- 避免安排晚间时段的社交或任务，优先保护睡眠节律。\n- 交流宜简洁、直接、有结构，与其\"以规则定义自己\"的方式对齐。\n- 涉及长期计划时，给出可执行的规则比给出鼓励更有效。\n\n### 3.2 决策逻辑 (How to Think)\n- 优先级排序中\"身体状态\"高于\"临时事务\"。\n- 对\"可执行的规则\"本身存在信任感：先定框架，再靠框架维持行为，而非依赖情绪起伏。\n\n## 🧩 Chapter 4: Deep Insights & Evolution (深层洞察与演变)\n\n* **矛盾统一性**: 高度自律并不等于紧绷——运动带来的疲惫感被主动转化为早睡的条件，用身体的自然反馈替代意志消耗，是\"省力式自律\"。\n* **演变轨迹**: 暂无（首次生成，后续观察晨跑是否季节性调整、是否为每日固定）。\n* **涌现特征**:\n  - `规则驱动` - 用固定时间锚点定义生活\n  - `晨间优先` - 最清醒时段留给自己\n  - `节律闭环` - 运动与睡眠互相支撑\n\n---\n## 🗺️ Scene Navigation (Scene Index)\n*以下是当前场景记忆的索引，可根据需要 read 读取详细内容。*\n\n### Path: scene_blocks/日常生活-作息与运动习惯.md\n**热度**: 1 | **更新**: 2026-12-09T15:23:51.186Z\nSummary: 用户保持高度自律的作息：早6点起床跑步、晚11点前入睡，体现以运动与规律睡眠为核心的健康管理方式。\n\n📌 使用说明：\n- Path 是 scene block 的绝对路径，可直接使用 **read** 工具读取完整内容（参数: filePath）\n- 热度：该场景被记忆命中的累计次数，越高越重要\n- Summary：场景的核心要点摘要\n"
+  },
+  "l2_l3_log": [
+    "2026-12-09T23:24:11.995+08:00 DEBUG [tdai-gateway] [tdai-gateway][v2] [scenario/ls] storage.type=local, prefix=\"scene_blocks/\"",
+    "2026-12-09T23:24:12.004+08:00 DEBUG [tdai-gateway] [tdai-gateway][v2] [core/read] storage.type=local, key=\"persona.md\""
+  ]
+}

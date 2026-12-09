@@ -1,0 +1,115 @@
+{
+  "tag": "bm25",
+  "group_a_turns": 1,
+  "group_b_turns": 4,
+  "atoms": [
+    {
+      "id": "m_1796828919507_066371f0",
+      "type": "instruction",
+      "score": null,
+      "content": "用户要求 AI 写文档时统一使用 Markdown 格式（不要使用 Word），避免使用第一人称，章节标题使用陈述句而不是疑问句。",
+      "background": "我在和用户确认文档统一使用 Markdown 格式",
+      "version": 1,
+      "created_at": "2026-12-09T15:08:40.704Z",
+      "updated_at": "2026-12-09T15:08:40.704Z"
+    },
+    {
+      "id": "m_1796828849685_4aa6df21",
+      "type": "instruction",
+      "score": null,
+      "content": "用户要求 AI 在参与其项目开发时遵守三条统一规范：包管理器统一使用 pnpm 而不使用 npm；代码注释一律使用中文；提交记录必须以中文动词开头。",
+      "background": "我（AI）在协助用户记录并遵守其项目开发中的三条统一规范要求",
+      "version": 0,
+      "created_at": "2026-12-09T15:07:29.688Z",
+      "updated_at": "2026-12-09T15:07:29.688Z"
+    }
+  ],
+  "scene_groups": {
+    "我在和用户确认文档统一使用 Markdown 格式": [
+      "m_1796828919507_066371f0"
+    ],
+    "我（AI）在协助用户记录并遵守其项目开发中的三条统一规范要求": [
+      "m_1796828849685_4aa6df21"
+    ]
+  },
+  "dedup_log_tail": [
+    "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+    "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"习惯\" OR \"早上\" OR \"6\" OR \"点\" OR \"起床\" OR \"跑步\" OR \"晚上\" OR \"11\" OR \"点前\" OR \"睡觉\"\"",
+    "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 0 candidates",
+    "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Both search paths returned 0 results",
+    "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796828610312_1db402eb→0",
+    "2026-12-09T23:03:30.312+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] No similar records found for any memory, all will be stored",
+    "2026-12-09T23:05:04.953+08:00 DEBUG [tdai-gateway] [pipeline-worker] Parked after lock conflict [L3] (task=L3-L2-profile:team:t1|agent:a1|session:smoke1-1796828700319, scope=pipeline:{exp:t1:a1}, depth=1, instanceParked=1/60)",
+    "2026-12-09T23:06:08.903+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+    "2026-12-09T23:06:08.904+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"习惯\" OR \"早上\" OR \"6\" OR \"点\" OR \"起床\" OR \"跑步\" OR \"晚上\" OR \"11\" OR \"点前\" OR \"睡觉\"\"",
+    "2026-12-09T23:06:08.905+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 0 candidates",
+    "2026-12-09T23:06:08.905+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Both search paths returned 0 results",
+    "2026-12-09T23:06:08.905+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796828768902_d96ae50a→0",
+    "2026-12-09T23:06:08.905+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] No similar records found for any memory, all will be stored",
+    "2026-12-09T23:06:11.645+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+    "2026-12-09T23:06:11.646+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"习惯\" OR \"早上\" OR \"6\" OR \"点\" OR \"起床\" OR \"跑步\" OR \"晚上\" OR \"11\" OR \"点前\" OR \"睡觉\"\"",
+    "2026-12-09T23:06:11.647+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 0 candidates",
+    "2026-12-09T23:06:11.647+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Both search paths returned 0 results",
+    "2026-12-09T23:06:11.647+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796828771645_22d30296→0",
+    "2026-12-09T23:06:11.647+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] No similar records found for any memory, all will be stored",
+    "2026-12-09T23:06:14.561+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+    "2026-12-09T23:06:14.562+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"习惯\" OR \"早上\" OR \"6\" OR \"点\" OR \"起床\" OR \"跑步\" OR \"晚上\" OR \"11\" OR \"点前\" OR \"睡觉\"\"",
+    "2026-12-09T23:06:14.563+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 0 candidates",
+    "2026-12-09T23:06:14.563+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Both search paths returned 0 results",
+    "2026-12-09T23:06:14.563+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796828774560_7c48c625→0",
+    "2026-12-09T23:06:14.563+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] No similar records found for any memory, all will be stored",
+    "2026-12-09T23:07:27.119+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract start: sessionKey=e2-A new=2 background=0 qualified=2 input=2",
+    "2026-12-09T23:07:29.686+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+    "2026-12-09T23:07:29.686+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"要求\" OR \"AI\" OR \"参与\" OR \"其\" OR \"项目\" OR \"开发\" OR \"时\" OR \"遵守\" OR \"三条\" OR \"统一\" OR \"规范\" OR \"包\" OR \"管理\" OR \"理器\" OR \"管理器\" OR \"使用\" OR \"pnpm\" OR \"而\" OR \"npm\" OR \"代码\" OR \"注释\" OR \"一律\" OR \"中文\" OR \"提交\" OR \"记录\" OR \"必须\" OR \"以\" OR \"动词\" OR \"开头\"\"",
+    "2026-12-09T23:07:29.687+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 0 candidates",
+    "2026-12-09T23:07:29.687+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Both search paths returned 0 results",
+    "2026-12-09T23:07:29.687+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796828849685_4aa6df21→0",
+    "2026-12-09T23:07:29.687+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] No similar records found for any memory, all will be stored",
+    "2026-12-09T23:07:29.708+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract start: sessionKey=e2-B new=2 background=0 qualified=2 input=2",
+    "2026-12-09T23:07:31.421+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+    "2026-12-09T23:07:31.421+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"要求\" OR \"AI\" OR \"以后\" OR \"文档\" OR \"统一\" OR \"使用\" OR \"Markdown\" OR \"格式\" OR \"不要\" OR \"Word\"\"",
+    "2026-12-09T23:07:31.423+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 0 candidates",
+    "2026-12-09T23:07:31.423+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Both search paths returned 0 results",
+    "2026-12-09T23:07:31.423+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796828851420_86d8462b→0",
+    "2026-12-09T23:07:31.423+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] No similar records found for any memory, all will be stored",
+    "2026-12-09T23:07:41.666+08:00 DEBUG [tdai-gateway] [pipeline-worker] Parked after lock conflict [L2] (task=L2-profile:team:e1|agent:a1|session:e1-s2-1796828861665, scope=pipeline:{exp:e1:a1}, depth=1, instanceParked=1/60)",
+    "2026-12-09T23:07:44.575+08:00 DEBUG [tdai-gateway] [pipeline-worker] Parked after lock conflict [L2] (task=L2-profile:team:e1|agent:a1|session:e1-s3-1796828864575, scope=pipeline:{exp:e1:a1}, depth=2, instanceParked=2/60)",
+    "2026-12-09T23:07:45.284+08:00 DEBUG [tdai-gateway] [pipeline-worker] Parked after lock conflict [L3] (task=L3-L2-profile:team:e1|agent:a1|session:e1-s1-1796828858919, scope=pipeline:{exp:e1:a1}, depth=3, instanceParked=3/60)",
+    "2026-12-09T23:07:53.964+08:00 DEBUG [tdai-gateway] [pipeline-worker] Parked after lock conflict [L3] (task=L3-L2-profile:team:e1|agent:a1|session:e1-s2-1796828861665, scope=pipeline:{exp:e1:a1}, depth=3, instanceParked=3/60)",
+    "2026-12-09T23:08:02.891+08:00 DEBUG [tdai-gateway] [pipeline-worker] Parked after lock conflict [L3] (task=L3-L2-profile:team:e1|agent:a1|session:e1-s3-1796828864575, scope=pipeline:{exp:e1:a1}, depth=3, instanceParked=3/60)",
+    "2026-12-09T23:08:32.075+08:00 INFO  [tdai-gateway] [memory-tdai][l1-extractor] extract start: sessionKey=e2-B new=4 background=0 qualified=4 input=4",
+    "2026-12-09T23:08:39.507+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+    "2026-12-09T23:08:39.507+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"要求\" OR \"AI\" OR \"写\" OR \"文档\" OR \"时\" OR \"避免\" OR \"使用\" OR \"第一\" OR \"人称\" OR \"第一人称\" OR \"并且\" OR \"章节\" OR \"标题\" OR \"用\" OR \"陈述\" OR \"陈述句\" OR \"而\" OR \"不是\" OR \"疑问\" OR \"问句\" OR \"疑问句\"\"",
+    "2026-12-09T23:08:39.509+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 1 candidates",
+    "2026-12-09T23:08:39.509+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796828919507_066371f0→1",
+    "2026-12-09T23:08:39.509+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Running batch conflict detection for 1 memories (promptMode=chat)",
+    "2026-12-09T23:08:39.509+08:00 DEBUG [tdai-gateway] [memory-tdai] [standalone-runner] [exp] run() start: taskId=l1-conflict-detection, model=DeepSeek-V4.1-Flash, tools=false, timeout=180000ms",
+    "2026-12-09T23:08:51.129+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Using hybrid candidate recall (topK=5)",
+    "2026-12-09T23:08:51.130+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 query: \"\"用户\" OR \"完全\" OR \"不能\" OR \"吃\" OR \"辣\" OR \"对\" OR \"辣味\" OR \"食物\" OR \"严格\" OR \"禁忌\"\"",
+    "2026-12-09T23:08:51.130+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] [hybrid-fts] FTS5 returned 0 candidates",
+    "2026-12-09T23:08:51.130+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Both search paths returned 0 results",
+    "2026-12-09T23:08:51.130+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] Candidate recall: m_1796828931129_15afdc0d→0",
+    "2026-12-09T23:08:51.131+08:00 DEBUG [tdai-gateway] [memory-tdai][l1-dedup] No similar records found for any memory, all will be stored",
+    "2026-12-09T23:09:01.446+08:00 DEBUG [tdai-gateway] [pipeline-worker] Parked after lock conflict [L2] (task=L2-profile:team:e2|agent:a1|session:e2-B-1796828941445, scope=pipeline:{exp:e2:a1}, depth=1, instanceParked=1/60)",
+    "2026-12-09T23:09:06.662+08:00 DEBUG [tdai-gateway] [pipeline-worker] Parked after lock conflict [L3] (task=L3-L2-profile:team:e2|agent:a1|session:e2-A-1796828939711, scope=pipeline:{exp:e2:a1}, depth=2, instanceParked=2/60)",
+    "2026-12-09T23:09:19.813+08:00 DEBUG [tdai-gateway] [pipeline-worker] Parked after lock conflict [L3] (task=L3-L2-profile:team:e2|agent:a1|session:e2-B-1796828941445, scope=pipeline:{exp:e2:a1}, depth=2, instanceParked=2/60)",
+    "2026-12-09T23:10:30.140+08:00 DEBUG [tdai-gateway] [pipeline-worker] Parked after lock conflict [L3] (task=L3-L2-profile:team:e3|agent:a1|session:e3-s1-1796829021148, scope=pipeline:{exp:e3:a1}, depth=1, instanceParked=1/60)"
+  ],
+  "l2": {
+    "entries": [
+      {
+        "path": "项目开发规范与约定.md",
+        "summary": "用户向 AI 下达统一协作规范：pnpm 管理依赖、中文注释与中文动词开头的提交、文档用 Markdown 而非 Word、不用第一人称、标题用陈述句，体现其对工程与表达一致性的重视。",
+        "version": 0,
+        "team_id": "e2",
+        "agent_id": "a1",
+        "created_at": "2026-12-09T15:08:59.719Z",
+        "updated_at": "2026-12-09T15:09:10.093Z"
+      }
+    ],
+    "files": {
+      "项目开发规范与约定.md": "-----META-START-----\ncreated: 2026-12-09T15:08:59.719Z\nupdated: 2026-12-09T15:09:10.093Z\nsummary: 用户向 AI 下达统一协作规范：pnpm 管理依赖、中文注释与中文动词开头的提交、文档用 Markdown 而非 Word、不用第一人称、标题用陈述句，体现其对工程与表达一致性的重视。\nheat: 2\nlast_event_time: 2026-12-09T15:08:32.059Z\n-----META-END-----\n\n## 用户核心特征\n用户重视协作中的一致性，习惯用少量、明确、可执行的约定预先约束协作方（包括 AI）。他关注的不只是\"能跑通\"，而是工具链、语言表达、版本历史与文档形态四者的统一，要求交付物在任何环节都不失规范。\n\n## 用户偏好\n- 包管理器统一使用 **pnpm**，明确排斥 npm\n- 代码注释一律使用**中文**\n- Git 提交记录必须以**中文动词开头**\n- 文档统一使用 **Markdown** 格式，不使用 Word\n- 文档中避免使用**第一人称**\n- 章节标题使用**陈述句**，不用疑问句\n\n## 隐性信号\n- 规范以极简清单形式分批下达（先讲开发，再补文档），说明他偏好协作开始前把边界说清，倾向规则前置而非事后纠正。\n- 排斥 Word 而指定 Markdown，说明他在意文档的纯文本、可版本控制与可被工具链读取——文档被视为代码仓库的一部分，而非独立交付物。\n- 禁用第一人称、禁止疑问式标题，指向一种\"去个人化的技术写作观\"：文档应客观、结论先行，便于他人与 AI 检索复用。这可能来自审阅他人散漫文档的经历。\n- 特意反复对 AI 提出规范，说明他已将 AI 视为长期参与项目的一方，而非一次性问答工具。\n\n## 核心叙事\n用户在项目协作的起始阶段，主动向 AI 下达统一规范。第一轮针对工程链路：工具链锁定 pnpm、注释使用中文、提交信息以中文动词开头，覆盖\"依赖—代码—历史\"三个维度，形成闭合的开发约定。随后他补上文档维度：一律用 Markdown 而非 Word、避免第一人称、标题写成陈述句而非疑问句。开发规范约束过程，文档规范约束产出与表达，两者共同构成一份面向长期协作的基线。其背后是同一套思路——在具体工作产生之前先对齐习惯，把最容易被多人/多主体协作稀释的细节固定下来。结果是他为后续的 AI 协作建立了清晰、可复用的工作方式，也把\"规范先行\"从开发延伸到了书面表达。\n\n## 待确认/矛盾点\n- 这些规范是某个具体项目的局部要求，还是用户所有项目的通用默认，尚未明确。\n- 文档规范的适用边界（内部说明、对外交付、代码仓库文档）是否一致，尚未说明。\n"
+    }
+  },
+  "l2_waited_s": 110
+}

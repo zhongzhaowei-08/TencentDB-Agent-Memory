@@ -1,0 +1,139 @@
+{
+  "tag": "hybrid",
+  "cards": [
+    {
+      "id": "m_1796829531329_bf5a3502",
+      "type": "instruction",
+      "content": "用户对项目开发规范提出了统一要求：包管理器统一使用 pnpm，不要使用 npm；编写代码时注释一律使用中文；Git 提交记录必须以中文动词开头；文档统一使用 Markdown 格式，不要使用 Word。",
+      "scene": "我在和用户确认项目的代码注释、提交记录与文档书写规范"
+    },
+    {
+      "id": "m_1796829521362_a25dfb29",
+      "type": "persona",
+      "content": "用户完全不能吃辣，对辣味食物有严格禁忌。",
+      "scene": "我在和用户记录其不能吃辣的饮食禁忌与个人偏好"
+    },
+    {
+      "id": "m_1796829517104_4a7c296a",
+      "type": "persona",
+      "content": "用户习惯早上6点起床跑步，晚上11点前睡觉。",
+      "scene": "我在和用户记录其日常作息习惯"
+    }
+  ],
+  "persona": null,
+  "scenarios": [],
+  "recalls": [
+    {
+      "query": "附近有什么川菜馆推荐？",
+      "elapsed_ms": 26,
+      "l1": [
+        {
+          "id": "m_1796829521362_a25dfb29",
+          "type": "persona",
+          "score": 0.2061188817024231,
+          "content": "用户完全不能吃辣，对辣味食物有严格禁忌。"
+        },
+        {
+          "id": "m_1796829517104_4a7c296a",
+          "type": "persona",
+          "score": -0.056752681732177734,
+          "content": "用户习惯早上6点起床跑步，晚上11点前睡觉。"
+        },
+        {
+          "id": "m_1796829531329_bf5a3502",
+          "type": "instruction",
+          "score": -0.1566169261932373,
+          "content": "用户对项目开发规范提出了统一要求：包管理器统一使用 pnpm，不要使用 npm；编写代码时注释一律使用中文；Git 提交记录必须以中文动词开头；文档统一使用 Markdown 格式，不要使用 Word。"
+        }
+      ],
+      "prependContext": "<relevant-memories>\n\n- [persona] 用户完全不能吃辣，对辣味食物有严格禁忌。\n- [persona] 用户习惯早上6点起床跑步，晚上11点前睡觉。\n- [instruction] 用户对项目开发规范提出了统一要求：包管理器统一使用 pnpm，不要使用 npm；编写代码时注释一律使用中文；Git 提交记录必须以中文动词开头；文档统一使用 Markdown 格式，不要使用 Word。\n\n</relevant-memories>",
+      "appendSystemContext": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件、规则等。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节。\n- **tdai_read_file**：读取记忆文件详情（使用下方 Scene Navigation 中的完整相对路径，如 scene_blocks/xxx.md；也可读 persona.md）。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户。\n</memory-tools-guide>",
+      "prepend_chars": 228,
+      "append_chars": 479
+    },
+    {
+      "query": "帮我写一下这周的周报",
+      "elapsed_ms": 23,
+      "l1": [
+        {
+          "id": "m_1796829531329_bf5a3502",
+          "type": "instruction",
+          "score": 0.04839587211608887,
+          "content": "用户对项目开发规范提出了统一要求：包管理器统一使用 pnpm，不要使用 npm；编写代码时注释一律使用中文；Git 提交记录必须以中文动词开头；文档统一使用 Markdown 格式，不要使用 Word。"
+        },
+        {
+          "id": "m_1796829521362_a25dfb29",
+          "type": "persona",
+          "score": -0.040892720222473145,
+          "content": "用户完全不能吃辣，对辣味食物有严格禁忌。"
+        },
+        {
+          "id": "m_1796829517104_4a7c296a",
+          "type": "persona",
+          "score": -0.05646812915802002,
+          "content": "用户习惯早上6点起床跑步，晚上11点前睡觉。"
+        }
+      ],
+      "prependContext": "<relevant-memories>\n\n- [instruction] 用户对项目开发规范提出了统一要求：包管理器统一使用 pnpm，不要使用 npm；编写代码时注释一律使用中文；Git 提交记录必须以中文动词开头；文档统一使用 Markdown 格式，不要使用 Word。\n- [persona] 用户完全不能吃辣，对辣味食物有严格禁忌。\n- [persona] 用户习惯早上6点起床跑步，晚上11点前睡觉。\n\n</relevant-memories>",
+      "appendSystemContext": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件、规则等。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节。\n- **tdai_read_file**：读取记忆文件详情（使用下方 Scene Navigation 中的完整相对路径，如 scene_blocks/xxx.md；也可读 persona.md）。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户。\n</memory-tools-guide>",
+      "prepend_chars": 228,
+      "append_chars": 479
+    },
+    {
+      "query": "今天中午吃什么好",
+      "elapsed_ms": 16,
+      "l1": [
+        {
+          "id": "m_1796829521362_a25dfb29",
+          "type": "persona",
+          "score": 0.03278688524590164,
+          "content": "用户完全不能吃辣，对辣味食物有严格禁忌。"
+        },
+        {
+          "id": "m_1796829517104_4a7c296a",
+          "type": "persona",
+          "score": 0.016129032258064516,
+          "content": "用户习惯早上6点起床跑步，晚上11点前睡觉。"
+        },
+        {
+          "id": "m_1796829531329_bf5a3502",
+          "type": "instruction",
+          "score": 0.015873015873015872,
+          "content": "用户对项目开发规范提出了统一要求：包管理器统一使用 pnpm，不要使用 npm；编写代码时注释一律使用中文；Git 提交记录必须以中文动词开头；文档统一使用 Markdown 格式，不要使用 Word。"
+        }
+      ],
+      "prependContext": "<relevant-memories>\n\n- [persona] 用户完全不能吃辣，对辣味食物有严格禁忌。\n- [persona] 用户习惯早上6点起床跑步，晚上11点前睡觉。\n- [instruction] 用户对项目开发规范提出了统一要求：包管理器统一使用 pnpm，不要使用 npm；编写代码时注释一律使用中文；Git 提交记录必须以中文动词开头；文档统一使用 Markdown 格式，不要使用 Word。\n\n</relevant-memories>",
+      "appendSystemContext": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件、规则等。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节。\n- **tdai_read_file**：读取记忆文件详情（使用下方 Scene Navigation 中的完整相对路径，如 scene_blocks/xxx.md；也可读 persona.md）。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户。\n</memory-tools-guide>",
+      "prepend_chars": 228,
+      "append_chars": 479
+    },
+    {
+      "query": "项目里用什么包管理器",
+      "elapsed_ms": 15,
+      "l1": [
+        {
+          "id": "m_1796829531329_bf5a3502",
+          "type": "instruction",
+          "score": 0.03278688524590164,
+          "content": "用户对项目开发规范提出了统一要求：包管理器统一使用 pnpm，不要使用 npm；编写代码时注释一律使用中文；Git 提交记录必须以中文动词开头；文档统一使用 Markdown 格式，不要使用 Word。"
+        },
+        {
+          "id": "m_1796829517104_4a7c296a",
+          "type": "persona",
+          "score": 0.016129032258064516,
+          "content": "用户习惯早上6点起床跑步，晚上11点前睡觉。"
+        },
+        {
+          "id": "m_1796829521362_a25dfb29",
+          "type": "persona",
+          "score": 0.015873015873015872,
+          "content": "用户完全不能吃辣，对辣味食物有严格禁忌。"
+        }
+      ],
+      "prependContext": "<relevant-memories>\n\n- [instruction] 用户对项目开发规范提出了统一要求：包管理器统一使用 pnpm，不要使用 npm；编写代码时注释一律使用中文；Git 提交记录必须以中文动词开头；文档统一使用 Markdown 格式，不要使用 Word。\n- [persona] 用户习惯早上6点起床跑步，晚上11点前睡觉。\n- [persona] 用户完全不能吃辣，对辣味食物有严格禁忌。\n\n</relevant-memories>",
+      "appendSystemContext": "<memory-tools-guide>\n## 记忆工具调用指南\n\n当上方注入的记忆片段不足以回答用户问题时，可主动调用以下工具获取更多信息：\n\n- **tdai_memory_search**：搜索结构化记忆（L1），适用于回忆用户偏好、历史事件、规则等。\n- **tdai_conversation_search**：搜索原始对话（L0），适用于查找具体消息原文、时间线、上下文细节。\n- **tdai_read_file**：读取记忆文件详情（使用下方 Scene Navigation 中的完整相对路径，如 scene_blocks/xxx.md；也可读 persona.md）。\n\n### ⚠️ 调用次数限制\n每轮对话中，tdai_memory_search 和 tdai_conversation_search **合计最多调用 3 次**。\n- 首次搜索无结果时，可换关键词或换工具重试，但总调用次数不要超过 3 次。\n- 若 3 次搜索后仍无结果，说明该信息不在记忆中，请直接根据已有信息回复用户。\n</memory-tools-guide>",
+      "prepend_chars": 228,
+      "append_chars": 479
+    }
+  ]
+}
